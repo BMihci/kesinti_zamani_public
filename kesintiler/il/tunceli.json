@@ -1,0 +1,32 @@
+{
+  "il": "Tunceli",
+  "slug": "tunceli",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Tunceli",
+      "ilce": "Ovacık",
+      "mahalleler": [
+        "Koyungölü"
+      ],
+      "baslangic": "2026-12-11T23:27:26+03:00",
+      "bitis": null,
+      "aciklama": "Ovacık (Tunceli) - ML 1.2",
+      "kaynak_kayit_id": "736977",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 7.05,
+        "enlem": 39.401,
+        "boylam": 39.113,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

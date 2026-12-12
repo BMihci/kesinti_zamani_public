@@ -1,0 +1,32 @@
+{
+  "il": "Afyonkarahisar",
+  "slug": "afyonkarahisar",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Afyonkarahisar",
+      "ilce": "Emirdağ",
+      "mahalleler": [
+        "Köseli"
+      ],
+      "baslangic": "2026-12-12T08:46:40+03:00",
+      "bitis": null,
+      "aciklama": "Emirdağ (Afyonkarahisar) - ML 0.9",
+      "kaynak_kayit_id": "737016",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.9,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.98633,
+        "boylam": 31.00733,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

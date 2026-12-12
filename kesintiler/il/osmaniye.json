@@ -1,0 +1,32 @@
+{
+  "il": "Osmaniye",
+  "slug": "osmaniye",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Osmaniye",
+      "ilce": "Sumbas",
+      "mahalleler": [
+        "Bağdaş Yaylası"
+      ],
+      "baslangic": "2026-12-12T08:55:49+03:00",
+      "bitis": null,
+      "aciklama": "Sumbas (Osmaniye) - ML 1.2",
+      "kaynak_kayit_id": "737017",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 7.02,
+        "enlem": 37.71383,
+        "boylam": 36.07917,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

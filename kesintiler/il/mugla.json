@@ -1,0 +1,148 @@
+{
+  "il": "Muğla",
+  "slug": "mugla",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 6,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Milas",
+      "mahalleler": [
+        "Bağdamları"
+      ],
+      "baslangic": "2026-12-12T09:29:12+03:00",
+      "bitis": null,
+      "aciklama": "Milas (Muğla) - ML 1.2",
+      "kaynak_kayit_id": "737020",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 6.99,
+        "enlem": 37.14917,
+        "boylam": 27.87983,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Milas",
+      "mahalleler": [
+        "Bağdamları"
+      ],
+      "baslangic": "2026-12-12T07:45:46+03:00",
+      "bitis": null,
+      "aciklama": "Milas (Muğla) - ML 1.5",
+      "kaynak_kayit_id": "737012",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 6.8,
+        "enlem": 37.11583,
+        "boylam": 27.89833,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Milas",
+      "mahalleler": [
+        "Bağdamları"
+      ],
+      "baslangic": "2026-12-12T07:03:09+03:00",
+      "bitis": null,
+      "aciklama": "Milas (Muğla) - ML 1.6",
+      "kaynak_kayit_id": "737009",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.12983,
+        "boylam": 27.86933,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Marmaris",
+      "mahalleler": [],
+      "baslangic": "2026-12-12T03:14:39+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - [81.17 km] Marmaris (Muğla) - ML 2.4",
+      "kaynak_kayit_id": "736993",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 35.90333,
+        "boylam": 28.02917,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Dalaman",
+      "mahalleler": [
+        "Narlı"
+      ],
+      "baslangic": "2026-12-11T23:09:30+03:00",
+      "bitis": null,
+      "aciklama": "Dalaman (Muğla) - ML 1.4",
+      "kaynak_kayit_id": "736975",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 36.99133,
+        "boylam": 29.07517,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Datça",
+      "mahalleler": [],
+      "baslangic": "2026-12-11T20:39:18+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - [97.00 km] Datça (Muğla) - ML 1.9",
+      "kaynak_kayit_id": "736960",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.9,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 35.8325,
+        "boylam": 27.267,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

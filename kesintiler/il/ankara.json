@@ -1,0 +1,75 @@
+{
+  "il": "Ankara",
+  "slug": "ankara",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "aski",
+      "kategori": "su",
+      "tur": "ariza",
+      "il": "Ankara",
+      "ilce": "Yenimahalle",
+      "mahalleler": [
+        "Susuz mahallesi ve civarı"
+      ],
+      "baslangic": "2026-12-12T16:10+03:00",
+      "bitis": "2026-12-12T22:00+03:00",
+      "aciklama": "Susuz mahallesin de Turkcell alt yapı çalışması sırasında P110 lük boruda arıza meydana gelmiş bu sebepten ötürü su kesintisi yapılmıştır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz.",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.aski.gov.tr/tr/Kesinti.aspx",
+      "ek": {
+        "tur_metni": "Arıza Kaynaklı"
+      },
+      "cekilme_zamani": "2026-12-12T19:15:03+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Ankara",
+      "ilce": "Beypazarı",
+      "mahalleler": [
+        "Kuyucak"
+      ],
+      "baslangic": "2026-12-12T05:57:51+03:00",
+      "bitis": null,
+      "aciklama": "Beypazarı (Ankara) - ML 1.9",
+      "kaynak_kayit_id": "737006",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.9,
+        "olcek": "ML",
+        "derinlik_km": 6.91,
+        "enlem": 40.15783,
+        "boylam": 31.81467,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Ankara",
+      "ilce": "Çubuk",
+      "mahalleler": [
+        "Kuruçay"
+      ],
+      "baslangic": "2026-12-11T23:39:23+03:00",
+      "bitis": null,
+      "aciklama": "Çubuk (Ankara) - ML 1.4",
+      "kaynak_kayit_id": "736978",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 6.97,
+        "enlem": 40.35217,
+        "boylam": 32.96167,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

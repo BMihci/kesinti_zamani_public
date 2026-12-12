@@ -1,0 +1,115 @@
+{
+  "il": "İstanbul",
+  "slug": "istanbul",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 4,
+  "kesintiler": [
+    {
+      "kaynak": "bedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "İstanbul",
+      "ilce": "Büyükçekmece",
+      "mahalleler": [
+        "Bahçelievler"
+      ],
+      "baslangic": "2026-12-12T10:28+03:00",
+      "bitis": "2026-12-12T17:00+03:00",
+      "aciklama": "Bildirimli Kesinti: Bakım/Yatırım Çalışması Sebebi ile İş Sağlığı ve Güvenliği’ni de gözeterek elektrik kesintisi yapılmaktadır.",
+      "kaynak_kayit_id": "5036729",
+      "kaynak_url": "https://kesinti.bedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimli",
+        "abone_cagrisi": "",
+        "trafo_sayisi": 1,
+        "merkez": [
+          41.0124,
+          28.48986
+        ],
+        "yaka": "Avrupa"
+      },
+      "cekilme_zamani": "2026-12-12T19:08:55+03:00"
+    },
+    {
+      "kaynak": "bedas",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "İstanbul",
+      "ilce": "Bayrampaşa, Zeytinburnu",
+      "mahalleler": [
+        "Terazidere",
+        "Maltepe"
+      ],
+      "baslangic": "2026-12-12T18:27+03:00",
+      "bitis": "2026-12-12T20:27+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 2 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "5038338",
+      "kaynak_url": "https://kesinti.bedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "68",
+        "trafo_sayisi": 78,
+        "merkez": [
+          41.03199,
+          28.9125
+        ],
+        "yaka": "Avrupa"
+      },
+      "cekilme_zamani": "2026-12-12T19:08:55+03:00"
+    },
+    {
+      "kaynak": "bedas",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "İstanbul",
+      "ilce": "Zeytinburnu, Bayrampaşa",
+      "mahalleler": [
+        "Maltepe",
+        "Ortamahalle",
+        "Terazidere"
+      ],
+      "baslangic": "2026-12-12T18:27+03:00",
+      "bitis": "2026-12-12T20:27+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 2 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "5038216",
+      "kaynak_url": "https://kesinti.bedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "86",
+        "trafo_sayisi": 38,
+        "merkez": [
+          41.03678,
+          28.90902
+        ],
+        "yaka": "Avrupa"
+      },
+      "cekilme_zamani": "2026-12-12T19:08:55+03:00"
+    },
+    {
+      "kaynak": "bedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "İstanbul",
+      "ilce": "Avcılar",
+      "mahalleler": [
+        "Ambarlı"
+      ],
+      "baslangic": "2026-12-12T09:27+03:00",
+      "bitis": "2026-12-12T22:00+03:00",
+      "aciklama": "Bildirimli Kesinti: Bakım/Yatırım Çalışması Sebebi ile İş Sağlığı ve Güvenliği’ni de gözeterek elektrik kesintisi yapılmaktadır.",
+      "kaynak_kayit_id": "5036618",
+      "kaynak_url": "https://kesinti.bedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimli",
+        "abone_cagrisi": "145",
+        "trafo_sayisi": 1,
+        "merkez": [
+          40.9726,
+          28.71638
+        ],
+        "yaka": "Avrupa"
+      },
+      "cekilme_zamani": "2026-12-12T19:08:55+03:00"
+    }
+  ]
+}

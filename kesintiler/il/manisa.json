@@ -1,0 +1,3848 @@
+{
+  "il": "Manisa",
+  "slug": "manisa",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 64,
+  "kesintiler": [
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Demirci",
+      "mahalleler": [
+        "Cumhuriyet",
+        "Eskihisar"
+      ],
+      "baslangic": "2026-12-13T09:00+03:00",
+      "bitis": "2026-12-13T15:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3888836",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Cumhuriyet": [
+            "Hisar Kaplicalari Küme Evleri"
+          ],
+          "Eskihisar": [
+            "Eskihisar Köyü Yolu"
+          ]
+        },
+        "merkez": [
+          39.0275,
+          28.6855
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Soma",
+      "mahalleler": [
+        "Cuma",
+        "Kurtuluş",
+        "Samsacı"
+      ],
+      "baslangic": "2026-12-13T09:00+03:00",
+      "bitis": "2026-12-13T14:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3889887",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Cuma": [
+            "Ara Sk.",
+            "Aydın Sk.",
+            "Cami Sk.",
+            "Fevzi Çakmak Cd.",
+            "Göktaşlı Sk.",
+            "Hal Sk.",
+            "Hamam Sk.",
+            "Hatipoğlu Sk.",
+            "Haznedar Sk.",
+            "İsimsiz6",
+            "İsimsiz7",
+            "Işıklar Sk.",
+            "Karcılar Sk.",
+            "Kayalık Sk.",
+            "Kazım Karabekir Cd.",
+            "Namık Kemal Cd.",
+            "Özen Sk.",
+            "Sebzeciler Sk.",
+            "Tepe Sk.",
+            "Turna Sk.",
+            "Ümit Sk.",
+            "Üstün Sk.",
+            "Yassı Tepe Sk.",
+            "Yemişçiler Sk.",
+            "Yeni Camii Sk.",
+            "Yıldırım Beyazıt Cd.",
+            "Ziya Gökalp Cd."
+          ],
+          "Kurtuluş": [
+            "Fevzi Çakmak Cd.",
+            "Tahsin Baykal Cd.",
+            "Yeşil Tuna Sk.",
+            "Yıldırım Beyazıt Cd."
+          ],
+          "Samsacı": [
+            "Ari Sk.",
+            "Demir Sk.",
+            "Dübek Sk.",
+            "Fevzi Çakmak Cd.",
+            "Göktaşlı Sk.",
+            "İsimsiz17",
+            "İsimsiz19",
+            "Karcılar Sk.",
+            "Meram Sk.",
+            "Yassı Tepe Sk."
+          ]
+        },
+        "merkez": [
+          39.1791,
+          27.6066
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Sarıgöl",
+      "mahalleler": [
+        "Dindarlı"
+      ],
+      "baslangic": "2026-12-13T09:00+03:00",
+      "bitis": "2026-12-13T17:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3886483",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Dindarlı": [
+            "İsimsiz 16921. Sk.",
+            "İsimsiz 20467. Sk.",
+            "İsimsiz 21596. Sk.",
+            "İsimsiz19",
+            "İsimsiz21",
+            "İsimsiz22",
+            "İsimsiz23",
+            "İsimsiz24",
+            "İsimsiz25",
+            "İsimsiz26",
+            "İsimsiz27",
+            "İsimsiz28",
+            "İsimsiz29"
+          ]
+        },
+        "merkez": [
+          38.1731,
+          28.7285
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Kırkağaç",
+      "mahalleler": [
+        "Alacalar",
+        "Gelenbe"
+      ],
+      "baslangic": "2026-12-13T09:00+03:00",
+      "bitis": "2026-12-13T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3886782",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Alacalar": [
+            "Alacalar Sk."
+          ],
+          "Gelenbe": [
+            "1. Sk.",
+            "15. Sk.",
+            "2. Sk.",
+            "3 Sk.",
+            "4. Sk.",
+            "Atatürk Cd.",
+            "İsimsiz 15010. Sk.",
+            "İsimsiz16",
+            "İsimsiz41",
+            "İsimsiz69",
+            "İsimsiz72",
+            "İsimsiz75",
+            "İsimsiz87",
+            "Kırkağaç Gelenbe Yolu",
+            "Kocaova Mvk.",
+            "Menderes Cd.",
+            "Şehit Tahir Aymaz Cd."
+          ]
+        },
+        "merkez": [
+          39.1784,
+          27.8424
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Yunusemre",
+      "mahalleler": [
+        "Evrenos",
+        "Keçili Köy",
+        "Keçiliköy OSB",
+        "Muradiye"
+      ],
+      "baslangic": "2026-12-13T09:00+03:00",
+      "bitis": "2026-12-13T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3890357",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Evrenos": [
+            "Evranos Küme Evleri"
+          ],
+          "Keçili Köy": [
+            "5610. Sk.",
+            "5612. Sk.",
+            "5614. Sk.",
+            "5615. Sk.",
+            "5616. Sk.",
+            "5617. Sk.",
+            "5618. Sk.",
+            "5619. Sk.",
+            "5620. Sk.",
+            "5621. Sk.",
+            "5622. Sk.",
+            "5623. Sk.",
+            "5624. Sk.",
+            "5625. Sk.",
+            "5626. Sk.",
+            "5627. Sk.",
+            "5628. Sk.",
+            "5629. Sk.",
+            "5630. Sk.",
+            "5631. Sk.",
+            "5633. Sk.",
+            "5634. Sk.",
+            "5635. Sk.",
+            "5637. Sk.",
+            "5638. Sk.",
+            "5640. Sk.",
+            "5642. Sk."
+          ],
+          "Keçiliköy OSB": [
+            "5639. Sk."
+          ],
+          "Muradiye": [
+            "10. OSB Sk.",
+            "13. OSB Sk.",
+            "13. Sk.",
+            "17/1. Sk."
+          ]
+        },
+        "merkez": [
+          38.6119,
+          27.3616
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Soma",
+      "mahalleler": [
+        "Cuma",
+        "Hamidiye",
+        "Karamanlı",
+        "Kurtuluş",
+        "Namazgah",
+        "Samsacı"
+      ],
+      "baslangic": "2026-12-13T09:00+03:00",
+      "bitis": "2026-12-13T14:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3889884",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Cuma": [
+            "Fevzi Çakmak Cd.",
+            "İsimsiz13",
+            "İsimsiz16",
+            "İsimsiz37",
+            "Kazım Karabekir Cd.",
+            "Mehmet Akif Cd.",
+            "Namık Kemal Cd.",
+            "Özen Sk.",
+            "Yassı Tepe Sk.",
+            "Yılmaz Sk."
+          ],
+          "Hamidiye": [
+            "Gül Sk.",
+            "Hakan Sk.",
+            "İsimsiz35",
+            "Kale Sk.",
+            "Mehmet Akif Cd.",
+            "Namık Kemal Cd.",
+            "Postane Sk.",
+            "Sülün Sk.",
+            "Ulupınar Sk."
+          ],
+          "Karamanlı": [
+            "Burç Sk.",
+            "Çevik Sk.",
+            "İsimsiz12",
+            "İsimsiz18",
+            "İsimsiz19",
+            "İsimsiz9",
+            "Kale Sk.",
+            "Kalem Sk.",
+            "Karaman Sk.",
+            "Kazım Karabekir Cd.",
+            "Lale Sk.",
+            "Merdivenli Sk.",
+            "Namık Kemal Cd.",
+            "Narlı Sk.",
+            "Şehit Haluk İnal CD. Çıkmazı",
+            "Şehit Haluk İnay Cd.",
+            "Söğüt Sk.",
+            "Yokuş Sk."
+          ],
+          "Kurtuluş": [
+            "Fevzi Çakmak Cd."
+          ],
+          "Namazgah": [
+            "Akasya Sk.",
+            "Aralık Sk.",
+            "Çınarlı Sk.",
+            "Demirciler Sk.",
+            "Dere Sk.",
+            "Gelincik Sk.",
+            "İsimsiz11",
+            "İsimsiz12",
+            "İsimsiz38",
+            "Karanfil Sk.",
+            "Mehmet Akif Cd.",
+            "Mithatpaşa Sk.",
+            "Ordu Sk.",
+            "Şen Sk.",
+            "Turan Sk.",
+            "Zübeyde Hanım Cd."
+          ],
+          "Samsacı": [
+            "Bayır Sk.",
+            "İsimsiz9",
+            "Karcılar Sk.",
+            "Kazım Karabekir Cd.",
+            "Yassı Tepe Sk."
+          ]
+        },
+        "merkez": [
+          39.1798,
+          27.6036
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Kırkağaç",
+      "mahalleler": [
+        "Gelenbe"
+      ],
+      "baslangic": "2026-12-13T09:00+03:00",
+      "bitis": "2026-12-13T15:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3888937",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Gelenbe": [
+            "10/1. Sk.",
+            "13/1. Sk.",
+            "17. Sk.",
+            "18. Sk.",
+            "19. Sk.",
+            "20. Sk.",
+            "21. Sk.",
+            "23. Sk.",
+            "25. Sk.",
+            "Atatürk Cd.",
+            "BALIKESİR YOLU",
+            "İsimsiz 12223. Sk.",
+            "İsimsiz 26912. Sk.",
+            "İsimsiz37",
+            "İsimsiz57",
+            "İsimsiz58",
+            "Menderes Cd.",
+            "Vatan Cd."
+          ]
+        },
+        "merkez": [
+          39.1739,
+          27.8479
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Akhisar",
+      "mahalleler": [
+        "Hacı İshak",
+        "Hürriyet"
+      ],
+      "baslangic": "2026-12-13T09:30+03:00",
+      "bitis": "2026-12-13T15:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3889829",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Hacı İshak": [
+            "20. blok",
+            "İsimsiz260",
+            "İsimsiz264",
+            "Karaosmanoğlu Sanayi Sitesi",
+            "Nuri Giyik Sanayi Sitesi 25. Blok Küme Evleri",
+            "Yeni Sanayi Sitesi 10. Blok Sk.",
+            "Yeni Sanayi Sitesi 12. Blok Sk.",
+            "Yeni Sanayi Sitesi 13. Blok Sk.",
+            "Yeni Sanayi Sitesi 14. Blok Sk.",
+            "Yeni Sanayi Sitesi 15. Blok Sk.",
+            "Yeni Sanayi Sitesi 17. Blok Küme Evleri",
+            "Yeni Sanayi Sitesi 18. Blok Sk.",
+            "Yeni Sanayi Sitesi 19. Blok Sk.",
+            "Yeni Sanayi Sitesi 21. Blok Küme Evleri",
+            "Yeni Sanayi Sitesi 22. Blok Küme Evleri",
+            "Yeni Sanayi Sitesi 24. Blok Sk.",
+            "Yeni Sanayi Sitesi 25. Blok Sk.",
+            "Yeni Sanayi Sitesi 26. Blok Sk.",
+            "Yeni Sanayi Sitesi 27. Blok Sk.",
+            "Yeni Sanayi Sitesi 28. Blok Sk.",
+            "Yeni Sanayi Sitesi 29. Blok Sk.",
+            "Yeni Sanayi Sitesi 30. Blok Sk.",
+            "Yeni Sanayi Sitesi 31. Blok Sk.",
+            "Yeni Sanayi Sitesi 32. Blok Küme Evleri",
+            "Yeni Sanayi Sitesi 33. Blok Sk.",
+            "Yeni Sanayi Sitesi 34. Blok Küme Evleri",
+            "Yeni Sanayi Sitesi 5. Blok Sk.",
+            "Yeni Sanayi Sitesi 6. Blok Sk.",
+            "Yeni Sanayi Sitesi 9. Blok Küme Evleri"
+          ],
+          "Hürriyet": [
+            "15. Şehit Polis Cemal Ilgaz Cd.",
+            "15/1. Sk."
+          ]
+        },
+        "merkez": [
+          38.8916,
+          27.841
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Demirci",
+      "mahalleler": [
+        "Doktor Mehmet Akarsu"
+      ],
+      "baslangic": "2026-12-13T16:30+03:00",
+      "bitis": "2026-12-13T18:30+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3889973",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Doktor Mehmet Akarsu": []
+        },
+        "merkez": [
+          39.0357,
+          28.6516
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Turgutlu",
+      "mahalleler": [
+        "Albayrak",
+        "Altay",
+        "Atatürk",
+        "Bozkurt",
+        "Cumhuriyet",
+        "İstasyonaltı",
+        "İstiklal",
+        "Kurtuluş",
+        "Mustafa Kemal",
+        "Özyurt",
+        "Şehitler",
+        "Turan",
+        "Turgutlar",
+        "Yedi Eylül",
+        "Yeni",
+        "Yiğitler",
+        "Yıldırım",
+        "Yılmazlar"
+      ],
+      "baslangic": "2026-12-14T02:00+03:00",
+      "bitis": "2026-12-14T03:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3890207",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Albayrak": [
+            "Hatboyu Sk.",
+            "Piyaleoğlu Cd."
+          ],
+          "Altay": [
+            "Altay Meydanı",
+            "Atatürk Blv.",
+            "Ateş Sk.",
+            "Bilgi Sk.",
+            "Cevdet Öktem Cd.",
+            "Dilek Sk.",
+            "Dömeke Sk.",
+            "Dumlupınar Sk.",
+            "Eczane Sk.",
+            "Fırat Sk.",
+            "Hekim Sk.",
+            "Kavaflar Sk.",
+            "Keresteciler Sk.",
+            "Kılavuz Sk.",
+            "Manifaturacılar Sk.",
+            "Mersin Sk.",
+            "Piyaleoğlu Cd.",
+            "Şehitler Yolu Cd.",
+            "Selçuk Sk.",
+            "Sevinç Sk.",
+            "Tenekeciler Sk.",
+            "Tınaztepe Sk.",
+            "Tuhafiyeciler Sk.",
+            "Yedieylül Yolu Cd.",
+            "Zahireciler Sk."
+          ],
+          "Atatürk": [
+            "Acıbadem Yolu Cd.",
+            "Kurultay Sk.",
+            "Pazar Yeri"
+          ],
+          "Bozkurt": [
+            "Atmaca Sk.",
+            "Bayram Sk.",
+            "İnan Sk.",
+            "Karaman Sk.",
+            "Konak Sk.",
+            "Limoncu Sk.",
+            "Nişancılar Sk.",
+            "Şehitler Yolu Cd.",
+            "Tunç Sk."
+          ],
+          "Cumhuriyet": [
+            "Cumhuriyet Cd.",
+            "Diziciler Sk.",
+            "Doğaniç Sk.",
+            "Eski Kervan Yolu Sk.",
+            "Eski Manisa Yolu Cd.",
+            "Göktürk Sk.",
+            "Karaca Sk.",
+            "Kervan Yolu Cd.",
+            "Kurşun Sk.",
+            "Okçular Sk.",
+            "Şehit Tolga Artuğ Sk.",
+            "Türkmen Yolu Cd."
+          ],
+          "İstasyonaltı": [
+            "İsimsiz102",
+            "Kooperatif Sk.",
+            "Küme Evler",
+            "Kuş Okmanı Küme Evleri"
+          ],
+          "İstiklal": [
+            "Akbaş Sk.",
+            "Altıntaş Sk.",
+            "Arıcılar Sk.",
+            "Atatürk Blv.",
+            "Cevdet Öktem Cd.",
+            "Cevizli Sk.",
+            "Dikiş Yurdu Sk.",
+            "Doğan Sk.",
+            "Eren Bülbül Sk.",
+            "Gündüz Sk.",
+            "Kapılı Sk.",
+            "Keklik Sk.",
+            "Mercan Sk.",
+            "Pamuk Sk.",
+            "Piyaleoğlu Cd.",
+            "Şehit İbrahim Deri Sk.",
+            "Şehitler Yolu Cd.",
+            "Selvili Sk.",
+            "Sevinç Meydanı Sk.",
+            "Ülkü Sk.",
+            "Üzümcüler Sk.",
+            "Yalova Sk."
+          ],
+          "Kurtuluş": [
+            "Akkavak Sk.",
+            "Akyer Sk.",
+            "Aras Sk.",
+            "Bağcılar Sk.",
+            "Çiftçiler Sk.",
+            "Çınarlı Meydanı",
+            "Gediz Sk.",
+            "Gölüstü Sk.",
+            "Hatuniye Sk.",
+            "Hürriyet Sk.",
+            "İsimsiz1",
+            "İsmet Karakaş Sk.",
+            "Karaağaç Yolu Cd.",
+            "Kurudere Sk.",
+            "Menekşe Sk.",
+            "Nergiz Sk.",
+            "Osman Öztaş Sk.",
+            "Şehit Oğuz Erbay Sk.",
+            "Şehitler Yolu Cd.",
+            "Turgutlar Yolu Cd.",
+            "Vardar Sk.",
+            "Yaka Sk.",
+            "Yasemin Sk."
+          ],
+          "Mustafa Kemal": [
+            "2. Çam Sk.",
+            "Acıbadem Yolu Cd.",
+            "Ada Sk.",
+            "Adalı Sk.",
+            "Akça Sk.",
+            "Akdemir Sk.",
+            "Barut Sk.",
+            "Bilen Sk.",
+            "Çağlar Sk.",
+            "Çağrı Sk.",
+            "Çankaya Sk.",
+            "Çözüm Sk.",
+            "Dilara sk.",
+            "Diyar Sk.",
+            "Duygu Sk.",
+            "Eker Sk.",
+            "Gürbüz Sk.",
+            "Güzin Sk.",
+            "Hazar Sk.",
+            "İnci Sk.",
+            "İsimsiz 20888. Sk.",
+            "Kervan Yolu Cd.",
+            "Kübra Sk.",
+            "Kültür Sk.",
+            "Mevsim Sk.",
+            "Niğbolu Sk.",
+            "Osmanlı Sk.",
+            "Özlem Sk.",
+            "Şahinler Sk.",
+            "Sakarya Sk.",
+            "Semerkant Sk.",
+            "Setüstü Sk.",
+            "Simge Sk.",
+            "Sirvan Sk.",
+            "Tukaş Çıkmazı Sk.",
+            "Uygar Sk.",
+            "Yeliz Sk.",
+            "Yener Sk.",
+            "Yeşilyol Sk.",
+            "Yunus Sk."
+          ],
+          "Özyurt": [
+            "Atatürk Blv.",
+            "Çanakkale Sk.",
+            "Ceylan Sk.",
+            "Eren Bülbül Sk.",
+            "Göksu Sk.",
+            "Harekatı Milliye Sk.",
+            "İklim Sk.",
+            "Keklik Sk.",
+            "Kocatepe Sk.",
+            "Piyaleoğlu Cd.",
+            "Şehit Ekrem Kaygısız Sk.",
+            "Şehitler Yolu Cd.",
+            "Sümbül Sk.",
+            "Yayla Sk.",
+            "Zafer Sk."
+          ],
+          "Şehitler": [
+            "Açelya Sk.",
+            "Ağaçlı Sk.",
+            "Akdeniz Sk.",
+            "Akyer Sk.",
+            "Alp Sk.",
+            "Altay Meydanı",
+            "Ankara Asfaltı Cd.",
+            "Billur Sk.",
+            "Çamlıyol Sk.",
+            "Çapar Sk.",
+            "Ceyhan Sk.",
+            "Çiçek Sk.",
+            "Çiftçiler Sk.",
+            "Çiğdem Sk.",
+            "Civan Sk.",
+            "Çınar Sk.",
+            "Çınarcık Sk.",
+            "Ege Sk.",
+            "Gaffar Okkan Sk.",
+            "Gülhan Sk.",
+            "Hürriyet Sk.",
+            "İsimsiz108",
+            "Kamer Sk.",
+            "Karaağaç Yolu Cd.",
+            "Korkusuz Sk.",
+            "Liman Sk.",
+            "Mehter Sk.",
+            "Meşe Sk.",
+            "Minik Sk.",
+            "Nergiz Sk.",
+            "Nil Sk.",
+            "Nurlu Sk.",
+            "Özceylan Sk.",
+            "Özgün Sk.",
+            "Papatya Sk.",
+            "Poyraz Sk.",
+            "Sabuncu Sk.",
+            "Şehit Oğuz Erbay Sk.",
+            "Şehitler Yolu Cd.",
+            "Servi Sk.",
+            "Tezcan Sk.",
+            "Ünler Sk.",
+            "Yakıcı Sk.",
+            "Yasemin Sk.",
+            "Yedieylül Yolu Cd.",
+            "Yeşim Sk.",
+            "Zirve Sk.",
+            "Zümrüt Sk."
+          ],
+          "Turan": [
+            "Akçakmak Yolu Cd.",
+            "Alpaslan Sk.",
+            "Altın Irmak Sk.",
+            "Atatürk Blv.",
+            "Badem Sk.",
+            "Bahçivan Sk.",
+            "Baltacı Mahmut Yolu Cd.",
+            "Bıldırcın Sk.",
+            "Cesur Sk.",
+            "Cumhuriyet Cd.",
+            "Eczane Sk.",
+            "Eski Manisa Yolu Cd.",
+            "Et Hali Sk.",
+            "Güler Sk.",
+            "Gümüş Sk.",
+            "Kavaflar Sk.",
+            "Keçeciler Sk.",
+            "Kılınç Sk.",
+            "Kumru Sk.",
+            "Kurultay Sk.",
+            "Kuvayi Milliye Sk.",
+            "Lonca Sk.",
+            "Mangaltepe Sk.",
+            "Okçular Sk.",
+            "Özbek Sk.",
+            "Pazar Sk.",
+            "Sebze Hali Sk.",
+            "Sevgi Sk.",
+            "Yapıncak Sk."
+          ],
+          "Turgutlar": [
+            "Alakuş Sk.",
+            "Aydemir Sk.",
+            "Bayram Sk.",
+            "Çınarlı Meydanı",
+            "Develi Sk.",
+            "Gülbahçe Sk.",
+            "Kalkan Sk.",
+            "Kaplan Sk.",
+            "Kırlangıç Sk.",
+            "Sart Sk.",
+            "Şehit Samet Yılmaz Sk.",
+            "Şehitler Yolu Cd.",
+            "Turgutlar Yolu Cd.",
+            "Yaşar Sk."
+          ],
+          "Yedi Eylül": [
+            "Altın Irmak Sk.",
+            "Aygün Sk.",
+            "Ayyıldız Sk.",
+            "Badem Sk.",
+            "Burç Sk.",
+            "Burcu Sk.",
+            "Çam Sk.",
+            "Cengiz Topel Sk.",
+            "Cumhuriyet Cd.",
+            "Emel Sk.",
+            "Eren Sk.",
+            "Ergin Sk.",
+            "Ertan Sk.",
+            "Eski Manisa Yolu Cd.",
+            "Fatih Sk.",
+            "Gonca Sk.",
+            "Hun Sk.",
+            "Işık Sk.",
+            "Kervan Yolu Cd.",
+            "Kurul Sk.",
+            "Kurultay Sk.",
+            "Kutluk Sk.",
+            "Kuzu Sk.",
+            "Kuzucuk Sk.",
+            "Nilgün Sk.",
+            "Oğuz Sk.",
+            "Özsoy Sk.",
+            "Profesör Şükrü Elçin Sk.",
+            "Şahan Sk.",
+            "Sanat Sk.",
+            "Sanatçılar Sk.",
+            "Sergen Sk.",
+            "Serhat Sk.",
+            "Timur Sk.",
+            "Tufan Sk.",
+            "Tunca Sk.",
+            "Ural Sk."
+          ],
+          "Yeni": [
+            "Eski Kervan Yolu Sk.",
+            "Eski Manisa Yolu Cd.",
+            "Göçmen Sk."
+          ],
+          "Yiğitler": [
+            "Akın Sk.",
+            "Ankara Sk.",
+            "Atatürk Blv.",
+            "Bahar Sk.",
+            "Çavuş Sk.",
+            "Harekatı Milliye Sk.",
+            "Hatboyu Sk.",
+            "İsimsiz 16525. Sk.",
+            "Kelleci Sk.",
+            "Mert Sk.",
+            "Onbaşı Sk.",
+            "Piyaleoğlu Cd.",
+            "Saban Sk.",
+            "Şehit Ekrem Kaygısız Sk.",
+            "Tuna Sk.",
+            "Ülker Sk.",
+            "Yan Sk.",
+            "Yeşil Geçit Sk."
+          ],
+          "Yıldırım": [
+            "Alankuyu Sk.",
+            "Alpaslan Sk.",
+            "Altın Sk.",
+            "Arslan Sk.",
+            "Asya Sk.",
+            "Atatürk Blv.",
+            "Atıcılar Sk.",
+            "Badem Sk.",
+            "Çam Sk.",
+            "Çatalçeşme Çıkmazı Sk.",
+            "Cesur Sk.",
+            "Çetin Sk.",
+            "Çimentepe Sk.",
+            "Cumhuriyet Cd.",
+            "Fıstık Sk.",
+            "Gar Sk.",
+            "Gümüş Sk.",
+            "Hacı Bayram Veli Sk.",
+            "Hastane Servis Yolu Sk.",
+            "Hatip Sk.",
+            "Kayası Sk.",
+            "Kemer Sk.",
+            "Kervan Yolu Cd.",
+            "Kuvayi Milliye Sk.",
+            "Özyiğit Sk.",
+            "Şair Ahmet Kabaklı Sk.",
+            "Sakarya Sk.",
+            "Sevgi Sk.",
+            "Simge Sk.",
+            "Turan Sk.",
+            "Varna Sk.",
+            "Vatansever Sk.",
+            "Yalı Sk.",
+            "Yan Sk.",
+            "Yeşil Yol Sk.",
+            "Yeşilırmak Sk."
+          ],
+          "Yılmazlar": [
+            "Altay Meydanı",
+            "Dibek Sk.",
+            "Muratdağı Sk.",
+            "Yedieylül Yolu Cd."
+          ]
+        },
+        "merkez": [
+          38.5027,
+          27.7066
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Saruhanlı",
+      "mahalleler": [
+        "Kurtuluş",
+        "Şehitler"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "AG Box SDK Abone Çıkış Sigorta Atığı",
+      "kaynak_kayit_id": "3891190",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Kurtuluş": [
+            "Atatürk Cd.",
+            "Çabuk Sk.",
+            "Ercan Sk.",
+            "Hatay Cd.",
+            "Hükümet Cd.",
+            "İnce Sk.",
+            "Şahin Sk.",
+            "Sakarya Cd.",
+            "Yiğit Sk."
+          ],
+          "Şehitler": [
+            "Atatürk Cd.",
+            "Beydere Cd."
+          ]
+        },
+        "merkez": [
+          38.7333,
+          27.5498
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Akhisar",
+      "mahalleler": [
+        "Efendi"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891067",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Efendi": [
+            "280. Sk.",
+            "280/9. Sk.",
+            "382. Sk.",
+            "382/1. Sk.",
+            "382/2. Sk."
+          ]
+        },
+        "merkez": [
+          38.9376,
+          27.8488
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Soma",
+      "mahalleler": [
+        "Çavdır",
+        "Karakurt",
+        "Şair Eşref",
+        "Tevfikiye"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3886775",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Çavdır": [],
+          "Karakurt": [],
+          "Şair Eşref": [],
+          "Tevfikiye": [
+            "İlyaslar Yolu"
+          ]
+        },
+        "merkez": [
+          39.103,
+          27.766
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Akhisar",
+      "mahalleler": [
+        "Efendi"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891069",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Efendi": [
+            "280. Sk.",
+            "381. Sk.",
+            "382. Sk."
+          ]
+        },
+        "merkez": [
+          38.9348,
+          27.8478
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Sarıgöl",
+      "mahalleler": [
+        "Bahadırlar",
+        "Baharlar"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891443",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Bahadırlar": [
+            "Sudeposu Küme Evleri"
+          ],
+          "Baharlar": [
+            "Baharlar Sk.",
+            "İsimsiz 21543. Sk.",
+            "İsimsiz11",
+            "İsimsiz18",
+            "İsimsiz19",
+            "İsimsiz51",
+            "Patika"
+          ]
+        },
+        "merkez": [
+          38.2034,
+          28.759
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "mahalleler": [
+        "Gökeyüp"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891563",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Gökeyüp": [
+            "Bağkuzu Küme Evleri",
+            "GÖKEYÜP KÖY İÇ YOLU",
+            "İsimsiz36",
+            "İsimsiz37",
+            "İsimsiz38",
+            "İsimsiz39",
+            "İsimsiz40",
+            "İsimsiz51"
+          ]
+        },
+        "merkez": [
+          38.6876,
+          28.3016
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Alaşehir",
+      "mahalleler": [
+        "Killik"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891438",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Killik": [
+            "AKASYA",
+            "Alaşehir Cd.",
+            "Bahçelievler Sk.",
+            "Dere Sk.",
+            "Faik Bey Cd.",
+            "Kavunluk Sk.",
+            "Kır Sk.",
+            "Melek Sk.",
+            "Sağlık Ocağı Sk.",
+            "Şehitler Sk.",
+            "Ufuk Sk."
+          ]
+        },
+        "merkez": [
+          38.3777,
+          28.6161
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Akhisar",
+      "mahalleler": [
+        "Seğirdim",
+        "Şehitler"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891476",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Seğirdim": [
+            "Çaltılıçukur Sk."
+          ],
+          "Şehitler": [
+            "İsimsiz10",
+            "İsimsiz11",
+            "İsimsiz9",
+            "Şehitler Köyü İç Yolu"
+          ]
+        },
+        "merkez": [
+          38.9015,
+          27.9358
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "mahalleler": [
+        "Atatürk",
+        "Zafer"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3891395",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Atatürk": [
+            "549. Sk.",
+            "575. Sk.",
+            "577. Sk.",
+            "579. Sk.",
+            "581. Sk.",
+            "585. Sk.",
+            "662. Sk.",
+            "676. Sk."
+          ],
+          "Zafer": [
+            "548.sok",
+            "549. Sk.",
+            "579. Sk.",
+            "583. Sk.",
+            "585. Sk.",
+            "659. Sk.",
+            "669. Sk.",
+            "676. Sk.",
+            "678. Sk.",
+            "680. Sk.",
+            "686. Sk.",
+            "688. Sk.",
+            "690. Sk.",
+            "704. Sk.",
+            "706. Sk."
+          ]
+        },
+        "merkez": [
+          38.4941,
+          28.1334
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Alaşehir",
+      "mahalleler": [
+        "Killik",
+        "Serinyayla"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891431",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Killik": [],
+          "Serinyayla": [
+            "Carık Alabaş Sk.",
+            "isimsiz",
+            "İsimsiz11",
+            "İsimsiz12",
+            "İsimsiz13",
+            "İsimsiz14",
+            "İsimsiz145",
+            "İsimsiz15",
+            "İsimsiz16",
+            "İsimsiz19",
+            "İsimsiz22",
+            "İsimsiz24",
+            "Serinyayla Köyü İç Yolu",
+            "Serinyayla Köyü İçyolu",
+            "Serinyayla Köyü Yolu"
+          ]
+        },
+        "merkez": [
+          38.3928,
+          28.6436
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Yunusemre",
+      "mahalleler": [
+        "Akgedik",
+        "Emlakdere",
+        "Gürle",
+        "Keçiliköy OSB"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T15:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891506",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Akgedik": [],
+          "Emlakdere": [
+            "Emlakdere Köyü İç Yolu",
+            "İsimsiz 12799. Sk.",
+            "İsimsiz 15500. Sk.",
+            "İsimsiz 18039. Sk.",
+            "İsimsiz1",
+            "İsimsiz14",
+            "İsimsiz15",
+            "İsimsiz2",
+            "İsimsiz3",
+            "İsimsiz4",
+            "İsimsiz8",
+            "KAYAPINAR KEÇİLİKÖY",
+            "YUKARI",
+            "yukarı emlakdere",
+            "Yukarı Küme Evleri"
+          ],
+          "Gürle": [
+            "Gürle Sk."
+          ],
+          "Keçiliköy OSB": [
+            "KAYAPINAR KEÇİLİKÖY"
+          ]
+        },
+        "merkez": [
+          38.6136,
+          27.3215
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Köprübaşı",
+      "mahalleler": [
+        "Akçaalan",
+        "Azimli",
+        "Dikilitaş"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T15:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3890169",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Akçaalan": [
+            "Akçaalan",
+            "Çakallar Sk.",
+            "İsimsiz 15873. Sk."
+          ],
+          "Azimli": [],
+          "Dikilitaş": [
+            "Akçaalan",
+            "DİKİLİTAŞ"
+          ]
+        },
+        "merkez": [
+          38.8623,
+          28.3825
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Saruhanlı",
+      "mahalleler": [
+        "Cambazlı",
+        "Derici",
+        "Kargın",
+        "Kestelli",
+        "Mandallı",
+        "Tekelioğlu"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3891049",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Cambazlı": [],
+          "Derici": [
+            "Derici Köyü İç Yolu",
+            "Derici Köyü Yolu",
+            "İsimsiz1",
+            "İsimsiz11",
+            "İsimsiz7",
+            "İsimsiz9"
+          ],
+          "Kargın": [],
+          "Kestelli": [],
+          "Mandallı": [
+            "İsimsiz 14267. Sk.",
+            "İsimsiz28",
+            "İsimsiz29",
+            "İsimsiz30",
+            "İsimsiz33",
+            "İsimsiz34",
+            "İsimsiz35",
+            "İsimsiz36",
+            "İsimsiz37",
+            "İsimsiz38",
+            "İsimsiz39",
+            "Mandallı Köyü İç Yolu",
+            "Mandallı Köyü Yolu",
+            "Saruhanlı Salihli Yolu"
+          ],
+          "Tekelioğlu": []
+        },
+        "merkez": [
+          38.6016,
+          27.8731
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Gördes",
+      "mahalleler": [
+        "Beşeylül",
+        "Cuma",
+        "Divan"
+      ],
+      "baslangic": "2026-12-14T11:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3889814",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Beşeylül": [
+            "Halil Zeybek Cd."
+          ],
+          "Cuma": [
+            "Atatürk Cd.",
+            "Murat Sk.",
+            "Şehit Jandarma Astsubay Üstçavuş Özgür Artunç Blv.",
+            "Şehit Pilot Bahri Önser Cd."
+          ],
+          "Divan": [
+            "23 Nisan Cd.",
+            "Adalet Cd.",
+            "Atatürk Cd.",
+            "Gölkaşı Cd.",
+            "İrfan Sk.",
+            "İstiklal Cd.",
+            "Mehmet Akif Ersoy Cd.",
+            "Şehit Pilot Bahri Önser Cd.",
+            "Yıldız Sk."
+          ]
+        },
+        "merkez": [
+          38.9327,
+          28.2908
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Alaşehir",
+      "mahalleler": [
+        "Azıtepe"
+      ],
+      "baslangic": "2026-12-14T11:00+03:00",
+      "bitis": "2026-12-14T15:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891452",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Azıtepe": [
+            "Azıtepe Köyü İç Yolu",
+            "Azıtepe Köyü Yolu",
+            "Bünyanosmaniye Köyü İç Yolu",
+            "Çam Sk.",
+            "Cami Sk.",
+            "İsimsiz26",
+            "İsimsiz27",
+            "İsimsiz28",
+            "İsimsiz32",
+            "İsimsiz33",
+            "İsimsiz38",
+            "İsimsiz8",
+            "İsimsiz9",
+            "Mezarlık Sk."
+          ]
+        },
+        "merkez": [
+          38.3174,
+          28.4074
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Turgutlu",
+      "mahalleler": [
+        "Mustafa Kemal"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3890162",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Mustafa Kemal": [
+            "Ada Sk.",
+            "Adalı Sk.",
+            "Akça Sk.",
+            "Akdemir Sk.",
+            "Barut Sk.",
+            "Bilen Sk.",
+            "Çağlar Sk.",
+            "Çağrı Sk.",
+            "Çankaya Sk.",
+            "Çözüm Sk.",
+            "Dilara sk.",
+            "Diyar Sk.",
+            "Eker Sk.",
+            "Güzin Sk.",
+            "Hazar Sk.",
+            "İsimsiz 20888. Sk.",
+            "Kübra Sk.",
+            "Kültür Sk.",
+            "Mevsim Sk.",
+            "Niğbolu Sk.",
+            "Osmanlı Sk.",
+            "Şahinler Sk.",
+            "Semerkant Sk.",
+            "Setüstü Sk.",
+            "Simge Sk.",
+            "Sirvan Sk.",
+            "Uygar Sk.",
+            "Yeliz Sk.",
+            "Yener Sk."
+          ]
+        },
+        "merkez": [
+          38.5098,
+          27.6944
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Turgutlu",
+      "mahalleler": [
+        "Derbent",
+        "Sarıbey",
+        "Urganlı"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3891053",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Derbent": [],
+          "Sarıbey": [
+            "Sarıbey Köyü İç Yolu"
+          ],
+          "Urganlı": []
+        },
+        "merkez": [
+          38.534,
+          27.781
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Şehzadeler",
+      "mahalleler": [
+        "Aşağıçobanisa",
+        "Sancaklıçeşmebaşı",
+        "Sancaklıkayadibi",
+        "Yukarıçobanisa"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891410",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Aşağıçobanisa": [
+            "1. Vatan Cd.",
+            "Akasya Sk.",
+            "Ardıç Çk.",
+            "Aşağıçobanisa köyü iç yolu",
+            "Bağlar Cd.",
+            "Bahçe Değirmeni Küme Evleri",
+            "Bahçeli Sk.",
+            "Çam 2. Sk.",
+            "Cam Sk.",
+            "Camii Sk.",
+            "Çamlık Sk.",
+            "Çarşı Sk.",
+            "Çay Sk.",
+            "Çeşme Sk.",
+            "Cevizli Çk.",
+            "Ceyhan Sk.",
+            "Çınar Sk.",
+            "Cumhuriyet Cd.",
+            "Demir Sk.",
+            "Dere Sk.",
+            "dere sokak",
+            "Dereboyu Sk.",
+            "Dutlu Sk.",
+            "Elmalı Sk.",
+            "Ergene Çk.",
+            "Erguvan Çk.",
+            "Feslihan Sk.",
+            "Fidanlık Sk.",
+            "Filiz Sk.",
+            "Gül Sk.",
+            "Gümüş Sk.",
+            "Hisar Sk.",
+            "İnkılap Cd.",
+            "İsimsiz10",
+            "İsimsiz14",
+            "İsimsiz15",
+            "İsimsiz20",
+            "İsimsiz22",
+            "İsimsiz23",
+            "İsimsiz27",
+            "İsimsiz46",
+            "İsimsiz48",
+            "İstasyon Sk.",
+            "Kanal Sk.",
+            "Karanfil Sk.",
+            "Karaosmanoğlu Cd.",
+            "Kasaba Cd.",
+            "Kaynak Sk.",
+            "Kiraz Sk.",
+            "Kızılcık Sk.",
+            "Kuru Sk.",
+            "Kuyu Alan Sk.",
+            "Lale Sk.",
+            "Leylak Sk.",
+            "Manolya Sk.",
+            "Meriç Sk.",
+            "Narlı Sk.",
+            "Nilüfer Sk.",
+            "Papatya Sk.",
+            "Pınar Sk.",
+            "Pırlanta Sk.",
+            "Sakarya Sk.",
+            "Sanayii Sk.",
+            "Selvili Çk.",
+            "Sergi Sk.",
+            "Sinema Sk.",
+            "Şirin Sk.",
+            "Spil Sk.",
+            "Sümbül Sk.",
+            "Tepe Sk.",
+            "Ülkü Sk.",
+            "Varol Sk.",
+            "Vatan Cd.",
+            "Yasemin 1. Sk.",
+            "Yayla Sk.",
+            "Yonca Sk.",
+            "Zafer Cd.",
+            "Zeytinlik Çk. Sk."
+          ],
+          "Sancaklıçeşmebaşı": [
+            "örnekköy k.evler"
+          ],
+          "Sancaklıkayadibi": [],
+          "Yukarıçobanisa": [
+            "Şirin Sk.",
+            "Yukarıçobanisa Köyü İç Yolu"
+          ]
+        },
+        "merkez": [
+          38.5638,
+          27.5668
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Şehzadeler",
+      "mahalleler": [
+        "Aşağıçobanisa",
+        "Ayvacık",
+        "Sancaklıçeşmebaşı",
+        "Sancaklıkayadibi",
+        "Turgut Özal",
+        "Yukarıçobanisa"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891422",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Aşağıçobanisa": [],
+          "Ayvacık": [
+            "ayvacık iç yolu",
+            "Ayvacık Köyü İç Yolu",
+            "Ayvacık Köyü Yolu",
+            "İsimsiz1",
+            "İsimsiz10",
+            "İsimsiz13",
+            "İsimsiz8"
+          ],
+          "Sancaklıçeşmebaşı": [
+            "İsimsiz1",
+            "İsimsiz26",
+            "İsimsiz27",
+            "İsimsiz29",
+            "İsimsiz30",
+            "İsimsiz31",
+            "İsimsiz32",
+            "Manisa Turgutlu Yolu",
+            "sancaklı çeşmebaşı",
+            "Sancaklıçeşmebaşı Köyü İç Yolu",
+            "Sancaklıçeşmebaşı sk",
+            "Yukarıçobanisa Köyü İç Yolu"
+          ],
+          "Sancaklıkayadibi": [
+            "İsimsiz3",
+            "İsimsiz4",
+            "İsimsiz5",
+            "İsimsiz6",
+            "İsimsiz8",
+            "Sancaklıkayadibi Köyü İç Yolu"
+          ],
+          "Turgut Özal": [
+            "Harmandalı Küme Evleri",
+            "Hasırcı Küme Evleri",
+            "İsimsiz137"
+          ],
+          "Yukarıçobanisa": [
+            "İsimsiz8",
+            "Kasaba Cd.",
+            "Manisa Turgutlu Yolu",
+            "Şirin Sk.",
+            "Yukarıçobanisa Köyü İç Yolu"
+          ]
+        },
+        "merkez": [
+          38.5562,
+          27.5207
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Saruhanlı",
+      "mahalleler": [
+        "Dilek",
+        "Hacırahmanlı",
+        "Halitpaşa",
+        "İshakçelebi",
+        "İstasyon",
+        "Kapaklı",
+        "Kayışlar",
+        "Kumkuyucak",
+        "Lütfiye",
+        "Nuriye",
+        "Sazoba",
+        "Tirkeş"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T11:00+03:00",
+      "aciklama": "Atlama Jumper Arızası",
+      "kaynak_kayit_id": "3889866",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Dilek": [],
+          "Hacırahmanlı": [],
+          "Halitpaşa": [],
+          "İshakçelebi": [],
+          "İstasyon": [],
+          "Kapaklı": [
+            "İsimsiz32"
+          ],
+          "Kayışlar": [
+            "İsimsiz1",
+            "İsimsiz2"
+          ],
+          "Kumkuyucak": [
+            "İsimsiz 27951. Sk.",
+            "İsimsiz11",
+            "İsimsiz15",
+            "İsimsiz27",
+            "İsimsiz30",
+            "İsimsiz32",
+            "İsimsiz39",
+            "Sazoba Köyü İç Yolu"
+          ],
+          "Lütfiye": [
+            "İsimsiz1",
+            "İsimsiz15",
+            "İsimsiz2",
+            "Lütfiye Köyü İç Yolu"
+          ],
+          "Nuriye": [
+            "İsimsiz 18458. Sk.",
+            "İsimsiz21",
+            "Yedi Eylül Cd."
+          ],
+          "Sazoba": [
+            "İsimsiz35",
+            "Sazoba Köyü İç Yolu"
+          ],
+          "Tirkeş": [
+            "İsimsiz 32435. Sk.",
+            "İsimsiz33"
+          ]
+        },
+        "merkez": [
+          38.769,
+          27.7418
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Turgutlu",
+      "mahalleler": [
+        "Yedi Eylül",
+        "Yıldırım"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891298",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Yedi Eylül": [
+            "Badem Sk.",
+            "Çam Sk.",
+            "Cumhuriyet Cd."
+          ],
+          "Yıldırım": [
+            "Alankuyu Sk.",
+            "Alpaslan Sk.",
+            "Atıcılar Sk.",
+            "Çam Sk.",
+            "Çatalçeşme Çıkmazı Sk.",
+            "Çetin Sk.",
+            "Çimentepe Sk.",
+            "Cumhuriyet Cd.",
+            "Hacı Bayram Veli Sk.",
+            "Hastane Servis Yolu Sk.",
+            "Kayası Sk.",
+            "Şair Ahmet Kabaklı Sk.",
+            "Sakarya Sk.",
+            "Sevgi Sk.",
+            "Varna Sk.",
+            "Yeşilırmak Sk."
+          ]
+        },
+        "merkez": [
+          38.5056,
+          27.7058
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Sarıgöl",
+      "mahalleler": [
+        "Afşar",
+        "Bahçeliköy",
+        "Delemenler",
+        "Girelli",
+        "Gülenyaka",
+        "Hacıaliler",
+        "Subaşı",
+        "Üzümlü"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T15:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891447",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Afşar": [
+            "Bahçearası Sk.",
+            "Değirmendere Sk.",
+            "İsimsiz 17930. Sk.",
+            "İsimsiz 21101. Sk.",
+            "İsimsiz 21103. Sk.",
+            "İsimsiz1",
+            "İsimsiz11",
+            "İsimsiz13",
+            "İsimsiz17",
+            "İsimsiz19",
+            "İsimsiz20",
+            "İsimsiz26",
+            "İsimsiz3",
+            "İsimsiz30",
+            "İsimsiz31",
+            "İsimsiz34",
+            "İsimsiz35",
+            "İsimsiz37",
+            "İsimsiz38",
+            "İsimsiz39",
+            "İsimsiz40",
+            "İsimsiz41",
+            "İsimsiz42",
+            "İsimsiz43",
+            "İsimsiz45",
+            "İsimsiz6",
+            "İsimsiz88",
+            "İsimsiz92",
+            "İsimsiz94",
+            "İsimsiz98",
+            "Patika"
+          ],
+          "Bahçeliköy": [],
+          "Delemenler": [
+            "Bahçearası Sk.",
+            "Çamlıca Sk.",
+            "Delemenler İç Yolu",
+            "delemenler ortahan sk",
+            "Denizli - Akhisar Yolu",
+            "Denizli Ödemiş Yolu",
+            "Dere Sk.",
+            "Güzelbahçe Sk.",
+            "Güzle Sk.",
+            "İSİMSİZ",
+            "İsimsiz 14455. Sk.",
+            "İsimsiz 26967. Sk.",
+            "İsimsiz 31542. Sk.",
+            "İsimsiz 32095. Sk.",
+            "İsimsiz 33557. Sk.",
+            "İsimsiz 33558. Sk.",
+            "İsimsiz1",
+            "İsimsiz102",
+            "İsimsiz108",
+            "İsimsiz109",
+            "İsimsiz110",
+            "İsimsiz111",
+            "İsimsiz14",
+            "İsimsiz18",
+            "İsimsiz180",
+            "İsimsiz185",
+            "İsimsiz19",
+            "İsimsiz204",
+            "İsimsiz210",
+            "İsimsiz23",
+            "İsimsiz24",
+            "İsimsiz26",
+            "İsimsiz261",
+            "İsimsiz264",
+            "İsimsiz265",
+            "İsimsiz266",
+            "İsimsiz267",
+            "İsimsiz268",
+            "İsimsiz269",
+            "İsimsiz27",
+            "İsimsiz270",
+            "İsimsiz271",
+            "İsimsiz272",
+            "İsimsiz273",
+            "İsimsiz278",
+            "İsimsiz29",
+            "İsimsiz30",
+            "İsimsiz33",
+            "İsimsiz39",
+            "İsimsiz4",
+            "İsimsiz42",
+            "İsimsiz47",
+            "İsimsiz48",
+            "İsimsiz5",
+            "İsimsiz50",
+            "İsimsiz51",
+            "İsimsiz55",
+            "İsimsiz66",
+            "İsimsiz68",
+            "İsimsiz7",
+            "İsimsiz71",
+            "İsimsiz75",
+            "İsimsiz78",
+            "İsimsiz95",
+            "İsimsiz96",
+            "İsimsiz98",
+            "Kenan Evren Paşa Sk.",
+            "Ortahan Sk."
+          ],
+          "Girelli": [
+            "Aydınçeşme Sk.",
+            "Denizli Ödemiş Yolu",
+            "Eski Girelli Sk.",
+            "Girelli Sk.",
+            "İsimsiz 22055. Sk.",
+            "İsimsiz 22153. Sk.",
+            "İsimsiz 31453. Sk.",
+            "İsimsiz 32010. Sk.",
+            "İsimsiz 33184. Sk.",
+            "İsimsiz 33185. Sk.",
+            "İsimsiz 33372. Sk.",
+            "İsimsiz 33451. Sk.",
+            "İsimsiz 33453. Sk.",
+            "İsimsiz 33455. Sk.",
+            "İsimsiz 33548. Sk.",
+            "İsimsiz 33549. Sk.",
+            "İsimsiz 33553. Sk.",
+            "İsimsiz10",
+            "İsimsiz106",
+            "İsimsiz109",
+            "İsimsiz11",
+            "İsimsiz110",
+            "İsimsiz113",
+            "İsimsiz115",
+            "İsimsiz116",
+            "İsimsiz118",
+            "İsimsiz119",
+            "İsimsiz12",
+            "İsimsiz122",
+            "İsimsiz124",
+            "İsimsiz13",
+            "İsimsiz130",
+            "İsimsiz131",
+            "İsimsiz133",
+            "İsimsiz135",
+            "İsimsiz136",
+            "İsimsiz137",
+            "İsimsiz138",
+            "İsimsiz144",
+            "İsimsiz145",
+            "İsimsiz146",
+            "İsimsiz148",
+            "İsimsiz149",
+            "İsimsiz150",
+            "İsimsiz151",
+            "İsimsiz156",
+            "İsimsiz157",
+            "İsimsiz158",
+            "İsimsiz159",
+            "İsimsiz16",
+            "İsimsiz160",
+            "İsimsiz162",
+            "İsimsiz164",
+            "İsimsiz18",
+            "İsimsiz20",
+            "İsimsiz21",
+            "İsimsiz22",
+            "İsimsiz23",
+            "İsimsiz24",
+            "İsimsiz26",
+            "İsimsiz27",
+            "İsimsiz28",
+            "İsimsiz29",
+            "İsimsiz30",
+            "İsimsiz31",
+            "İsimsiz32",
+            "İsimsiz35",
+            "İsimsiz36",
+            "İsimsiz37",
+            "İsimsiz38",
+            "İsimsiz39",
+            "İsimsiz41",
+            "İsimsiz42",
+            "İsimsiz43",
+            "İsimsiz44",
+            "İsimsiz45",
+            "İsimsiz47",
+            "İsimsiz50",
+            "İsimsiz53",
+            "İsimsiz54",
+            "İsimsiz55",
+            "İsimsiz56",
+            "İsimsiz57",
+            "İsimsiz59",
+            "İsimsiz62",
+            "İsimsiz65",
+            "İsimsiz66",
+            "İsimsiz7",
+            "İsimsiz70",
+            "İsimsiz73",
+            "İsimsiz74",
+            "İsimsiz79",
+            "İsimsiz8",
+            "İsimsiz80",
+            "İsimsiz81",
+            "İsimsiz82",
+            "İsimsiz85",
+            "İsimsiz88",
+            "İsimsiz89",
+            "İsimsiz9",
+            "İsimsiz90",
+            "İsimsiz92",
+            "İsimsiz93",
+            "İsimsiz99",
+            "Köprü Başı Sk.",
+            "Korudibi Sk.",
+            "Yenice Sk."
+          ],
+          "Gülenyaka": [
+            "Gülenyaka Köyü İç Yolu",
+            "İsimsiz 33371. Sk.",
+            "İsimsiz2",
+            "İsimsiz46",
+            "İsimsiz5",
+            "İsimsiz52"
+          ],
+          "Hacıaliler": [
+            "Çamlıca Sk.",
+            "Güzelbahçe Sk.",
+            "HACIALİLER",
+            "Hacıaliler Köyü İç Yolu",
+            "Hacıaliler Köyü Yolu",
+            "Haşimağa Sk.",
+            "İsimsiz 11914. Sk.",
+            "İsimsiz 13032. Sk.",
+            "İsimsiz 13995. Sk.",
+            "İsimsiz 14140. Sk.",
+            "İsimsiz 14205. Sk.",
+            "İsimsiz 14458. Sk.",
+            "İsimsiz 16690. Sk.",
+            "İsimsiz 22043. Sk.",
+            "İsimsiz 22293. Sk.",
+            "İsimsiz 22294. Sk.",
+            "İsimsiz 22296. Sk.",
+            "İsimsiz10",
+            "İsimsiz11",
+            "İsimsiz12",
+            "İsimsiz14",
+            "İsimsiz15",
+            "İsimsiz16",
+            "İsimsiz17",
+            "İsimsiz19",
+            "İsimsiz2",
+            "İsimsiz20",
+            "İsimsiz22",
+            "İsimsiz27",
+            "İsimsiz32",
+            "İsimsiz33",
+            "İsimsiz5",
+            "İsimsiz58",
+            "İsimsiz59",
+            "Ortahan Sk."
+          ],
+          "Subaşı": [
+            "İsimsiz 16097. Sk.",
+            "İsimsiz 16554. Sk.",
+            "İsimsiz 21385. Sk.",
+            "İsimsiz 21458. Sk.",
+            "İsimsiz 22355. Sk.",
+            "İsimsiz 22360. Sk.",
+            "İsimsiz10",
+            "İsimsiz11",
+            "İsimsiz12",
+            "İsimsiz13",
+            "İsimsiz14",
+            "İsimsiz15",
+            "İsimsiz16",
+            "İsimsiz18",
+            "İsimsiz19",
+            "İsimsiz2",
+            "İsimsiz20",
+            "İsimsiz22",
+            "İsimsiz23",
+            "İsimsiz24",
+            "İsimsiz25",
+            "İsimsiz26",
+            "İsimsiz28",
+            "İsimsiz29",
+            "İsimsiz30",
+            "İsimsiz31",
+            "İsimsiz32",
+            "İsimsiz33",
+            "İsimsiz35",
+            "İsimsiz4",
+            "İsimsiz40",
+            "İsimsiz49",
+            "İsimsiz5",
+            "İsimsiz50",
+            "İsimsiz51",
+            "İsimsiz52",
+            "İsimsiz55",
+            "İsimsiz57",
+            "İsimsiz6",
+            "İsimsiz7",
+            "İsimsiz8",
+            "İsimsiz9",
+            "Subaşı Köyü İç Yolu",
+            "Subaşı Yolu"
+          ],
+          "Üzümlü": [
+            "İsimsiz36",
+            "İsimsiz37",
+            "İsimsiz38"
+          ]
+        },
+        "merkez": [
+          38.2674,
+          28.6015
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Alaşehir",
+      "mahalleler": [
+        "Killik"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891439",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Killik": [
+            "AKASYA",
+            "Alaşehir Cd.",
+            "Bahçelievler Sk.",
+            "Dere Sk.",
+            "Faik Bey Cd.",
+            "Kavunluk Sk.",
+            "Kır Sk.",
+            "Melek Sk.",
+            "Sağlık Ocağı Sk.",
+            "Şehitler Sk.",
+            "Ufuk Sk."
+          ]
+        },
+        "merkez": [
+          38.3777,
+          28.6161
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "mahalleler": [
+        "Sağlık"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891478",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Sağlık": [
+            "164. Sk.",
+            "Kurudere Cd."
+          ]
+        },
+        "merkez": [
+          38.475,
+          28.14
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Akhisar",
+      "mahalleler": [
+        "Seğirdim",
+        "Şehitler"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891477",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Seğirdim": [
+            "Çaltılıçukur Sk."
+          ],
+          "Şehitler": [
+            "İsimsiz10",
+            "İsimsiz11",
+            "İsimsiz9",
+            "Şehitler Köyü İç Yolu"
+          ]
+        },
+        "merkez": [
+          38.9015,
+          27.9358
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Sarıgöl",
+      "mahalleler": [
+        "Çavuşlar"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3886484",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Çavuşlar": [
+            "Atatürk Sk.",
+            "Çavuşlar Köyü İç Yolu",
+            "Cumhuriyet Sk.",
+            "İsimsiz1",
+            "İsimsiz2",
+            "İsimsiz3",
+            "İsimsiz37"
+          ]
+        },
+        "merkez": [
+          38.3323,
+          28.7076
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "mahalleler": [
+        "Şehitler"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891470",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Şehitler": [
+            "74. Sk.",
+            "76. Sk.",
+            "82. Sk.",
+            "89. Sk.",
+            "93. Sk.",
+            "95. Sk.",
+            "97. Sk.",
+            "99. Sk.",
+            "Çiçek Cd.",
+            "Derbent Cd.",
+            "Ferah Cd.",
+            "Park Cd."
+          ]
+        },
+        "merkez": [
+          38.4809,
+          28.1302
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Kırkağaç",
+      "mahalleler": [
+        "Alacalar"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T15:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3888942",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Alacalar": [
+            "Alacalar Köyü Yolu",
+            "Alacalar Sk.",
+            "İsimsiz20",
+            "İsimsiz21",
+            "İsimsiz22"
+          ]
+        },
+        "merkez": [
+          39.2023,
+          27.8355
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "mahalleler": [
+        "Şehitler"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T15:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891475",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Şehitler": [
+            "72. Sk.",
+            "89. Sk.",
+            "93. Sk.",
+            "Çiçek Cd.",
+            "Park Cd."
+          ]
+        },
+        "merkez": [
+          38.481,
+          28.129
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "mahalleler": [
+        "Yılmaz"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T15:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3891396",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Yılmaz": [
+            "1 Nolu Sk.",
+            "2 Nolu Sk.",
+            "3 Nolu Sk.",
+            "4 Nolu Sk.",
+            "5 Nolu Sk.",
+            "Demir Sk.",
+            "Ergenekon Sk.",
+            "Gediz Sk.",
+            "İsimsiz161",
+            "İsimsiz162",
+            "İsimsiz9",
+            "İsimsiz97",
+            "Kurutma Kanalı Üstü Sk."
+          ]
+        },
+        "merkez": [
+          38.5033,
+          28.1
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Şehzadeler",
+      "mahalleler": [
+        "Göktaşlı"
+      ],
+      "baslangic": "2026-12-15T09:30+03:00",
+      "bitis": "2026-12-15T15:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891500",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Göktaşlı": [
+            "1906. Sk.",
+            "1907. Sk.",
+            "1908. Sk."
+          ]
+        },
+        "merkez": [
+          38.61,
+          27.4315
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Ahmetli",
+      "mahalleler": [
+        "Alahıdır",
+        "Gökkaya"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3891213",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Alahıdır": [
+            "ALAHIDIR SK.",
+            "Alahıdır Köyü İç Yolu",
+            "Alahıdır Köyü Yolu",
+            "gökkaya",
+            "İsimsiz 13984. Sk.",
+            "İsimsiz 30444. Sk.",
+            "İsimsiz 30445. Sk.",
+            "İsimsiz 31856. Sk.",
+            "İsimsiz11",
+            "İsimsiz12",
+            "İsimsiz13",
+            "İsimsiz14",
+            "İsimsiz2",
+            "İsimsiz3",
+            "İsimsiz5",
+            "İsimsiz7",
+            "Karacabey Cd."
+          ],
+          "Gökkaya": [
+            "Ada Sk.",
+            "Akasya Sk.",
+            "Asmalı Sk.",
+            "Badem Sk.",
+            "Başak Sk.",
+            "Boztaş Sk.",
+            "Buket Sk.",
+            "Bülbül Sk.",
+            "Çamlık Sk.",
+            "Çarşı Sk.",
+            "Çay Sk.",
+            "Ceylan Sk.",
+            "Çiğdem Sk.",
+            "Çimen Sk.",
+            "Çınar Sk.",
+            "Demiray Sk.",
+            "Ekin Sk.",
+            "Ertürk Sk.",
+            "Gökkaya İnönü Cd.",
+            "Gökkaya Köyü İç Yolu",
+            "Gökkaya Yolu",
+            "Güneş Sk.",
+            "Güven Sk.",
+            "Hürriyet Cd.",
+            "İğde Sk.",
+            "İncir Sk.",
+            "İsimsiz23",
+            "İsimsiz4",
+            "İsimsiz45",
+            "İsimsiz5",
+            "İzmir Uşak Yolu",
+            "Kahraman Sk.",
+            "Kanarya Sk.",
+            "Kaptan Sk.",
+            "Kemal Atatürk 1. Cd.",
+            "Kılınç Sk.",
+            "Korkmaz Sk.",
+            "Kötü",
+            "Lale Sk.",
+            "Leylak Sk.",
+            "Limon Sk.",
+            "Menekşe Sk.",
+            "Millet Cd.",
+            "Nergis Sk.",
+            "Nılüfer Sk.",
+            "Orkide Sk.",
+            "Ova Sk.",
+            "Papatya Sk.",
+            "Pınar Sk.",
+            "Şehit Recep Yüksel Cd.",
+            "Şehit Üstteğmen Murat Yıldız Meydanı",
+            "Selvi Sk.",
+            "Süleyman Suat Sk.",
+            "Sümbül Sk.",
+            "Tırt",
+            "Tugan Sk.",
+            "Vatan Sk.",
+            "Yonca Sk.",
+            "Yörük Sk.",
+            "Zambak Sk.",
+            "Zeytin Sk."
+          ]
+        },
+        "merkez": [
+          38.4968,
+          27.8787
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Selendi",
+      "mahalleler": [
+        "Altınköy",
+        "Çamköy",
+        "Dumanlar",
+        "Gölbaşı",
+        "Karakozan",
+        "Kürkçü",
+        "Rahmanlar",
+        "Zıramanlar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T15:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3888839",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Altınköy": [
+            "Cingözler Sk.",
+            "Dumanlar Sk."
+          ],
+          "Çamköy": [
+            "Demirler Sk.",
+            "Hacıahmetler Sk.",
+            "Hasanlar Sk.",
+            "İsimsiz10",
+            "İsimsiz12",
+            "İsimsiz13",
+            "İsimsiz21",
+            "İsimsiz31",
+            "İsimsiz9",
+            "Karabacaklar Sk.",
+            "Yeniayanlar Merkez Sk."
+          ],
+          "Dumanlar": [
+            "Çakallar Sk.",
+            "dumamlar",
+            "Dumanlar Merkez Sk.",
+            "Hurşitler Sk.",
+            "İsimsiz 32355. Sk.",
+            "İsimsiz18",
+            "İsimsiz19",
+            "İsimsiz21",
+            "İsimsiz32",
+            "İsimsiz37",
+            "İsimsiz7",
+            "Kamiller Sk.",
+            "Kepez Sk.",
+            "Kızıltaş Sk.",
+            "Ömerler Sk."
+          ],
+          "Gölbaşı": [
+            "Delioğlanlar Sk.",
+            "Gökahmetler Sk.",
+            "Gölbaşı Köyü Yolu",
+            "İsimsiz56",
+            "Merkez Sk.",
+            "Patika"
+          ],
+          "Karakozan": [
+            "İsimsiz 28608. Sk.",
+            "İsimsiz54",
+            "İsimsiz55",
+            "İsimsiz56",
+            "İsimsiz86",
+            "İsimsiz87",
+            "İsimsiz88",
+            "İsimsiz90",
+            "Yukarı Zeybekler Sk."
+          ],
+          "Kürkçü": [
+            "Çamurköy Sk.",
+            "İsimsiz 11772. Sk.",
+            "İsimsiz 36365. Sk.",
+            "İsimsiz14",
+            "İsimsiz20",
+            "İsimsiz21",
+            "İsimsiz4",
+            "İsimsiz9",
+            "Kürkçü Merkez Sk."
+          ],
+          "Rahmanlar": [
+            "İsimsiz57",
+            "İsimsiz58",
+            "Rahmanlar Merkez Sk."
+          ],
+          "Zıramanlar": [
+            "Böcükler Sk.",
+            "Kemaller Sk."
+          ]
+        },
+        "merkez": [
+          38.774,
+          29.0164
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Alaşehir",
+      "mahalleler": [
+        "Serinyayla"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T17:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891434",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Serinyayla": [
+            "İsimsiz 24891. Sk.",
+            "İsimsiz 24892. Sk.",
+            "İsimsiz 25004. Sk.",
+            "İsimsiz 25005. Sk.",
+            "İsimsiz3",
+            "İsimsiz4",
+            "İsimsiz46",
+            "İsimsiz47",
+            "İsimsiz49",
+            "İsimsiz5",
+            "İsimsiz50",
+            "İsimsiz52",
+            "İsimsiz53",
+            "İsimsiz55",
+            "İsimsiz57",
+            "İsimsiz58",
+            "İsimsiz59",
+            "İsimsiz61",
+            "İsimsiz62",
+            "İsimsiz63",
+            "İsimsiz64",
+            "İsimsiz66",
+            "İsimsiz67",
+            "İsimsiz68",
+            "İsimsiz69",
+            "Keskinler Sk."
+          ]
+        },
+        "merkez": [
+          38.4132,
+          28.6648
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Sarıgöl",
+      "mahalleler": [
+        "Bahadırlar",
+        "Baharlar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T17:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891448",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Bahadırlar": [
+            "Sudeposu Küme Evleri"
+          ],
+          "Baharlar": [
+            "Baharlar Sk.",
+            "İsimsiz 21543. Sk.",
+            "İsimsiz11",
+            "İsimsiz19"
+          ]
+        },
+        "merkez": [
+          38.2043,
+          28.7583
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Kırkağaç",
+      "mahalleler": [
+        "Karakurt"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3889968",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Karakurt": [
+            "Berber İsmail Sk.",
+            "Değirmen Tepe Sk.",
+            "Göçmenler Sk.",
+            "Hazergrat Cd.",
+            "İbrahimağa Sk.",
+            "Molla Bekir Sk.",
+            "Paşa Hüseyin Korkmaz Sk.",
+            "Vahdet Camii Sk."
+          ]
+        },
+        "merkez": [
+          39.1126,
+          27.8109
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Selendi",
+      "mahalleler": [
+        "Çamköy",
+        "Hacılar",
+        "Karakozan",
+        "Rahmanlar"
+      ],
+      "baslangic": "2026-12-15T10:15+03:00",
+      "bitis": "2026-12-15T15:15+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3888840",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Çamköy": [],
+          "Hacılar": [
+            "Hacılar Köyü İç Yolu",
+            "Hacılar Sk.",
+            "İsimsiz4"
+          ],
+          "Karakozan": [
+            "Dağyenice Sk.",
+            "İsimsiz 25874. Sk.",
+            "İsimsiz 25875. Sk.",
+            "İsimsiz 28612. Sk.",
+            "İsimsiz 28789. Sk.",
+            "İsimsiz 28792. Sk.",
+            "İsimsiz 28798. Sk.",
+            "İsimsiz 28800. Sk.",
+            "İsimsiz 28968. Sk.",
+            "İsimsiz 31396. Sk.",
+            "İsimsiz 31402. Sk.",
+            "İsimsiz 32080. Sk.",
+            "İsimsiz14",
+            "İsimsiz15",
+            "İsimsiz17",
+            "İsimsiz18",
+            "İsimsiz19",
+            "İsimsiz22",
+            "İsimsiz23",
+            "İsimsiz24",
+            "İsimsiz25",
+            "İsimsiz26",
+            "İsimsiz27",
+            "İsimsiz29",
+            "İsimsiz31",
+            "İsimsiz35",
+            "İsimsiz41",
+            "İsimsiz42",
+            "İsimsiz43",
+            "İsimsiz49",
+            "İsimsiz5",
+            "İsimsiz50",
+            "İsimsiz53",
+            "İsimsiz59",
+            "İsimsiz6",
+            "İsimsiz63",
+            "İsimsiz64",
+            "İsimsiz68",
+            "İsimsiz70",
+            "İsimsiz74",
+            "İsimsiz77",
+            "İsimsiz78",
+            "İsimsiz80",
+            "Karakozan Sk.",
+            "Karnıyarıklar Sk.",
+            "Kelhaliller Sk.",
+            "Osmançavuş Sk.",
+            "Urabalar Sk."
+          ],
+          "Rahmanlar": [
+            "267",
+            "İsimsiz 25638. Sk.",
+            "İsimsiz 28969. Sk.",
+            "İsimsiz1",
+            "İsimsiz16",
+            "İsimsiz22",
+            "İsimsiz24",
+            "İsimsiz27",
+            "İsimsiz3",
+            "İsimsiz34",
+            "İsimsiz35",
+            "İsimsiz39",
+            "İsimsiz41",
+            "İsimsiz43",
+            "İsimsiz52",
+            "İsimsiz65",
+            "İsimsiz7",
+            "İsimsiz9",
+            "Rahmanlar",
+            "Rahmanlar Köyü İç Yolu",
+            "Rahmanlar Köyü Yolu",
+            "Rahmanlar Merkez Sk."
+          ]
+        },
+        "merkez": [
+          38.8396,
+          29.0528
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Saruhanlı",
+      "mahalleler": [
+        "İstasyon"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T11:00+03:00",
+      "aciklama": "AG Box SDK Giriş Sigorta Atığı",
+      "kaynak_kayit_id": "3891203",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "İstasyon": [
+            "Aşkın Sk.",
+            "Bayrak Sk.",
+            "Çiğdem Sk.",
+            "Gazi Osman Paşa Cd.",
+            "Genişel Sk.",
+            "İsmet Metin Sk.",
+            "Kurtuluş Sk.",
+            "Menekşe Sk.",
+            "Sanayi Sitesi D Blok Sk.",
+            "Sanayi Sitesi G Blok Sk.",
+            "Yurtseven Sk."
+          ]
+        },
+        "merkez": [
+          38.7303,
+          27.5779
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "mahalleler": [
+        "Gökeyüp"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891571",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Gökeyüp": [
+            "İsimsiz100",
+            "İsimsiz104",
+            "İsimsiz105",
+            "İsimsiz106",
+            "İsimsiz111",
+            "İsimsiz114",
+            "İsimsiz176",
+            "İsimsiz95",
+            "İsimsiz96",
+            "İsimsiz98",
+            "Sarısu Yolboyu Küme Evleri"
+          ]
+        },
+        "merkez": [
+          38.73,
+          28.2718
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Köprübaşı",
+      "mahalleler": [
+        "Akçaalan",
+        "Azimli",
+        "Bozburun",
+        "Dikilitaş",
+        "Döğüşeren",
+        "Gündoğdu",
+        "Killik",
+        "Kınık",
+        "Mehmet Akif Ersoy",
+        "Mestanlı",
+        "Uğurlu",
+        "Yardere"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T15:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3889801",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Akçaalan": [
+            "Akçaalan",
+            "Akçaalan Merkez Sk.",
+            "Çakallar Sk.",
+            "İsimsiz 15873. Sk."
+          ],
+          "Azimli": [
+            "Azimli Köyü İç Yolu",
+            "Azimli Köyü Yolu",
+            "Azimli Merkez Sk.",
+            "İsimsiz2",
+            "İsimsiz3"
+          ],
+          "Bozburun": [
+            "Bozburun Köyü İç Yolu",
+            "Bozburun Köyü Yolu",
+            "İsimsiz1",
+            "İsimsiz13",
+            "İsimsiz14",
+            "İsimsiz16",
+            "Merkez Sk."
+          ],
+          "Dikilitaş": [
+            "Akçaalan",
+            "DİKİLİTAŞ"
+          ],
+          "Döğüşeren": [
+            "Döğüşören Köyü İç Yolu",
+            "Döğüşören Köyü Yolu",
+            "İsimsiz 15746. Sk.",
+            "İsimsiz 16072. Sk.",
+            "İsimsiz 27697. Sk.",
+            "İsimsiz1",
+            "İsimsiz10",
+            "İsimsiz3",
+            "İsimsiz8"
+          ],
+          "Gündoğdu": [
+            "Gündoğdu Köyü İç Yolu",
+            "Gündoğdu Sk.",
+            "İsimsiz1",
+            "İsimsiz2"
+          ],
+          "Killik": [
+            "İsimsiz10",
+            "İsimsiz11",
+            "İsimsiz19",
+            "İsimsiz20",
+            "İsimsiz3",
+            "İsimsiz7",
+            "Kamu İşyeri Sk.",
+            "Killik Köyü İç Yolu",
+            "Killik Köyü Yolu",
+            "Patika",
+            "Topallı Sk."
+          ],
+          "Kınık": [
+            "İsimsiz 27921. Sk.",
+            "İsimsiz 34293. Sk.",
+            "İsimsiz1",
+            "İsimsiz18",
+            "İsimsiz2",
+            "İsimsiz29",
+            "İsimsiz3",
+            "İsimsiz4",
+            "İsimsiz5",
+            "İsimsiz6",
+            "İsimsiz7",
+            "Kınık Merkez Sk."
+          ],
+          "Mehmet Akif Ersoy": [
+            "Bayrak Sk.",
+            "Gündoğdu Sk."
+          ],
+          "Mestanlı": [
+            "İsimsiz4",
+            "İsimsiz7",
+            "Mestanlı Merkez Sk."
+          ],
+          "Uğurlu": [
+            "Uğurlu Köyü İç Yolu",
+            "Uğurlu Köyü Yolu"
+          ],
+          "Yardere": [
+            "İsimsiz1",
+            "İsimsiz10",
+            "İsimsiz12",
+            "İsimsiz13",
+            "İsimsiz2",
+            "İsimsiz7",
+            "Küme Sk.",
+            "Yardere Merkez Sk."
+          ]
+        },
+        "merkez": [
+          38.8002,
+          28.3873
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Alaşehir",
+      "mahalleler": [
+        "Delemenler"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T16:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891455",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Delemenler": [
+            "Bahçearası Sk.",
+            "Dere Sk.",
+            "İsimsiz 13863. Sk.",
+            "İsimsiz129",
+            "İsimsiz133",
+            "İsimsiz196",
+            "İsimsiz83",
+            "Mahmutlar Sk.",
+            "Ortahan Sk."
+          ]
+        },
+        "merkez": [
+          38.2741,
+          28.6108
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Saruhanlı",
+      "mahalleler": [
+        "Beyoba",
+        "Kemiklidere",
+        "Sazoba"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T11:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3891073",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Beyoba": [],
+          "Kemiklidere": [],
+          "Sazoba": []
+        },
+        "merkez": [
+          38.7964,
+          27.7442
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Sarıgöl",
+      "mahalleler": [
+        "Çavuşlar"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3886487",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Çavuşlar": [
+            "Atatürk Sk.",
+            "Çavuşlar Köyü İç Yolu",
+            "Cumhuriyet Sk.",
+            "İsimsiz23",
+            "İsimsiz32",
+            "Zeytinlik Sk."
+          ]
+        },
+        "merkez": [
+          38.3322,
+          28.7044
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "mahalleler": [
+        "Özyurt",
+        "Şehitler",
+        "Seyrantepe"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T13:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3891397",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Özyurt": [
+            "769. Sk.",
+            "773. Sk.",
+            "775. Sk.",
+            "779. Sk.",
+            "785. Sk.",
+            "787. Sk.",
+            "789. Sk.",
+            "791. Sk.",
+            "826. Sk.",
+            "832. Sk.",
+            "834. Sk.",
+            "836. Sk."
+          ],
+          "Şehitler": [
+            "115. Sk.",
+            "117. Sk.",
+            "129. Sk.",
+            "131. Sk.",
+            "133. Sk.",
+            "135. Sk.",
+            "68. Sk.",
+            "70. Sk.",
+            "Derbent Cd.",
+            "FATİH"
+          ],
+          "Seyrantepe": [
+            "132. Sk.",
+            "155. Sk.",
+            "169. Sk.",
+            "Derbent Cd.",
+            "İsimsiz1",
+            "İsimsiz13",
+            "İsimsiz9",
+            "Şişeleme Arkası Küme Evleri"
+          ]
+        },
+        "merkez": [
+          38.4772,
+          28.1284
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Saruhanlı",
+      "mahalleler": [
+        "Apak",
+        "Koyuncu",
+        "Nuriye",
+        "Tirkeş"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T15:30+03:00",
+      "aciklama": "Direk Değişimi",
+      "kaynak_kayit_id": "3891174",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Apak": [],
+          "Koyuncu": [
+            "İsimsiz2",
+            "Koyuncu Köyü İç Yolu",
+            "Koyuncu Köyü Yolu"
+          ],
+          "Nuriye": [],
+          "Tirkeş": [
+            "İsimsiz 24080. Sk.",
+            "İsimsiz 27340. Sk.",
+            "İsimsiz1",
+            "İsimsiz15",
+            "İsimsiz18",
+            "İsimsiz19",
+            "İsimsiz2",
+            "İsimsiz26",
+            "İsimsiz27",
+            "İsimsiz28",
+            "İsimsiz29",
+            "İsimsiz5",
+            "İsimsiz6",
+            "İsimsiz7",
+            "İsimsiz8",
+            "İsimsiz9",
+            "Tirkeş Köyü İç Yolu"
+          ]
+        },
+        "merkez": [
+          38.8053,
+          27.6654
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Şehzadeler",
+      "mahalleler": [
+        "Ege",
+        "Göktaşlı"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T15:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891579",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Ege": [
+            "1302. Sk."
+          ],
+          "Göktaşlı": [
+            "1301. Sk.",
+            "1302. Sk.",
+            "1900. Sk.",
+            "1902. Sk.",
+            "1904. Sk.",
+            "1906. Sk."
+          ]
+        },
+        "merkez": [
+          38.6103,
+          27.4333
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Turgutlu",
+      "mahalleler": [
+        "Akçapınar",
+        "Bahçecik",
+        "Baktırlı",
+        "Çıkrıkçı",
+        "Derbent",
+        "Hacıköseli",
+        "Karaoluk",
+        "Kurudere",
+        "Sivrice"
+      ],
+      "baslangic": "2026-12-16T10:00+03:00",
+      "bitis": "2026-12-16T13:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3891289",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Akçapınar": [],
+          "Bahçecik": [
+            "Bahçecik Sk.",
+            "Hacıköseli Köyü İç Yolu"
+          ],
+          "Baktırlı": [
+            "Baktırlı Köyü İç Yolu",
+            "Baktırlı Yolu"
+          ],
+          "Çıkrıkçı": [
+            "Çıkrıkçı Köyü İç Yolu",
+            "İsimsiz 16448. Sk.",
+            "İsimsiz10",
+            "İsimsiz14",
+            "İsimsiz15",
+            "İsimsiz16",
+            "İsimsiz19",
+            "İsimsiz2",
+            "İsimsiz3",
+            "İsimsiz5",
+            "İsimsiz7"
+          ],
+          "Derbent": [
+            "Çıkrıkçı Yolu"
+          ],
+          "Hacıköseli": [
+            "hacıköseli",
+            "Hacıköseli Köyü İç Yolu",
+            "Hacıköseli Köyü Yolu",
+            "İğdişli Sk.",
+            "İsimsiz 36553. Sk."
+          ],
+          "Karaoluk": [
+            "İsimsiz4",
+            "İsimsiz5",
+            "İsimsiz6",
+            "İsimsiz7",
+            "Karaoluk Köyü İç Yolu"
+          ],
+          "Kurudere": [
+            "İğneci Sk.",
+            "İsimsiz 23985. Sk.",
+            "İsimsiz 34923. Sk.",
+            "İsimsiz 35063. Sk.",
+            "İsimsiz3",
+            "Koy İç Yolu",
+            "Kurudere Köyü İç Yolu",
+            "Kurudere Sk."
+          ],
+          "Sivrice": [
+            "İsimsiz3",
+            "İsimsiz4",
+            "İsimsiz5",
+            "İsimsiz6",
+            "Sivrice Köyü İç Yolu",
+            "Yolu"
+          ]
+        },
+        "merkez": [
+          38.452,
+          27.833
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Soma",
+      "mahalleler": [
+        "Cenkyeri",
+        "Hamidiye Merkez"
+      ],
+      "baslangic": "2026-12-16T10:00+03:00",
+      "bitis": "2026-12-16T12:00+03:00",
+      "aciklama": "Şebeke Bakım Çalışması",
+      "kaynak_kayit_id": "3889896",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Cenkyeri": [
+            "Adnan Menderes Cd.",
+            "Akhisar Bergama Yolu",
+            "Aşağı Pınar Sk.",
+            "Atatürk Cd.",
+            "Avcı Sk.",
+            "Bahçelievler Küme Evleri",
+            "Can Sk.",
+            "Cemal Ünal Cd.",
+            "Cenk Cd.",
+            "Çetin Sk.",
+            "Çividede Sk.",
+            "Dövücü Sk.",
+            "Dutlu Kuyu Sk.",
+            "Ekin Sk.",
+            "Erakıncı Sk.",
+            "Fatih Sk.",
+            "Gül Sk.",
+            "Gülbahçe Sk.",
+            "Güvercin Sk.",
+            "Hürriyet Cd.",
+            "Huzur Sk.",
+            "İsimsiz122",
+            "İsimsiz134",
+            "İsimsiz137",
+            "İsimsiz17",
+            "İsimsiz21",
+            "İsimsiz22",
+            "İsimsiz37",
+            "İsimsiz42",
+            "İsimsiz6",
+            "İsimsiz95",
+            "İsimsiz96",
+            "Kanarya Sk.",
+            "Karcı Sk.",
+            "Kılıç Sk.",
+            "Madenci Sk.",
+            "Malazgirt Sk.",
+            "Manolya Sk.",
+            "Muharrem Sk.",
+            "Nadir Hakkı Önen Cd.",
+            "Nizamoğlu Sk.",
+            "Özay Sk.",
+            "Pınar Sk.",
+            "Şahin Sk.",
+            "Şan Sk.",
+            "Selvi Sk.",
+            "Simav Sk.",
+            "Şükrü Saraçoğlu Yıldız Sk.",
+            "Türkiye Kömür İşletmeleri Cenkyeri Lojmanları İçi Yolu",
+            "YAVAŞ_2 SOKAK"
+          ],
+          "Hamidiye Merkez": [
+            "Ark Cd.",
+            "Atatürk Cd.",
+            "Baraj Sk.",
+            "Beşik Cd.",
+            "Cami Sk.",
+            "Çerkez Hamidiye Köyü İç Yolu",
+            "Çınar Sk.",
+            "Demirci Sk.",
+            "Dutlu Sk.",
+            "Hamidiye Merkez Köyü Yolu",
+            "Kambur Sk.",
+            "Nuri Özet Sk.",
+            "Okul Sk."
+          ]
+        },
+        "merkez": [
+          39.1588,
+          27.4795
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Sarıgöl",
+      "mahalleler": [
+        "Baharlar"
+      ],
+      "baslangic": "2026-12-16T10:00+03:00",
+      "bitis": "2026-12-16T17:30+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891449",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Baharlar": [
+            "Baharlar Sk.",
+            "İsimsiz18",
+            "İsimsiz51",
+            "Patika"
+          ]
+        },
+        "merkez": [
+          38.2008,
+          28.7608
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Şehzadeler",
+      "mahalleler": [
+        "Ege",
+        "Göktaşlı"
+      ],
+      "baslangic": "2026-12-16T12:00+03:00",
+      "bitis": "2026-12-16T13:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891573",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Ege": [
+            "1301. Sk.",
+            "1302. Sk."
+          ],
+          "Göktaşlı": [
+            "1301. Sk.",
+            "1302. Sk.",
+            "1900. Sk.",
+            "1902. Sk.",
+            "1904. Sk.",
+            "1906. Sk.",
+            "Ulutepe Cd."
+          ]
+        },
+        "merkez": [
+          38.61,
+          27.4335
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "gdz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Manisa",
+      "ilce": "Salihli",
+      "mahalleler": [
+        "Karaağaç"
+      ],
+      "baslangic": "2026-12-17T10:00+03:00",
+      "bitis": "2026-12-17T12:00+03:00",
+      "aciklama": "Şebeke Yenileme ve Kapasite Artışı Çalışması",
+      "kaynak_kayit_id": "3891481",
+      "kaynak_url": "https://www.gdzelektrik.com.tr/bilgi-merkezi/planli-bakim-ve-iyilestirme-calismalari",
+      "ek": {
+        "durum": "Planlandı",
+        "sokaklar": {
+          "Karaağaç": []
+        },
+        "merkez": [
+          38.514,
+          28.1413
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:13:31+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Manisa",
+      "ilce": "Alaşehir",
+      "mahalleler": [
+        "Gökçeören"
+      ],
+      "baslangic": "2026-12-12T08:24:03+03:00",
+      "bitis": null,
+      "aciklama": "Alaşehir (Manisa) - ML 1.2",
+      "kaynak_kayit_id": "737014",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 5.5,
+        "enlem": 38.53983,
+        "boylam": 28.4875,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Manisa",
+      "ilce": "Alaşehir",
+      "mahalleler": [
+        "Kurudere"
+      ],
+      "baslangic": "2026-12-12T05:49:14+03:00",
+      "bitis": null,
+      "aciklama": "Alaşehir (Manisa) - ML 0.9",
+      "kaynak_kayit_id": "737005",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.9,
+        "olcek": "ML",
+        "derinlik_km": 6.99,
+        "enlem": 38.38017,
+        "boylam": 28.38367,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Manisa",
+      "ilce": "Gördes",
+      "mahalleler": [
+        "Dutluca"
+      ],
+      "baslangic": "2026-12-11T23:00:48+03:00",
+      "bitis": null,
+      "aciklama": "Gördes (Manisa) - ML 2.0",
+      "kaynak_kayit_id": "736974",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.0,
+        "olcek": "ML",
+        "derinlik_km": 7.38,
+        "enlem": 39.05117,
+        "boylam": 28.23583,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

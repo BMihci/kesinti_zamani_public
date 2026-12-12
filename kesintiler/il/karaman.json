@@ -1,0 +1,32 @@
+{
+  "il": "Karaman",
+  "slug": "karaman",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Karaman",
+      "ilce": "Ayrancı",
+      "mahalleler": [
+        "Ulu"
+      ],
+      "baslangic": "2026-12-12T14:37:51+03:00",
+      "bitis": null,
+      "aciklama": "Ayrancı (Karaman) - ML 1.9",
+      "kaynak_kayit_id": "737029",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.9,
+        "olcek": "ML",
+        "derinlik_km": 6.79,
+        "enlem": 37.396,
+        "boylam": 33.766,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

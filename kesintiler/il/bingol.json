@@ -1,0 +1,56 @@
+{
+  "il": "Bingöl",
+  "slug": "bingol",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Bingöl",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Karapınar"
+      ],
+      "baslangic": "2026-12-12T12:31:12+03:00",
+      "bitis": null,
+      "aciklama": "Merkez (Bingöl) - ML 2.6",
+      "kaynak_kayit_id": "737025",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.6,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 39.08783,
+        "boylam": 40.4475,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Bingöl",
+      "ilce": "Yedisu",
+      "mahalleler": [
+        "Yaylım"
+      ],
+      "baslangic": "2026-12-12T03:13:12+03:00",
+      "bitis": null,
+      "aciklama": "Yedisu (Bingöl) - ML 1.4",
+      "kaynak_kayit_id": "736994",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.02,
+        "enlem": 39.523,
+        "boylam": 40.61,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

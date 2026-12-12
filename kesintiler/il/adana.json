@@ -1,0 +1,56 @@
+{
+  "il": "Adana",
+  "slug": "adana",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adana",
+      "ilce": "Saimbeyli",
+      "mahalleler": [
+        "Halilbeyli"
+      ],
+      "baslangic": "2026-12-12T14:51:49+03:00",
+      "bitis": null,
+      "aciklama": "Saimbeyli (Adana) - ML 1.4",
+      "kaynak_kayit_id": "737031",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.7855,
+        "boylam": 36.19217,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adana",
+      "ilce": "Saimbeyli",
+      "mahalleler": [
+        "Kapaklıkuyu"
+      ],
+      "baslangic": "2026-12-11T22:11:35+03:00",
+      "bitis": null,
+      "aciklama": "Saimbeyli (Adana) - ML 1.8",
+      "kaynak_kayit_id": "736968",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.807,
+        "boylam": 36.185,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

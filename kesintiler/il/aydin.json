@@ -1,0 +1,30 @@
+{
+  "il": "Aydın",
+  "slug": "aydin",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Aydın",
+      "ilce": "Kuşadası",
+      "mahalleler": [],
+      "baslangic": "2026-12-11T23:05:44+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi, Sisam Adası (Samos) - [20.14 km] Kuşadası (Aydın) - ML 1.7",
+      "kaynak_kayit_id": "736973",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 13.92,
+        "enlem": 37.77083,
+        "boylam": 27.0065,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

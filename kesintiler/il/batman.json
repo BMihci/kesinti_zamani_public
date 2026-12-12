@@ -1,0 +1,32 @@
+{
+  "il": "Batman",
+  "slug": "batman",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Batman",
+      "ilce": "Kozluk",
+      "mahalleler": [
+        "Karaoğlak"
+      ],
+      "baslangic": "2026-12-12T11:06:16+03:00",
+      "bitis": null,
+      "aciklama": "Kozluk (Batman) - ML 1.2",
+      "kaynak_kayit_id": "737023",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 7.02,
+        "enlem": 38.09933,
+        "boylam": 41.38567,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

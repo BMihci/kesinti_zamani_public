@@ -1,0 +1,80 @@
+{
+  "il": "Adıyaman",
+  "slug": "adiyaman",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adıyaman",
+      "ilce": "Sincik",
+      "mahalleler": [
+        "Aksu"
+      ],
+      "baslangic": "2026-12-12T04:43:46+03:00",
+      "bitis": null,
+      "aciklama": "Sincik (Adıyaman) - ML 1.0",
+      "kaynak_kayit_id": "736998",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.0,
+        "olcek": "ML",
+        "derinlik_km": 6.98,
+        "enlem": 38.12683,
+        "boylam": 38.50583,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adıyaman",
+      "ilce": "Çelikhan",
+      "mahalleler": [
+        "Karaköse"
+      ],
+      "baslangic": "2026-12-12T01:12:33+03:00",
+      "bitis": null,
+      "aciklama": "Çelikhan (Adıyaman) - ML 1.1",
+      "kaynak_kayit_id": "736990",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.1,
+        "olcek": "ML",
+        "derinlik_km": 7.03,
+        "enlem": 38.09167,
+        "boylam": 38.4525,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adıyaman",
+      "ilce": "Çelikhan",
+      "mahalleler": [
+        "Karaköse"
+      ],
+      "baslangic": "2026-12-11T22:28:00+03:00",
+      "bitis": null,
+      "aciklama": "Çelikhan (Adıyaman) - ML 1.3",
+      "kaynak_kayit_id": "736969",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 9.68,
+        "enlem": 38.0915,
+        "boylam": 38.44683,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

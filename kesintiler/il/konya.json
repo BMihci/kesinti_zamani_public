@@ -1,0 +1,32 @@
+{
+  "il": "Konya",
+  "slug": "konya",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Konya",
+      "ilce": "Bozkır",
+      "mahalleler": [
+        "Sorkun"
+      ],
+      "baslangic": "2026-12-11T22:10:18+03:00",
+      "bitis": null,
+      "aciklama": "Bozkır (Konya) - ML 1.7",
+      "kaynak_kayit_id": "736967",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 7.01,
+        "enlem": 37.11517,
+        "boylam": 32.10117,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

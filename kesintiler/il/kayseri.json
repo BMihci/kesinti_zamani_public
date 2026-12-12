@@ -1,0 +1,32 @@
+{
+  "il": "Kayseri",
+  "slug": "kayseri",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kayseri",
+      "ilce": "Pınarbaşı",
+      "mahalleler": [
+        "Yukarıborandere"
+      ],
+      "baslangic": "2026-12-12T09:38:17+03:00",
+      "bitis": null,
+      "aciklama": "Pınarbaşı (Kayseri) - ML 2.0",
+      "kaynak_kayit_id": "737021",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.0,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.75817,
+        "boylam": 36.53517,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

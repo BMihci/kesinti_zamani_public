@@ -1,0 +1,30 @@
+{
+  "il": "Mersin",
+  "slug": "mersin",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Mersin",
+      "ilce": "Aydıncık",
+      "mahalleler": [],
+      "baslangic": "2026-12-12T07:14:28+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - [36.73 km] Aydıncık (Mersin) - ML 2.2",
+      "kaynak_kayit_id": "737011",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.2,
+        "olcek": "ML",
+        "derinlik_km": 7.1,
+        "enlem": 35.80467,
+        "boylam": 33.3295,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

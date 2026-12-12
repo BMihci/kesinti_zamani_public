@@ -1,0 +1,32 @@
+{
+  "il": "Elazığ",
+  "slug": "elazig",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Sivrice",
+      "mahalleler": [
+        "Yeniköy"
+      ],
+      "baslangic": "2026-12-12T03:49:27+03:00",
+      "bitis": null,
+      "aciklama": "Hazar Gölü - [03.94 km] Sivrice (Elazığ) - ML 0.8",
+      "kaynak_kayit_id": "736997",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.8,
+        "olcek": "ML",
+        "derinlik_km": 7.04,
+        "enlem": 38.47767,
+        "boylam": 39.36067,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

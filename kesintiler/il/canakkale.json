@@ -1,0 +1,6539 @@
+{
+  "il": "Çanakkale",
+  "slug": "canakkale",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 275,
+  "kesintiler": [
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Suuçtu"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SUUÇTU"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Kuzupınarı"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KUZUPINARI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Hacılar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HACILAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Kovancı"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KOVANCI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Gümüşler"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GÜMÜŞLER"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Altıparmaklar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ALTIPARMAKLAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Çam"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAM"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Çaltı"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇALTI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Kızıldam"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KIZILDAM"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Bayatlar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BAYATLAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Haydaroba"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HAYDAROBA"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Kabalı"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KABALI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Darıalan"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DARIALAN"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Engeci"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Çırpılar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇIRPILAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Ahmetler"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AHMETLER"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Başkoz"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BAŞKOZ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Hacıyusuflar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HACIYUSUFLAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Öğmen"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÖĞMEN"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Umurlar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "UMURLAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Yeniköy"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YENİKÖY"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Çınar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇINARKÖY"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "İbrahimler"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "İBRAHİMLER"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Yeşiller"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YEŞİLLER"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Kabaağaç Arası"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KABAAĞAÇARASI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Sameteli"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SAMETELİ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "İstiklal"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AKPINAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Gündoğdu"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GÜNDOĞDU"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Yeşilköy"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YEŞİLKÖY"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Alancık"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ALANCIK"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Cambaz"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "CANBAZ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Boynanlar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BOYNANLAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Hasanlar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HASANLAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Pınaroba"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PINAROBA"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Yeni"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YENİ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:15+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Acıgöl"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ACIGÖL"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Namazgah"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "NAMAZGAH"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sazak"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SAZAK"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Behram"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kadırga Mevkii"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KADIRGA"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Büyükhusun"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Yalı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YALI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kuşkonmaz"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Fatih"
+      ],
+      "baslangic": "2026-12-16T10:00+03:00",
+      "bitis": "2026-12-16T16:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "EDREMİT",
+          "ÇİFTLİK MEVKİİ"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Ümmühan"
+      ],
+      "baslangic": "2026-12-16T10:00+03:00",
+      "bitis": "2026-12-16T16:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "EDREMİT"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Hamdibey"
+      ],
+      "baslangic": "2026-12-16T10:00+03:00",
+      "bitis": "2026-12-16T16:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çaltepe"
+      ],
+      "baslangic": "2026-12-16T10:00+03:00",
+      "bitis": "2026-12-16T16:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Yeşilliman"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YEŞİLLİMAN"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kocaköy"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KOCAKÖY"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Korubaşı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KORUBAŞI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sarnıçaltı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kuruoba"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KURUOBA"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sokakağzı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SOKAKAĞZI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sahil"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SAHİL"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Koyunevi"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KOYUNEVİ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Harapiçi"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HARAPİÇİ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Paşaköy Altı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PAŞAKÖY ALTI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çakmak"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAKMAK"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Karadiken"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KARADİKEN"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Bektaş"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BEKTAŞ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Akdede"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AKDEDE"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sivrice"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SİVRİCE"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Babakale"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BABAKALE"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çamkalabak"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAMKABALAK"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kıran Üstü"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SARNIÇALTI",
+          "KIRAN ÜSTÜ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Başbahçe"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Yalıpara"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Bademli"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BADEMLİ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Ilıcak"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ILICAK"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Paşaköy"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Yörükler Evi"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YÖRÜK EVİ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Balabanlı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BALABANLI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kaşkaya"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çamtepe"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAMTEPE"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çamiçi"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAMİÇİ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "İnönü Yaylası"
+      ],
+      "baslangic": "2026-12-15T12:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "12:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Hüseyinfakı"
+      ],
+      "baslangic": "2026-12-15T12:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HÜSEYİNFAKI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "12:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "İnönü Yaylası"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Hüseyinfakı"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HÜSEYİNFAKI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Ahmetçe"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Demirci"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DEMİRCİ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kuşkonmaz"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KUŞKONMAZ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Büyükhusun"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BÜYÜKHUSUN"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Korubaşı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KORUBAŞI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Yeşilliman"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YEŞİLLİMAN"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kuruoba"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KURUOBA"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sazlı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SAZLI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Hüseyinfakı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HÜSEYİNFAKI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Babakale"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BABAKALE"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sazlı Altı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SAZLIALTI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kayanlar"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KAYANLAR"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Söğütlü"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SÖĞÜTLÜ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Behram"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BEHRAMKALE"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "İskele Mevkii"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "İSKELE"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çamkalabak"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAMKABALAK"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Balabanlı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BALABANLI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Paşaköy"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PAŞAKÖY"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Bektaş"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BEKTAŞ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Arıklı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ARIKLI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Demirci"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DEMİRCİ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Karadiken"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KARADİKEN"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Bademli"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BADEMLİ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çakmak"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAKMAK"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Paşaköy Altı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PAŞAKÖY ALTI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Yalıpara"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kayalar Mücavir"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KAYALAR2"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "İlyasfakı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "İLYASFAKI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Ahmetçe"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AHMETÇE"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sokakağzı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SOKAKAĞZI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Harapiçi"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HARAPİÇİ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kozlu"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KOZLU"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çamtepe"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAMTEPE"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kıran Üstü"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KIRAN ÜSTÜ",
+          "SARNIÇALTI"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Yörükler Evi"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YÖRÜK EVİ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Koyunevi"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KOYUNEVİ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Ahmetçe Mücavir"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AHMETÇE"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kayalar"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KAYALAR"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sahil"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SAHİL"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kocaköy"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KOCAKÖY"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "İnönü Yaylası"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kayaköy Kooperatifi"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KAYAKÖY KOOPERATİFİ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kaşkaya"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Ahmetçe Sahil Yolu"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sivrice"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SİVRİCE"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Ilıcak"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ILICAK"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Başbahçe"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Sarnıçaltı"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çamiçi"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAMİÇİ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Akdede"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AKDEDE"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Erecek"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ERECEK"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Süleymanköy"
+      ],
+      "baslangic": "2026-12-18T09:00+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SÜLEYMANKÖY"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Balabanlı"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BALABANLI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Çamiçi"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAMİÇİ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [
+        "Kaşkaya"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Köseler"
+      ],
+      "baslangic": "2026-12-18T09:30+03:00",
+      "bitis": "2026-12-18T17:30+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KÖSELER"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Çömlekler"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇÖMLEKLER"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Salihler"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SALİHLER."
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Karapınar"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KARAPINAR"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Kuşçayır"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Karaibrahimler"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KARAİBRAHİMLER"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Söğütgediği"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SÖĞÜTGEDİĞİ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Muratlar"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "MURATLAR"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Cazgirler"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "CAZGİRLER"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Bezirganlar"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BEZİRGANLAR"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Tepeköy"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "TEPEKÖY"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Yeniköy"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YENİKÖY"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Hacıdervişler"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HACIDERVİŞLER"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Hacıbekirler"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Akpınar"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T14:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ALANKÖY"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Kaykılar"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T16:00+03:00",
+      "aciklama": "AG HAT BAKIMI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KAYKILAR"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Karapınar"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KARAPINAR"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Çömlekler"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇÖMLEKLER"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Salihler"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SALİHLER."
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Kuşçayır"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Köseler"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T17:30+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KÖSELER"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bayramiç",
+      "mahalleler": [
+        "Köseler"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:30+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KÖSELER"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Zeytinlik"
+      ],
+      "baslangic": "2026-12-14T04:00+03:00",
+      "bitis": "2026-12-14T05:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "250",
+          "249",
+          "206.",
+          "235",
+          "215"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "04:00-05:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Zeytinlik"
+      ],
+      "baslangic": "2026-12-14T01:00+03:00",
+      "bitis": "2026-12-14T02:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "247."
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "01:00-02:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Zeytinlik"
+      ],
+      "baslangic": "2026-12-14T02:30+03:00",
+      "bitis": "2026-12-14T03:30+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "274",
+          "269",
+          "254",
+          "261",
+          "275",
+          "272",
+          "267",
+          "264",
+          "262",
+          "263",
+          "278",
+          "270"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "02:30-03:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Paşaçayı"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:30+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PAŞAÇAYI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Bozlar"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BOZLAR"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Sığırcık"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "SIĞIRCIK"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Kanibey"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Beyçayırı"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BEYÇAYIRI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Çamyurt"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAMYURT"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Karaömerler"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KARAÖMERLER"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Kocabaşlar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KOCABAŞLAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Kızıldam"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KIZILDAM"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Dumanlı"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DUMANLI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Kırcalar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KIRCALAR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Karaağaç"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KARAAĞAÇ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Kazmalı"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KAZMALI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Zeytinlik"
+      ],
+      "baslangic": "2026-12-14T05:30+03:00",
+      "bitis": "2026-12-14T06:30+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "262",
+          "272",
+          "269",
+          "267",
+          "278",
+          "263",
+          "275",
+          "264",
+          "261",
+          "254",
+          "274",
+          "270"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "05:30-06:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Çeşmealtı"
+      ],
+      "baslangic": "2026-12-13T10:30+03:00",
+      "bitis": "2026-12-13T11:30+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇEŞMEALTI"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "10:30-11:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Şirintepe"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "508.",
+          "ŞEHİT HARUN TATLI",
+          "514.",
+          "ŞEHİT ALPER TUNGA AKAN",
+          "ŞEHİT METİN OKATAN",
+          "KIBRIS ŞEHİTLERİ",
+          "515.",
+          "510.",
+          "529.",
+          "517.",
+          "539.",
+          "512.",
+          "516."
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Dikmen"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DIKMEN"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-13T02:30+03:00",
+      "bitis": "2026-12-13T03:30+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KALAFAT"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "02:30-03:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Paşaçayı"
+      ],
+      "baslangic": "2026-12-15T09:30+03:00",
+      "bitis": "2026-12-15T17:30+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PAŞAÇAYI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Paşaçayı"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T17:30+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PAŞAÇAYI"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Örtülüce"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T16:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÖRTÜLÜCE"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Dikmen"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DIKMEN"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Yeniceköy"
+      ],
+      "baslangic": "2026-12-13T01:00+03:00",
+      "bitis": "2026-12-13T02:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GAZİ",
+          "DURU",
+          "YAKUT",
+          "DÖNER"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "01:00-02:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Dikmen"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DIKMEN"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Biga",
+      "mahalleler": [
+        "Gerlengeç"
+      ],
+      "baslangic": "2026-12-13T09:00+03:00",
+      "bitis": "2026-12-13T10:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GERLENGEÇ"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "09:00-10:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bozcaada",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAYIR MEVKİİ",
+          "HABBELE",
+          "ESKİKULE MEVKİİ",
+          "SARAYA-OVA",
+          "SULUBAHÇE"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bozcaada",
+      "mahalleler": [
+        "Alaybey"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KAPTAN BAYIRI MEVKİİ",
+          "PAPAZBAHÇE MEVKİİ",
+          "AYANA",
+          "ARABACI/BEYLİK KÜME EVLERİ",
+          "DOĞAN ÖZ",
+          "KEMERBAŞI MEVKİİ",
+          "POYRAZLİMAN MEVKİİ",
+          "TUZBURUN",
+          "TEKİRBAHÇE",
+          "BORUZAN"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bozcaada",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bozcaada",
+      "mahalleler": [
+        "Alaybey"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PAPAZBAHÇE MEVKİİ",
+          "KAPTAN BAYIRI MEVKİİ"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Bozcaada",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "OG HAT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AMERİKAN ÇEŞME",
+          "AYAZMA",
+          "SULUBAHÇE",
+          "PAPAZBAHÇE"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Çan",
+      "mahalleler": [
+        "Büyükpaşa"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BÜYÜKPAŞA"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Çan",
+      "mahalleler": [
+        "Karşıyaka"
+      ],
+      "baslangic": "2026-12-13T09:30+03:00",
+      "bitis": "2026-12-13T17:30+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "3. SANAYİ",
+          "1. SANAYİ",
+          "2. SANAYİ"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Çan",
+      "mahalleler": [
+        "Etili"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T11:00+03:00",
+      "aciklama": "AER İLETKEN DÖNÜŞÜMÜ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ETİLİ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-11:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Çan",
+      "mahalleler": [
+        "Etili"
+      ],
+      "baslangic": "2026-12-15T11:30+03:00",
+      "bitis": "2026-12-15T13:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ETİLİ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "11:30-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Çan",
+      "mahalleler": [
+        "Kızılelma"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T13:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KIZILELMA"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:24+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dardanos"
+      ],
+      "baslangic": "2026-12-18T12:00+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "İZMİR 5.",
+          "İZMİR 14.",
+          "İZMİR 16.",
+          "İZMİR CADDESİ"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "12:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Esenler"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KARACAÖREN 3.",
+          "KARACAÖREN 6.",
+          "KARACAÖREN",
+          "KARACAÖREN 4.",
+          "ŞELALE",
+          "AŞIK MAHSUNİ ŞERİF",
+          "KARACAÖREN 2.",
+          "KINALI KUZULAR",
+          "KARACAÖREN 8.",
+          "KARACAÖREN 1."
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "İsmetpaşa"
+      ],
+      "baslangic": "2026-12-14T13:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "30 AĞUSTOS",
+          "MELİKŞAH",
+          "YESARİ ASIM",
+          "SAMİH RIFAT",
+          "YARBAY ŞEFİK",
+          "ÇİMEN",
+          "ŞÜKRÜ TUNAR",
+          "TROYA",
+          "GENÇ OSMAN",
+          "ORHANGAZİ",
+          "10 AĞUSTOS",
+          "MALAZGİRT"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "13:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Güzelyalı"
+      ],
+      "baslangic": "2026-12-19T09:00+03:00",
+      "bitis": "2026-12-19T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "106",
+          "118",
+          "130",
+          "TUSAN",
+          "110",
+          "142",
+          "95.",
+          "112",
+          "93",
+          "97",
+          "134.",
+          "89",
+          "132.",
+          "SAHİL YOLU",
+          "122",
+          "140.",
+          "138",
+          "114",
+          "MOLA",
+          "91",
+          "120",
+          "116",
+          "HASAN İLDENİZ",
+          "108"
+        ],
+        "gun_metni": "19 Aralık Cumartesi",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dardanos"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HASAN MEVSUF 27.",
+          "HASAN MEVSUF 31.",
+          "HASAN MEVSUF 34.",
+          "HASAN MEVSUF 32.",
+          "HASAN MEVSUF 36.",
+          "KEPEZ 8.",
+          "HASAN MEVSUF 33",
+          "KEPEZ",
+          "HASAN MEVSUF 21.",
+          "KEPEZ 6.",
+          "HASAN MEVSUF 29.",
+          "HASAN MEVSUF 25."
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DALYAN 2."
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dardanos"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KEPEZ 8.",
+          "DARDANOS 24.",
+          "HASAN MEVSUF",
+          "HASAN MEVSUF 36.",
+          "DARDANOS 5.",
+          "DARDANOS 13.",
+          "DARDANOS 22.",
+          "KEPEZ 6.",
+          "KEPEZ 2.",
+          "KEPEZ 1.",
+          "KEPEZ",
+          "HASAN MEVSUF 34."
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "OVA"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "MİMAR SİNAN",
+          "CENGİZ HAN",
+          "ATEŞBÖCEĞİ ERCAN",
+          "ŞEHİT AHMET ALKAN",
+          "MEHMET AKİF ERSOY",
+          "KAZIM KARABEKİR",
+          "DUMLU PINAR",
+          "ABİDE",
+          "ŞEHİT ÖZGÜR GENÇOĞLU",
+          "SELİMİYE",
+          "NAMIK KEMAL",
+          "FARUK TEKİN",
+          "FEVZİ ÇAKMAK"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Güzelyalı"
+      ],
+      "baslangic": "2026-12-19T13:00+03:00",
+      "bitis": "2026-12-19T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "92",
+          "104",
+          "69.",
+          "77",
+          "İZMİR CADDESİ",
+          "HASAN İLDENİZ",
+          "94",
+          "95.",
+          "SAHİL YOLU",
+          "MOLA",
+          "71.",
+          "81",
+          "88",
+          "90",
+          "100",
+          "82",
+          "96",
+          "86",
+          "98",
+          "80",
+          "84",
+          "73.",
+          "106",
+          "TUSAN"
+        ],
+        "gun_metni": "19 Aralık Cumartesi",
+        "saat_metni": "13:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Esenler"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ORHAN UĞUR",
+          "ŞELALE",
+          "YAPINCAK",
+          "KARACA",
+          "ABDİ İPEKÇİ",
+          "ATTİLA İLHAN",
+          "BAŞKAN FİP",
+          "NACİ DURA",
+          "UĞUR MUMCU",
+          "TEĞMEN ADİL",
+          "TRUVA",
+          "ŞEHİT AZİZ",
+          "BARIŞ 1.",
+          "ALPER",
+          "OZANLAR",
+          "ÖZLEM KAYALI",
+          "OKULYOLU",
+          "YILMAZ AKYÜREK",
+          "TEVFİK FİKRET",
+          "GENÇLİK",
+          "YAĞMUR",
+          "DEMOKRASİ",
+          "ŞEHİT OSMAN ŞEN",
+          "ÇETİN EMEÇ",
+          "BARIŞ",
+          "ATEŞ"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Kalabaklı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T11:00+03:00",
+      "aciklama": "TRAFO DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-11:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ŞEHİT NECDET HOŞGÖR"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "İBRAHİM AYTAP",
+          "KENAR",
+          "ŞEHİT NURETTİN YEL",
+          "ALİ BEY",
+          "MEHMET ÇAVUŞ",
+          "KANAL",
+          "NUSRAT",
+          "AKAY",
+          "HACI KARAGÖZ",
+          "AYŞE SULTAN",
+          "KAHVECİ HALİL",
+          "KURŞUN ALİ HAFIZ",
+          "GAZİ ADEM KAYA",
+          "CEVATPAŞA"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Gürecik"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GÜRECİK"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Denizgöründü"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DENİZGÖRÜNDÜ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Esenler"
+      ],
+      "baslangic": "2026-12-16T13:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ŞAİR EŞREF",
+          "AHMET PİRİŞTİNA.",
+          "NAZIM HİKMET",
+          "ŞELALE",
+          "ADNAN MENDERES"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "13:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Esenler"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "IŞILAY",
+          "ATTİLA İLHAN",
+          "ŞEHİT ÖZGÜR GENÇOĞLU",
+          "ŞELALE",
+          "KINALI KUZULAR",
+          "HAMAMCI AHMET EFENDİ",
+          "KARACAÖREN 9.",
+          "ADNAN MENDERES",
+          "ABDİ İPEKÇİ",
+          "SAĞLIK",
+          "NAZIM HİKMET"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dardanos"
+      ],
+      "baslangic": "2026-12-17T13:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DARDANOS 11.",
+          "DARDANOS 15.",
+          "DARDANOS 17.",
+          "DARDANOS 13.",
+          "DARDANOS 7.",
+          "DARDANOS 24."
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "13:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dardanos"
+      ],
+      "baslangic": "2026-12-18T09:00+03:00",
+      "bitis": "2026-12-18T12:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇINARLI 1.",
+          "ÇINARLI 111.",
+          "ÇINARLI 3.",
+          "ÇINARLI",
+          "DARDANOS"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Armutlu"
+      ],
+      "baslangic": "2026-12-18T09:00+03:00",
+      "bitis": "2026-12-18T12:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dardanos"
+      ],
+      "baslangic": "2026-12-17T13:00+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DARDANOS 20.",
+          "DARDANOS 22.",
+          "DARDANOS",
+          "HASAN MEVSUF 22.",
+          "HASAN MEVSUF 28.",
+          "DARDANOS 14.",
+          "DARDANOS 10.",
+          "DARDANOS 8.",
+          "HASAN MEVSUF 24.",
+          "HASAN MEVSUF 19.",
+          "HASAN MEVSUF 30.",
+          "HASAN MEVSUF 26.",
+          "HASAN MEVSUF 32.",
+          "HASAN MEVSUF",
+          "DARDANOS 12.",
+          "HASAN MEVSUF 21.",
+          "HASAN MEVSUF 34.",
+          "DARDANOS 4.",
+          "DARDANOS 5.",
+          "DARDANOS 3.",
+          "HASAN MEVSUF 36.",
+          "HASAN MEVSUF 23.",
+          "DARDANOS 6."
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "13:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Şehitler"
+      ],
+      "baslangic": "2026-12-14T13:00+03:00",
+      "bitis": "2026-12-14T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "13:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Mehmet Çavuş"
+      ],
+      "baslangic": "2026-12-14T13:00+03:00",
+      "bitis": "2026-12-14T16:00+03:00",
+      "aciklama": "KESİCİ DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "13:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Çınarlı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T11:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇINARLI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-11:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Gürecik"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GÜRECİK"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Denizgöründü"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DENİZGÖRÜNDÜ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Çınarlı"
+      ],
+      "baslangic": "2026-12-14T11:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇINARLI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "11:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dardanos"
+      ],
+      "baslangic": "2026-12-18T12:00+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DARDANOS 20.",
+          "HASAN MEVSUF 2.",
+          "DARDANOS",
+          "SAHİL YOLU.",
+          "HASAN MEVSUF"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "12:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "İsmetpaşa"
+      ],
+      "baslangic": "2026-12-13T15:00+03:00",
+      "bitis": "2026-12-13T16:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AHMET ZEKİ SOYDEMİR",
+          "ŞEHİT TEĞMEN OKTAY TUNA",
+          "SARGIYERİ",
+          "AHMET MERİÇ",
+          "KİREÇTEPE",
+          "TOPÇULAR",
+          "ATATÜRK",
+          "DUMLUPINAR ŞEHİTLERİ",
+          "NAMAZGAH",
+          "ŞEHİT POLİS SİNAN TOPAÇ"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "15:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-13T15:00+03:00",
+      "bitis": "2026-12-13T16:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "15:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Kemalpaşa"
+      ],
+      "baslangic": "2026-12-13T15:00+03:00",
+      "bitis": "2026-12-13T16:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "CONKBAYIRI",
+          "MUSTAFA NECATİ"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "15:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Ahıldere Altı"
+      ],
+      "baslangic": "2026-12-18T09:00+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AĞILDEREALTI"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Boyacıburnu Yalılar"
+      ],
+      "baslangic": "2026-12-18T09:00+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Ova"
+      ],
+      "baslangic": "2026-12-18T09:00+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Ilgardere Mucavir"
+      ],
+      "baslangic": "2026-12-18T09:00+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "10013"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Ahıldere Altı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AĞILDEREALTI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Boyacıburnu Yalılar"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Ilgardere Mucavir"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "10013"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Ova"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Yalova"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T17:30+03:00",
+      "aciklama": "AG HAT BAKIMI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YALOVA"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Ilgardere Mucavir"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "10013"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Ova"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Boyacıburnu Yalılar"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Ahıldere Altı"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AĞILDEREALTI"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KASAP",
+          "TRAFO",
+          "ÇARŞI",
+          "HATİP",
+          "VELİ BABA",
+          "YALI",
+          "EYÜP BEY"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Behramlı"
+      ],
+      "baslangic": "2026-12-15T12:30+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BEHRAMLI"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "12:30-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Alçıtepe"
+      ],
+      "baslangic": "2026-12-15T12:30+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "12:30-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-15T12:30+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "12:30-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Eceabat",
+      "mahalleler": [
+        "Yalova"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:30+03:00",
+      "aciklama": "AG HAT BAKIMI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YALOVA"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Derbentbaşı"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DERBENTBAŞI"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Kanarya Sırtı"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Uluköy"
+      ],
+      "baslangic": "2026-12-17T09:30+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ULUKÖY"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Atatürk"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "İnlimanı"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Üvecik"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÜVECİK"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Yenioba"
+      ],
+      "baslangic": "2026-12-18T09:30+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YENİOBA"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Hacı Hüseyinler"
+      ],
+      "baslangic": "2026-12-18T09:30+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HACI HÜSEYİNLER"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Kumburun"
+      ],
+      "baslangic": "2026-12-15T09:30+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KUMBURUN"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Beşike Eserevler Sitesi"
+      ],
+      "baslangic": "2026-12-15T09:30+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "-"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Bozalan"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BOZALAN"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Köprübaşı"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KÖPRÜBAŞI"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Yahyaçavuş"
+      ],
+      "baslangic": "2026-12-17T09:30+03:00",
+      "bitis": "2026-12-17T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YAHYAÇAVUŞ"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Ezine",
+      "mahalleler": [
+        "Çetmi"
+      ],
+      "baslangic": "2026-12-18T09:30+03:00",
+      "bitis": "2026-12-18T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇETMİ"
+        ],
+        "gun_metni": "18 Aralık Cuma",
+        "saat_metni": "09:30-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Ocaklı"
+      ],
+      "baslangic": "2026-12-14T12:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "OCAKLI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Yeniköy Mücavir"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T16:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Yeniköy"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T16:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YENİKÖY"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Tayfurköy"
+      ],
+      "baslangic": "2026-12-15T09:30+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "TAYFURKÖY"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:30-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Gelibolu",
+      "mahalleler": [
+        "Değirmendüzü"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T16:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DEĞİRMENDÜZÜ"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:30-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:25+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Tekke"
+      ],
+      "baslangic": "2026-12-13T10:00+03:00",
+      "bitis": "2026-12-13T11:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PINAR",
+          "SİVRİ",
+          "BURUNCUK",
+          "RUMELİ",
+          "DERE"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "10:00-11:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "MARMARA",
+          "YAPRAK",
+          "NAMIK KEMAL",
+          "REŞAT NURİ GÜNTEKİN",
+          "BAHAR",
+          "GÜZELYALI",
+          "FATİH",
+          "OĞUZ",
+          "NENE HATUN",
+          "ŞAHİT",
+          "MİMAR SİNAN",
+          "YAVUZ SULTAN SELİM",
+          "İĞDELİ",
+          "HALİDE EDİP ADIVAR",
+          "PAPATYA",
+          "ALTAY",
+          "ASMA"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Gazi Süleyman Paşa"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "AKŞEMSETTİN",
+          "BURÇAK",
+          "NAMIK KEMAL",
+          "MİMAR SİNAN"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Şahinli"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ŞAHİNLİ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Kocabaşlar"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T14:00+03:00",
+      "aciklama": "OG FİZİKİ İRTİBAT",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-14:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Lapseki",
+      "mahalleler": [
+        "Gaziyakupbey"
+      ],
+      "baslangic": "2026-12-13T11:30+03:00",
+      "bitis": "2026-12-13T12:30+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "İSMETİNÖNÜ",
+          "ANAFARTALAR"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "11:30-12:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Çal"
+      ],
+      "baslangic": "2026-12-13T09:00+03:00",
+      "bitis": "2026-12-13T17:00+03:00",
+      "aciklama": "OG DİREK DEPLASE",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAL"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Kurtuluş"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "BİGA",
+          "KIZILAY",
+          "EMLAK KREDİ BANKASI",
+          "ANAFARTALAR",
+          "AHMET DEMİRBAŞ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Çakıroba"
+      ],
+      "baslangic": "2026-12-13T10:30+03:00",
+      "bitis": "2026-12-13T13:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAKIROBA/1"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "10:30-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Çanakkale",
+      "ilce": "Yenice",
+      "mahalleler": [
+        "Çal"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T17:00+03:00",
+      "aciklama": "OG DİREK DEPLASE",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAL"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Çanakkale",
+      "ilce": "Ayvacık",
+      "mahalleler": [],
+      "baslangic": "2026-12-11T22:50:13+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - [33.49 km] Ayvacık (Çanakkale) - ML 1.4",
+      "kaynak_kayit_id": "736972",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.13,
+        "enlem": 39.32617,
+        "boylam": 25.731,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

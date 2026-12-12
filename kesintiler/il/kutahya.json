@@ -1,0 +1,80 @@
+{
+  "il": "Kütahya",
+  "slug": "kutahya",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kütahya",
+      "ilce": "Simav",
+      "mahalleler": [
+        "Karakoca"
+      ],
+      "baslangic": "2026-12-12T07:51:04+03:00",
+      "bitis": null,
+      "aciklama": "Simav (Kütahya) - ML 1.2",
+      "kaynak_kayit_id": "737013",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 6.96,
+        "enlem": 39.265,
+        "boylam": 28.92167,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kütahya",
+      "ilce": "Gediz",
+      "mahalleler": [
+        "Uğurluca"
+      ],
+      "baslangic": "2026-12-12T01:31:07+03:00",
+      "bitis": null,
+      "aciklama": "Gediz (Kütahya) - ML 1.0",
+      "kaynak_kayit_id": "736991",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.0,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.98883,
+        "boylam": 29.576,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kütahya",
+      "ilce": "Simav",
+      "mahalleler": [
+        "Koyunoba"
+      ],
+      "baslangic": "2026-12-12T00:20:28+03:00",
+      "bitis": null,
+      "aciklama": "Simav (Kütahya) - ML 1.7",
+      "kaynak_kayit_id": "736983",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 7.01,
+        "enlem": 39.2095,
+        "boylam": 28.923,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

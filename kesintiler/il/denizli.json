@@ -1,0 +1,32 @@
+{
+  "il": "Denizli",
+  "slug": "denizli",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Denizli",
+      "ilce": "Sarayköy",
+      "mahalleler": [
+        "Kabaağaç"
+      ],
+      "baslangic": "2026-12-12T10:22:31+03:00",
+      "bitis": null,
+      "aciklama": "Sarayköy (Denizli) - ML 1.4",
+      "kaynak_kayit_id": "737022",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 6.98,
+        "enlem": 37.935,
+        "boylam": 28.7565,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

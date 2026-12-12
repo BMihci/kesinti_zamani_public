@@ -1,0 +1,252 @@
+{
+  "il": "Antalya",
+  "slug": "antalya",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 10,
+  "kesintiler": [
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": null,
+      "mahalleler": [],
+      "baslangic": "2026-12-12T18:03+03:00",
+      "bitis": "2026-12-12T20:03+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 2 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726405",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "14",
+        "trafo_sayisi": 81,
+        "merkez": [
+          36.83912,
+          31.27358
+        ],
+        "il_belirsiz": true
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": null,
+      "mahalleler": [],
+      "baslangic": "2026-12-12T18:31+03:00",
+      "bitis": "2026-12-12T20:31+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 2 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726460",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "0",
+        "trafo_sayisi": 2,
+        "merkez": [
+          36.83411,
+          31.19349
+        ],
+        "il_belirsiz": true
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": null,
+      "mahalleler": [],
+      "baslangic": "2026-12-12T17:06+03:00",
+      "bitis": "2026-12-12T20:06+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 1 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726293",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "1",
+        "trafo_sayisi": 1,
+        "merkez": [
+          37.00055,
+          30.63005
+        ],
+        "il_belirsiz": true
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": null,
+      "mahalleler": [],
+      "baslangic": "2026-12-12T17:34+03:00",
+      "bitis": "2026-12-12T19:34+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 2 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726447",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "11",
+        "trafo_sayisi": 64,
+        "merkez": [
+          36.91218,
+          31.22996
+        ],
+        "il_belirsiz": true
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": "Döşemealtı",
+      "mahalleler": [
+        "Bıyıklı",
+        "Aşağıoba"
+      ],
+      "baslangic": "2026-12-12T16:15+03:00",
+      "bitis": "2026-12-12T19:15+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 1 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726496",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "11",
+        "trafo_sayisi": 17,
+        "merkez": [
+          37.11529,
+          30.57924
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": null,
+      "mahalleler": [],
+      "baslangic": "2026-12-12T16:32+03:00",
+      "bitis": "2026-12-12T19:32+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 1 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726227",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "1",
+        "trafo_sayisi": 1,
+        "merkez": [
+          36.84349,
+          31.34846
+        ],
+        "il_belirsiz": true
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": null,
+      "mahalleler": [],
+      "baslangic": "2026-12-12T16:07+03:00",
+      "bitis": "2026-12-12T20:07+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 1 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726167",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "49",
+        "trafo_sayisi": 80,
+        "merkez": [
+          37.20404,
+          30.49976
+        ],
+        "il_belirsiz": true
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": "Manavgat",
+      "mahalleler": [
+        "Burmahan"
+      ],
+      "baslangic": "2026-12-12T18:04+03:00",
+      "bitis": "2026-12-12T20:04+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 2 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726498",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "7",
+        "trafo_sayisi": 3,
+        "merkez": [
+          37.18694,
+          31.28127
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": "Alanya",
+      "mahalleler": [
+        "Karakocalı"
+      ],
+      "baslangic": "2026-12-12T16:15+03:00",
+      "bitis": "2026-12-12T19:15+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 1 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726183",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "56",
+        "trafo_sayisi": 2,
+        "merkez": [
+          36.53942,
+          32.07122
+        ]
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": null,
+      "mahalleler": [],
+      "baslangic": "2026-12-12T14:23+03:00",
+      "bitis": "2026-12-12T19:23+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 1 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2726019",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "153",
+        "trafo_sayisi": 2,
+        "merkez": [
+          36.90422,
+          30.82532
+        ],
+        "il_belirsiz": true
+      },
+      "cekilme_zamani": "2026-12-12T19:11:38+03:00"
+    }
+  ]
+}

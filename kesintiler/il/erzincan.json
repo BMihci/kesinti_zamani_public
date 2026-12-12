@@ -1,0 +1,32 @@
+{
+  "il": "Erzincan",
+  "slug": "erzincan",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Erzincan",
+      "ilce": "Kemah",
+      "mahalleler": [
+        "Elmalı"
+      ],
+      "baslangic": "2026-12-12T05:50:32+03:00",
+      "bitis": null,
+      "aciklama": "Kemah (Erzincan) - ML 2.1",
+      "kaynak_kayit_id": "737007",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.1,
+        "olcek": "ML",
+        "derinlik_km": 11.09,
+        "enlem": 39.81117,
+        "boylam": 39.00617,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

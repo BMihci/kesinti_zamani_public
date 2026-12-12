@@ -1,0 +1,2369 @@
+{
+  "il": "Yalova",
+  "slug": "yalova",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 73,
+  "kesintiler": [
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "Mecidiye"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "G6.",
+          "G3.",
+          "G4.",
+          "G2.",
+          "G5.",
+          "G7.",
+          "G1."
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:19+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "Kapaklı"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GÜNEŞ SOKAK",
+          "RÜZGARLI SOKAK",
+          "YELKEN SOKAK",
+          "DERE SOKAK",
+          "G3.",
+          "KAPTAN SOKAK",
+          "DAMLA SOKAK",
+          "IRMAK SOKAK",
+          "AVCI SOKAK",
+          "YILDIZ SOKAK",
+          "DERYA SOKAK",
+          "YALI SOKAK",
+          "G13.",
+          "MAVİ SOKAK",
+          "BAHAR SOKAK",
+          "GÜL SOKAK",
+          "MARTI SOKAK",
+          "YAĞMUR SOKAK",
+          "ÇARŞAF SOKAK",
+          "PINAR SOKAK",
+          "G6.",
+          "LALE SOKAK",
+          "KAYA SOKAK",
+          "ÇINAR SOKAK",
+          "YUNUS SOKAK",
+          "DURU SOKAK",
+          "IŞIK SOKAK",
+          "G27."
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:19+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "Selimiye"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "G3.",
+          "KÖY MERKEZİ",
+          "G5.",
+          "G1.",
+          "G4.",
+          "G2.",
+          "G6."
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:19+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "Sultaniye"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:19+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "Fıstıklı"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "1516-",
+          "GÖZTEPE LİMAN",
+          "1. OKUL YANI",
+          "G12.",
+          "GEMLİK YOLU",
+          "YARI YOLU",
+          "KERİMLER",
+          "G58.",
+          "1. YAYLA YOLU",
+          "YAYLA ÜSTÜ SOKAK",
+          "LİMAN",
+          "OKUL ADA",
+          "4.YAYLA YOLU",
+          "GÖZTEPE ÇAYIRÖNÜ",
+          "1533",
+          "3. KARAİNCİR",
+          "HAMAM",
+          "G35.",
+          "YILANLIK (TALİ)",
+          "1. KÜÇÜKDERE",
+          "2. ALAN",
+          "ÇEŞME YANI",
+          "G15.",
+          "LİMAN",
+          "ORTAYOL DERE",
+          "ORTAYOL",
+          "ÇARŞIBAŞI",
+          "KARŞI DERE BOYU",
+          "YALI YOLU",
+          "G43.",
+          "KÜÇÜBÜK ÇEŞME",
+          "KAVACIK ARA",
+          "HUZUR",
+          "KÜÇÜBÜK AÇALYA",
+          "ORTAYOL ÇAYIRÖNÜ",
+          "ORTAYOL ARA",
+          "1. ALAN",
+          "G36.",
+          "3. ALAN",
+          "G25.",
+          "KARAİNCİR",
+          "SARPDERE",
+          "KARABALÇIK KENAR",
+          "KAVACIK",
+          "1. YILANLIK",
+          "KÜÇÜBÜK İNKAYA",
+          "KÜÇÜKDERE",
+          "2. KARAİNCİR",
+          "DARACIK",
+          "3.YAYLA YOLU",
+          "BAYRAMKAŞI",
+          "ÇİFLİK YOLU",
+          "G60.",
+          "OKUL CADDESİ",
+          "KARABALÇIK ÜSTÜ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:19+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "Bayır"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YILANDAR27-2",
+          "YILANDAR30",
+          "NATOYOLU",
+          "YILANDAR32",
+          "YILANDAR24-1",
+          "YILANDAR33",
+          "YILANDAR24",
+          "YILANDAR",
+          "YILANDAR19-1",
+          "YILANDAR34",
+          "YILANDAR32-3-A",
+          "YILANDAR27",
+          "MAHMUT CEVHER",
+          "YILANDAR32-3",
+          "YILANDAR27-1"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:19+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "Hayriye Merkez"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "G8.",
+          "G12.",
+          "G13.",
+          "G9.",
+          "G7.",
+          "G1.",
+          "G4.",
+          "G11.",
+          "G14.",
+          "G2.",
+          "G18.",
+          "G10.",
+          "G3.",
+          "G5.",
+          "G17."
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:19+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "İhsaniye"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:19+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Adnan Menderes"
+      ],
+      "baslangic": "2026-12-16T10:00+03:00",
+      "bitis": "2026-12-16T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ALİM",
+          "77",
+          "UFUK",
+          "ALİ ŞENER",
+          "84"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "10:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Kazım Karabekir"
+      ],
+      "baslangic": "2026-12-16T10:00+03:00",
+      "bitis": "2026-12-16T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ACIBADEM",
+          "MEHMED MEHDİ SUNGUR PAŞA",
+          "EGE",
+          "ŞEHİT POLİS MESUT ERSOY",
+          "DEFNE",
+          "ORGENERAL EŞREF BİTLİS",
+          "203",
+          "210.",
+          "KAYIK",
+          "OYA",
+          "206",
+          "İLAYDA",
+          "ALİ ŞENER",
+          "174.",
+          "DEFNE2",
+          "KISMET.",
+          "BEYAZIT",
+          "121.2"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "10:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Bayraktepe"
+      ],
+      "baslangic": "2026-12-14T15:00+03:00",
+      "bitis": "2026-12-14T16:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YUNUS",
+          "ZEYTİN",
+          "SON",
+          "SANAYİİ",
+          "ELİF",
+          "ŞEHİT ÖMER FAYDALI",
+          "FİLİZ",
+          "BAŞAK",
+          "VEDA",
+          "YALOVA-BURSA YOLU",
+          "KERAMET",
+          "KARANLIK",
+          "EMRE",
+          "BAHÇIVAN",
+          "BERBER"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "15:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Kazım Karabekir"
+      ],
+      "baslangic": "2026-12-14T14:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "PUL",
+          "FULYA",
+          "KARDEŞ",
+          "FUNDA",
+          "ÇINAR",
+          "AKSOY",
+          "BEREKET",
+          "BİLALİ HABEŞİ",
+          "TERMAL YOLU",
+          "AÇELYA",
+          "DEPO"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "14:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Bahçelievler"
+      ],
+      "baslangic": "2026-12-14T14:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "14:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Bağlarbaşı"
+      ],
+      "baslangic": "2026-12-15T14:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YUSUFBEY"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "14:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Adnan Menderes"
+      ],
+      "baslangic": "2026-12-15T14:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "RAHMİ ÜSTEL",
+          "EBE SEVİM EMRE",
+          "BİRLİK",
+          "24",
+          "TANEM"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "14:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dere"
+      ],
+      "baslangic": "2026-12-15T14:00+03:00",
+      "bitis": "2026-12-15T16:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "74.1",
+          "72.",
+          "69.",
+          "VATAN",
+          "70.",
+          "SAFRAN YOLU",
+          "77.",
+          "74."
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "14:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Özden"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "FETİH",
+          "KADI 4",
+          "SELAHATTİN EYYUBİ 4",
+          "AHMET YESEVİ 2",
+          "KADI 1",
+          "TERMAL-1",
+          "AKABE",
+          "FETİH 14",
+          "KADI 1",
+          "KADI 2",
+          "KADI",
+          "AHMET YESEVİ 1"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Bağlarbaşı"
+      ],
+      "baslangic": "2026-12-16T14:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KIŞLA",
+          "ARZU",
+          "245.1",
+          "ÖĞRETMEN ETHEM KOÇ",
+          "225",
+          "KEHRİBAR",
+          "GÖKTAŞI",
+          "MANZARA",
+          "ŞEHİT FEHMİ ÇAKIR",
+          "133-22",
+          "ABDULLAH YILDIRIM",
+          "BEGONYA",
+          "301",
+          "244",
+          "ŞEHİT MURAT DOĞAN",
+          "SİMGE",
+          "UÇAK",
+          "226",
+          "ESKİ BURSA",
+          "AFŞİN",
+          "MELİH MANÇO",
+          "ÖNER",
+          "RADAR",
+          "ŞEHİT AHMET UZUN",
+          "DİLEK 1.",
+          "DESTAN",
+          "DİLEK 2.",
+          "BELMA-1",
+          "NAZIM HİKMET",
+          "GÜLBEYAZ",
+          "YAY",
+          "YALÇIN",
+          "DİLEK",
+          "YAKUP ACAR",
+          "13012 NOLU",
+          "127.",
+          "AYYILMAZ",
+          "ALTIN.",
+          "ATİLLA",
+          "ŞEHİT HAŞİM TOKTAŞ",
+          "155.2",
+          "MUHABBET KUŞU",
+          "UZUN ÇIKMAZI",
+          "GELİNCİK",
+          "DEMİRCİ",
+          "YAYLA",
+          "POLAT-1",
+          "SEYRAN",
+          "YALI",
+          "ARTAN",
+          "DOĞUŞ",
+          "AKTAŞLAR ÇIKMAZI",
+          "İBNİ SİNA",
+          "UZUN",
+          "KINALI",
+          "260",
+          "SAKIZ",
+          "UMUT-1",
+          "MISRA.",
+          "ÖĞRETMEN ENGİN KARAKAŞ",
+          "HEDİYE",
+          "ŞEHİT ÖĞRETMEN ŞENAY AYBÜKE YALÇIN",
+          "FİNCAN",
+          "FERHAT BEY",
+          "EREN.",
+          "RÜYA",
+          "246",
+          "SÖNMEZ"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "14:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Bayraktepe"
+      ],
+      "baslangic": "2026-12-16T14:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GÜVEN",
+          "RADAR",
+          "ŞEHİT NİZAMETTİN ÖZBEK",
+          "TURNA KUŞU",
+          "GÜNGÖR",
+          "ÖĞRETMEN GÜNER KILIÇ",
+          "MUHSIN YAZICIOĞLU",
+          "ŞEHİT SEZGİN ADA",
+          "PAMUK",
+          "SERÇE",
+          "171(171)",
+          "ÖĞRETMEN İBRAHİM USLU",
+          "ANIT",
+          "GÖKHAN",
+          "YALOVA-BURSA YOLU",
+          "200",
+          "ŞEHİT HASAN ÇELİK",
+          "ŞEHİT MUHAMMET TÜRKAN",
+          "ŞEHİT HASAN ALİ YILDIRIM",
+          "ŞEHİT SABİT BAYAR",
+          "SEÇİM"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "14:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Gazi Osman Paşa"
+      ],
+      "baslangic": "2026-12-16T14:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "YALOVA-BURSA YOLU"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "14:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dere"
+      ],
+      "baslangic": "2026-12-14T11:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ŞEHİT ÖMER FAYDALI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "11:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Bahçelievler"
+      ],
+      "baslangic": "2026-12-14T11:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "TURHAN KOÇAL",
+          "İMAR",
+          "MESİRE YOLU"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "11:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Rüstem Paşa"
+      ],
+      "baslangic": "2026-12-14T11:00+03:00",
+      "bitis": "2026-12-14T13:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GEZİYOLU",
+          "KARTAL",
+          "YESARİ ASIM",
+          "ŞEHİT ÖMER FAYDALI",
+          "ŞAİR NEDİM",
+          "KAYMAKAM ERKİN"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "11:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Adnan Menderes"
+      ],
+      "baslangic": "2026-12-15T16:00+03:00",
+      "bitis": "2026-12-15T18:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "EGEMEN",
+          "KALEM",
+          "HİSAR",
+          "KIYI",
+          "RAHMİ ÜSTEL"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "16:00-18:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dere"
+      ],
+      "baslangic": "2026-12-15T16:00+03:00",
+      "bitis": "2026-12-15T18:00+03:00",
+      "aciklama": "SOKAK AYD. TESİSİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "MİNE"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "16:00-18:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Bayraktepe"
+      ],
+      "baslangic": "2026-12-14T16:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAMLICA",
+          "CAN",
+          "RADAR 3.",
+          "SAKİN",
+          "GÜNEY",
+          "22002 NOLU",
+          "YEŞİLTEPE",
+          "SİPER",
+          "ESENTEPE",
+          "YÜKSEL",
+          "RAHVAN",
+          "ŞEHİT ÖMER FAYDALI",
+          "KATİP",
+          "KAR",
+          "ARSLAN",
+          "RADAR 2.",
+          "RADAR 4.",
+          "TİTİZ",
+          "SİLLE",
+          "SELVİ",
+          "BARAN ÇIKMAZI",
+          "ZEYTİN"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "16:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dere"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T13:00+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "MAMUŞOĞLU",
+          "VATAN",
+          "KEMAL ASLAN"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Bağlarbaşı"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T13:00+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "FERHAT BEY",
+          "152",
+          "158",
+          "157",
+          "YAKUP ACAR",
+          "SEDA CAMGÖZ"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-14T13:00+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "TERMAL",
+          "UYSAL",
+          "YELKOVAN",
+          "BATI SIRTI 1",
+          "ŞABAN DERE"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "13:00-15:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-14T13:00+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇINARLI",
+          "91",
+          "MEŞE",
+          "ATATÜRK",
+          "159",
+          "98",
+          "127",
+          "DAR",
+          "105",
+          "117",
+          "102",
+          "96",
+          "KIZILCIK",
+          "ESENTEPE S",
+          "61 .",
+          "126",
+          "90",
+          "97",
+          "85",
+          "DURU KENT",
+          "ÇEŞME",
+          "60.1",
+          "160",
+          "MEKTEP",
+          "GÜL",
+          "GÖKHAN",
+          "ÖĞRETMEN",
+          "BAHÇELİEVLER",
+          "ERGUVAN",
+          "DÜNER",
+          "CAMİ",
+          "86",
+          "MENEKŞE",
+          "SAMANLI 103",
+          "ORTANCA",
+          "PAPATYA1",
+          "99.1",
+          "HERSEK",
+          "SPOR",
+          "TERMAL YOLU",
+          "97.1",
+          "101",
+          "GÖKCEADA",
+          "KARANFİL",
+          "SEMEN",
+          "HARMANLAR YOLU (132)",
+          "70",
+          "SARMAŞIK",
+          "ÇINARCIK YOLU",
+          "DOĞAN",
+          "DUTLU BAHÇE",
+          "MERKEZ KURTULUŞ",
+          "100",
+          "92",
+          "GÜZELTEPE",
+          "130",
+          "94",
+          "GÜVEN",
+          "AYIŞIĞI",
+          "KADEM",
+          "YEŞİLYURT",
+          "LİVANE"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "13:00-15:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Termal",
+      "mahalleler": [
+        "Köyiçi"
+      ],
+      "baslangic": "2026-12-14T13:00+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "TRAFO BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KARADENİZ",
+          "ŞABANDERE"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "13:00-15:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Bahçelievler"
+      ],
+      "baslangic": "2026-12-14T10:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "OG MÜŞTERİSİ TALEBİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "10:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-17T09:30+03:00",
+      "bitis": "2026-12-17T17:30+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "8.",
+          "CUMHURİYET",
+          "10.",
+          "7.",
+          "33",
+          "9.",
+          "6."
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-15T09:30+03:00",
+      "bitis": "2026-12-15T17:30+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "CUMHURİYET",
+          "30.",
+          "29.",
+          "25.",
+          "HÜRRİYET",
+          "28.",
+          "32.",
+          "31.",
+          "27.",
+          "26."
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:30+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "24.",
+          "34.",
+          "HÜRRİYET"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Kılıç Merkez"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ATATÜRK",
+          "KURTOĞLU ÇİFTLİĞİ",
+          "ZEYTİN",
+          "ECZACI",
+          "GÜMÜŞ",
+          "DRAMA",
+          "GÜL",
+          "CUMHURİYET",
+          "İSTİKLAL",
+          "DERE",
+          "MENEKŞE",
+          "ESKİ YALOVA YOLU",
+          "MEŞE",
+          "KIYI",
+          "APAYDIN",
+          "BAĞLAR ÇUKURU",
+          "SELANİK",
+          "YILDIZ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAKIR ÇEŞME",
+          "SEKİZ EVLER",
+          "ATATÜRK",
+          "REFİK SAİT ÖNÜR",
+          "DOKTOR HATİCE TÜRKER",
+          "ACI ÇEŞME",
+          "CUMHURİYET",
+          "KELEME KUYU",
+          "ERKOÇ",
+          "ORTA",
+          "ÖZYER SOKAK",
+          "ÇUKURLUK",
+          "KARŞI BAĞLAR",
+          "SELİME KUYU",
+          "ÇAKIR ÇEŞME ÇIKMAZI"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "4.",
+          "1.",
+          "ATATÜRK",
+          "İSTİKLAL",
+          "6",
+          "KAVAKLIDERE",
+          "3.",
+          "SELANİK",
+          "2.",
+          "5.",
+          "SARISU",
+          "1.KÜME"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Yukarı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "G11.",
+          "G12.",
+          "G16.",
+          "G19.",
+          "G8.",
+          "G9.",
+          "G2.",
+          "G10.",
+          "G13.",
+          "G5.",
+          "G21.",
+          "G18.",
+          "G1.",
+          "G17.",
+          "G6.",
+          "G4.",
+          "G7.",
+          "G14.",
+          "G15.",
+          "G3.",
+          "G20."
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Burhaniye"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "FEDAR",
+          "YEŞİL İMAM",
+          "AKIN",
+          "AYDA",
+          "ZEYTİN DALI",
+          "ABDÜLKADİR",
+          "ARI",
+          "ÇEPNİ",
+          "SOFUOĞLU"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Kabaklı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ÇAYDERE",
+          "KÖRDERE",
+          "CUMHURİYET",
+          "BAĞLAR ÇIKMAZI",
+          "TEPE BOYU",
+          "KAYMAKAM HULUSİ BEY",
+          "TEPE ÇIKMAZI",
+          "KABAKLI",
+          "BÜLENT KALKAVAN",
+          "AK EVLER",
+          "MANDIRA",
+          "ÇAYDERE YOLU"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Dereköy"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KERİMLER",
+          "NAR",
+          "G4.",
+          "KORU",
+          "HARMANLAR",
+          "MERKEZ",
+          "AŞAĞI",
+          "TAŞ EVLER"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Yukarı"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Karadere"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Ahmediye"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "MECIDIYE",
+          "AHMEDİYE",
+          "HACILAR",
+          "KORU",
+          "OSMANLI",
+          "ARA",
+          "TINGILTEPE",
+          "BALKAN",
+          "BAHÇELIK",
+          "ÇEŞME"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Geyikdere"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GÜL."
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Şehitlik"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GEYİKDERE"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-16T13:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "AG DİREK DEPLASE",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "LEYLAK",
+          "ÇİÇEKCİLER",
+          "GÜL",
+          "BENTALTI",
+          "RAUF DENKTAŞ",
+          "PAPATYA",
+          "DEĞİRMEN",
+          "KARANFİL",
+          "MENEKŞE",
+          "TUZLA"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "13:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-16T13:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "AG DİREK DEPLASE",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "RAUF DENKTAŞ"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "13:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Hersek"
+      ],
+      "baslangic": "2026-12-13T13:00+03:00",
+      "bitis": "2026-12-13T17:00+03:00",
+      "aciklama": "BİNA OG ŞALT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HAKKI KAN"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "13:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Tersaneler Bölgesi"
+      ],
+      "baslangic": "2026-12-13T13:00+03:00",
+      "bitis": "2026-12-13T17:00+03:00",
+      "aciklama": "BİNA OG ŞALT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HAKKI KAN"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "13:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Cumhuriyet"
+      ],
+      "baslangic": "2026-12-13T08:00+03:00",
+      "bitis": "2026-12-13T12:00+03:00",
+      "aciklama": "BİNA OG ŞALT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "08:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Hersek"
+      ],
+      "baslangic": "2026-12-13T08:00+03:00",
+      "bitis": "2026-12-13T12:00+03:00",
+      "aciklama": "BİNA OG ŞALT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "08:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Tersaneler Bölgesi"
+      ],
+      "baslangic": "2026-12-13T08:00+03:00",
+      "bitis": "2026-12-13T12:00+03:00",
+      "aciklama": "BİNA OG ŞALT BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "HAKKI KAN"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "08:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-14T09:30+03:00",
+      "bitis": "2026-12-14T17:30+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "20.",
+          "18.",
+          "22.",
+          "14.",
+          "24.",
+          "34.",
+          "16.",
+          "12."
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Hürriyet"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T13:00+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "OKULLAR",
+          "SARDUNYA",
+          "SAĞLIK",
+          "19.",
+          "MİMAR SİNAN",
+          "25.",
+          "KONAK",
+          "24."
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-13:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Altınkent"
+      ],
+      "baslangic": "2026-12-13T13:30+03:00",
+      "bitis": "2026-12-13T15:30+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "126",
+          "128"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "13:30-15:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-16T09:30+03:00",
+      "bitis": "2026-12-16T17:30+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "14.",
+          "19.",
+          "13",
+          "CUMHURİYET",
+          "23.",
+          "17.",
+          "20.",
+          "21.",
+          "16.",
+          "18.",
+          "22.",
+          "15."
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:30-17:30"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Altınova",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T12:00+03:00",
+      "aciklama": "AG DİREK DEPLASE",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ZAFER",
+          "KARADUT",
+          "HAFIZ İSMAİL REYHAN",
+          "İSTİKLAL",
+          "KONAK",
+          "ULUS"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:26+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "Bayır"
+      ],
+      "baslangic": "2026-12-14T12:10+03:00",
+      "bitis": "2026-12-14T18:10+03:00",
+      "aciklama": "AG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "NATOYOLU",
+          "YILANDAR32-3"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "12:10-18:10"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "Bayır"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T18:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "NUSRATİYE",
+          "KAPLICA-1",
+          "KAPLICALAR",
+          "KAPLICA3",
+          "DERE YANI",
+          "KAPLICA",
+          "DERE",
+          "3.",
+          "KAPLICA2",
+          "BAYIR"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-18:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Armutlu",
+      "mahalleler": [
+        "50. Yıl"
+      ],
+      "baslangic": "2026-12-15T10:00+03:00",
+      "bitis": "2026-12-15T18:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ARITMA"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "10:00-18:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çınarcık",
+      "mahalleler": [
+        "Karpuzdere"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "NUMANOĞLU",
+          "ÜÇREİSLER 1",
+          "SARDUNYA",
+          "114.",
+          "ŞEBNEM",
+          "GONCA",
+          "KARTAL 1",
+          "KEMER",
+          "BULUT",
+          "118.",
+          "111.",
+          "128.",
+          "KEMER 2",
+          "121.",
+          "113.",
+          "98.",
+          "119.",
+          "97.",
+          "POYRAZ",
+          "ÜÇREİSLER",
+          "YURT",
+          "KARTAL 2",
+          "KARTAL 3",
+          "BİLGİN",
+          "VALİ AKI",
+          "116.",
+          "BURÇ",
+          "124."
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çınarcık",
+      "mahalleler": [
+        "Harmanlar"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T17:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "205.",
+          "POYRAZ",
+          "PAPATYA",
+          "MİNE",
+          "BİLGİN",
+          "BADEM",
+          "BULUT",
+          "VALİ AKI"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-17:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Sultaniye"
+      ],
+      "baslangic": "2026-12-16T09:00+03:00",
+      "bitis": "2026-12-16T11:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "GUZİDE",
+          "NAME",
+          "SARMAŞIK",
+          "ZÜBEYDE HANIM",
+          "NADİDE",
+          "MİMOZA"
+        ],
+        "gun_metni": "16 Aralık Çarşamba",
+        "saat_metni": "09:00-11:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Çiftlik"
+      ],
+      "baslangic": "2026-12-13T10:00+03:00",
+      "bitis": "2026-12-13T15:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DORUK",
+          "3515",
+          "OKULLU",
+          "DEREBOYU",
+          "3223",
+          "3519",
+          "SULTAN TEPE",
+          "SARISU DERESİ",
+          "3542",
+          "3514",
+          "3241",
+          "3513",
+          "3511",
+          "3520",
+          "ÇAĞLAYAN",
+          "3540",
+          "3502 PARK",
+          "KARŞIYAKA",
+          "BULVAR",
+          "SEYRAN TEPE",
+          "EMEK",
+          "3518",
+          "2.",
+          "ŞİNASİ",
+          "ÇİSEM"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "10:00-15:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Taşköprü Merkez"
+      ],
+      "baslangic": "2026-12-13T10:00+03:00",
+      "bitis": "2026-12-13T15:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "KAYA",
+          "HALİL MUTLU",
+          "MALAZGİRT",
+          "RÜZGAR",
+          "NAİM SÜLEYMANOĞLU",
+          "SELVİ",
+          "RAİF DİNÇKÖK",
+          "AKASYA 1",
+          "OKTAY",
+          "SANAYİ DÖRDÜNCÜ",
+          "KARANFİL",
+          "KAMELYA CADDESİ",
+          "GÜVERCİN",
+          "AZİZ İSVAN",
+          "AKASYA",
+          "ÇİMEN",
+          "SANAYİ BİRİNCİ",
+          "DUMLUPINAR",
+          "ORTA ÖLÇEKLİ SANAYİCİLER",
+          "SUNGUR SOKAK",
+          "KELEBEK",
+          "SANAYİ ÜÇÜNCÜ",
+          "YILDIZ",
+          "SANAYİ ALTINCI",
+          "ÇAYDERE",
+          "AYAZ",
+          "ÇAĞ",
+          "ALİ RAİF DİNÇKÖK",
+          "PARK",
+          "MUSA GÜNDÜZ",
+          "İSTİKLAL",
+          "AY",
+          "YALOVA-İZMİT YOLU",
+          "SANAYİ İKİNCİ",
+          "CUMHURİYET",
+          "BALKANLAR",
+          "MENEKŞE",
+          "FEVZİ ÇAKMAK",
+          "NALBANT",
+          "GÖÇMENLER",
+          "ATATÜRK CADDESİ",
+          "KORUCU",
+          "YUNUS EMRE",
+          "MELTEM",
+          "ŞAHİN",
+          "AK-KİM",
+          "ÇAĞDAŞ",
+          "SANAYİ",
+          "HÜRRİYET",
+          "YALOVA-KOCAELİ YOLU CADDESİ",
+          "ATATÜRK",
+          "ZİVERBEY",
+          "BARIŞ",
+          "TEMEL",
+          "YAĞMUR",
+          "ORAL TÜRKAY SOKAK",
+          "SANAYİ BEŞİNCİ",
+          "FULYA CADDESİ",
+          "ZAMBAK",
+          "FATİH",
+          "BAYRAK",
+          "DEMET",
+          "KORU",
+          "İNÖNÜ",
+          "PINARLI",
+          "ÇAM",
+          "ÇINAR",
+          "SARP",
+          "PAPATYA",
+          "SARDUNYA",
+          "GÜZEL",
+          "TUNA",
+          "İSTANBUL",
+          "ARI",
+          "MARMARA",
+          "DEFNE",
+          "ATMACA"
+        ],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "10:00-15:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Kabaklı"
+      ],
+      "baslangic": "2026-12-13T10:00+03:00",
+      "bitis": "2026-12-13T15:00+03:00",
+      "aciklama": "ENH BAKIM",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [],
+        "gun_metni": "13 Aralık Pazar",
+        "saat_metni": "10:00-15:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Çiftlik"
+      ],
+      "baslangic": "2026-12-15T09:00+03:00",
+      "bitis": "2026-12-15T12:00+03:00",
+      "aciklama": "ABONE BAĞLAMA",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "MANDIRA",
+          "SAKARYA",
+          "ÖZLEM",
+          "KEREM"
+        ],
+        "gun_metni": "15 Aralık Salı",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Mehmet Akif Ersoy"
+      ],
+      "baslangic": "2026-12-14T13:00+03:00",
+      "bitis": "2026-12-14T16:00+03:00",
+      "aciklama": "OG TESİS ÇALIŞMASI",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "DERE 1",
+          "AKSOY CAMİİ",
+          "KARTOPU",
+          "GÜNEŞ",
+          "NAMIK KEMAL",
+          "MIZRAK",
+          "YAĞMUR",
+          "KILIÇ"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "13:00-16:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Siteler"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "AER İLETKEN DÖNÜŞÜMÜ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "ANKARALILAR",
+          "EVCİN",
+          "ENGİN"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-15:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Çiftlikköy",
+      "mahalleler": [
+        "Siteler"
+      ],
+      "baslangic": "2026-12-17T09:00+03:00",
+      "bitis": "2026-12-17T15:00+03:00",
+      "aciklama": "AER İLETKEN DÖNÜŞÜMÜ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "EVCİN",
+          "ANKARALILAR",
+          "ENGİN"
+        ],
+        "gun_metni": "17 Aralık Perşembe",
+        "saat_metni": "09:00-15:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    },
+    {
+      "kaynak": "uedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Yalova",
+      "ilce": "Termal",
+      "mahalleler": [
+        "Köyiçi"
+      ],
+      "baslangic": "2026-12-14T09:00+03:00",
+      "bitis": "2026-12-14T12:00+03:00",
+      "aciklama": "AG PANO DEĞİŞİMİ",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.uedas.com.tr/tr/kesintiler",
+      "ek": {
+        "sokaklar": [
+          "253.",
+          "251.",
+          "ÇAMLICA",
+          "İSTİKLAL"
+        ],
+        "gun_metni": "14 Aralık Pazartesi",
+        "saat_metni": "09:00-12:00"
+      },
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00"
+    }
+  ]
+}

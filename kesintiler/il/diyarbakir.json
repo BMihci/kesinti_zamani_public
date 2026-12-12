@@ -1,0 +1,32 @@
+{
+  "il": "Diyarbakır",
+  "slug": "diyarbakir",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Diyarbakır",
+      "ilce": "Çüngüş",
+      "mahalleler": [
+        "Sağtepe"
+      ],
+      "baslangic": "2026-12-11T22:34:04+03:00",
+      "bitis": null,
+      "aciklama": "Çüngüş (Diyarbakır) - ML 1.1",
+      "kaynak_kayit_id": "736971",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.1,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.23117,
+        "boylam": 39.37183,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

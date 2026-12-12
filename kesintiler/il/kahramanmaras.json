@@ -1,0 +1,152 @@
+{
+  "il": "Kahramanmaraş",
+  "slug": "kahramanmaras",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 6,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Onikişubat",
+      "mahalleler": [
+        "Döngel"
+      ],
+      "baslangic": "2026-12-12T15:33:58+03:00",
+      "bitis": null,
+      "aciklama": "Onikişubat (Kahramanmaraş) - ML 2.1",
+      "kaynak_kayit_id": "737032",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.1,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.87667,
+        "boylam": 36.67,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Göksun",
+      "mahalleler": [
+        "Karaömer"
+      ],
+      "baslangic": "2026-12-12T13:46:48+03:00",
+      "bitis": null,
+      "aciklama": "Göksun (Kahramanmaraş) - ML 1.5",
+      "kaynak_kayit_id": "737028",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.17,
+        "enlem": 38.112,
+        "boylam": 36.73083,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Afşin",
+      "mahalleler": [
+        "Deveboynu"
+      ],
+      "baslangic": "2026-12-12T13:39:18+03:00",
+      "bitis": null,
+      "aciklama": "Afşin (Kahramanmaraş) - ML 1.4",
+      "kaynak_kayit_id": "737027",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 6.95,
+        "enlem": 38.116,
+        "boylam": 36.75917,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Onikişubat",
+      "mahalleler": [
+        "Kumarlı"
+      ],
+      "baslangic": "2026-12-12T11:59:50+03:00",
+      "bitis": null,
+      "aciklama": "Onikişubat (Kahramanmaraş) - ML 1.8",
+      "kaynak_kayit_id": "737024",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 7.57,
+        "enlem": 37.86667,
+        "boylam": 36.473,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Göksun",
+      "mahalleler": [
+        "Büyükçamurlu"
+      ],
+      "baslangic": "2026-12-12T08:14:06+03:00",
+      "bitis": null,
+      "aciklama": "Göksun (Kahramanmaraş) - ML 1.8",
+      "kaynak_kayit_id": "737015",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 7.08,
+        "enlem": 37.90583,
+        "boylam": 36.4315,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Göksun",
+      "mahalleler": [
+        "Kazandere"
+      ],
+      "baslangic": "2026-12-12T06:00:23+03:00",
+      "bitis": null,
+      "aciklama": "Göksun (Kahramanmaraş) - ML 2.7",
+      "kaynak_kayit_id": "737004",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.7,
+        "olcek": "ML",
+        "derinlik_km": 9.66,
+        "enlem": 37.971,
+        "boylam": 36.2745,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "il": "Malatya",
+  "slug": "malatya",
+  "cekilme_zamani": "2026-12-12T19:06:42+03:00",
+  "adet": 9,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Kale",
+      "mahalleler": [
+        "Bölükkaya"
+      ],
+      "baslangic": "2026-12-12T13:11:27+03:00",
+      "bitis": null,
+      "aciklama": "Kale (Malatya) - ML 1.2",
+      "kaynak_kayit_id": "737026",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 6.96,
+        "enlem": 38.33583,
+        "boylam": 38.79333,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Doğanşehir",
+      "mahalleler": [
+        "Fındık"
+      ],
+      "baslangic": "2026-12-12T08:31:07+03:00",
+      "bitis": null,
+      "aciklama": "Doğanşehir (Malatya) - ML 1.4",
+      "kaynak_kayit_id": "737018",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 6.99,
+        "enlem": 38.12,
+        "boylam": 37.777,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Pütürge",
+      "mahalleler": [
+        "Örmeli"
+      ],
+      "baslangic": "2026-12-12T05:42:20+03:00",
+      "bitis": null,
+      "aciklama": "Pütürge (Malatya) - ML 1.2",
+      "kaynak_kayit_id": "737002",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 13.29,
+        "enlem": 38.25067,
+        "boylam": 38.85733,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Pütürge",
+      "mahalleler": [
+        "Söğütlü"
+      ],
+      "baslangic": "2026-12-12T05:05:51+03:00",
+      "bitis": null,
+      "aciklama": "Pütürge (Malatya) - ML 0.9",
+      "kaynak_kayit_id": "737001",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.9,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.21083,
+        "boylam": 38.6285,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Pütürge",
+      "mahalleler": [
+        "Taşmış"
+      ],
+      "baslangic": "2026-12-11T23:50:18+03:00",
+      "bitis": null,
+      "aciklama": "Pütürge (Malatya) - ML 1.4",
+      "kaynak_kayit_id": "736980",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 10.68,
+        "enlem": 38.19817,
+        "boylam": 38.81567,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Yazıhan",
+      "mahalleler": [
+        "Böğürtlen"
+      ],
+      "baslangic": "2026-12-11T23:36:17+03:00",
+      "bitis": null,
+      "aciklama": "Yazıhan (Malatya) - ML 1.5",
+      "kaynak_kayit_id": "736979",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.02,
+        "enlem": 38.5845,
+        "boylam": 38.01233,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Yazıhan",
+      "mahalleler": [
+        "İriağaç"
+      ],
+      "baslangic": "2026-12-11T23:14:00+03:00",
+      "bitis": null,
+      "aciklama": "Yazıhan (Malatya) - ML 1.6",
+      "kaynak_kayit_id": "736976",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 7.02,
+        "enlem": 38.56767,
+        "boylam": 38.0205,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Doğanşehir",
+      "mahalleler": [
+        "Beğre"
+      ],
+      "baslangic": "2026-12-11T21:43:27+03:00",
+      "bitis": null,
+      "aciklama": "Doğanşehir (Malatya) - ML 1.7",
+      "kaynak_kayit_id": "736966",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.04367,
+        "boylam": 37.71217,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Doğanşehir",
+      "mahalleler": [
+        "Beğre"
+      ],
+      "baslangic": "2026-12-11T20:00:09+03:00",
+      "bitis": null,
+      "aciklama": "Doğanşehir (Malatya) - ML 1.5",
+      "kaynak_kayit_id": "736958",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.048,
+        "boylam": 37.70633,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-12T19:17:44+03:00"
+    }
+  ]
+}
