@@ -1,0 +1,56 @@
+{
+  "il": "Van",
+  "slug": "van",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Dürükkaş"
+      ],
+      "baslangic": "2026-12-19T14:13:48+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 2.2",
+      "kaynak_kayit_id": "737746",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.2,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.94717,
+        "boylam": 43.6755,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Tuşba",
+      "mahalleler": [
+        "Mollakasım"
+      ],
+      "baslangic": "2026-12-19T09:59:18+03:00",
+      "bitis": null,
+      "aciklama": "Van Gölü - [16.04 km] Tuşba (Van) - ML 2.1",
+      "kaynak_kayit_id": "737735",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.1,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.61783,
+        "boylam": 43.0205,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

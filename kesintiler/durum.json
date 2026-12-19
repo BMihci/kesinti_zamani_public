@@ -1,0 +1,87 @@
+{
+  "guncelleme_zamani": "2026-12-19T18:28:44+03:00",
+  "toplam_kesinti": 1557,
+  "kaynaklar": {
+    "bedas": {
+      "durum": "ok",
+      "adet": 1,
+      "sure_sn": 1.4,
+      "cekilme_zamani": "2026-12-19T18:28:46+03:00",
+      "bayat": false
+    },
+    "ckakdeniz": {
+      "durum": "ok",
+      "adet": 1,
+      "sure_sn": 2.7,
+      "cekilme_zamani": "2026-12-19T18:28:49+03:00",
+      "bayat": false
+    },
+    "ckcamlibel": {
+      "durum": "ok",
+      "adet": 0,
+      "sure_sn": 0.2,
+      "cekilme_zamani": "2026-12-19T18:28:49+03:00",
+      "bayat": false
+    },
+    "uedas": {
+      "durum": "hata",
+      "hata": "ConnectTimeout: HTTPSConnectionPool(host='www.uedas.com.tr', port=443): Max retries exceeded with url: /tr/kesintiler (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uedas.com.tr', port=443) at 0x7f7e5c0e71a0>, 'Connection to www.uedas.com.tr timed out. (connect timeout=25)'))",
+      "adet": 1004,
+      "cekilme_zamani": "2026-12-12T19:13:27+03:00",
+      "son_deneme_zamani": "2026-12-19T18:30:10+03:00",
+      "bayat": true
+    },
+    "gdz": {
+      "durum": "ok",
+      "adet": 197,
+      "sure_sn": 2.7,
+      "cekilme_zamani": "2026-12-19T18:30:12+03:00",
+      "bayat": false
+    },
+    "sedas": {
+      "durum": "ok",
+      "adet": 254,
+      "sure_sn": 10.7,
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00",
+      "bayat": false
+    },
+    "oedas": {
+      "durum": "hata",
+      "hata": "ConnectTimeout: HTTPSConnectionPool(host='www.osmangaziedas.com.tr', port=443): Max retries exceeded with url: /planli-kesinti-duyurulari (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.osmangaziedas.com.tr', port=443) at 0x7f7e5c18fb30>, 'Connection to www.osmangaziedas.com.tr timed out. (connect timeout=25)'))",
+      "adet": 0,
+      "cekilme_zamani": null,
+      "son_deneme_zamani": "2026-12-19T18:31:43+03:00",
+      "bayat": false
+    },
+    "aski": {
+      "durum": "hata",
+      "hata": "ConnectTimeout: HTTPSConnectionPool(host='www.aski.gov.tr', port=443): Max retries exceeded with url: /tr/Kesinti.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aski.gov.tr', port=443) at 0x7f7e5c81f590>, 'Connection to www.aski.gov.tr timed out. (connect timeout=25)'))",
+      "adet": 4,
+      "cekilme_zamani": "2026-12-14T13:07:32+03:00",
+      "son_deneme_zamani": "2026-12-19T18:33:03+03:00",
+      "bayat": true
+    },
+    "iski": {
+      "durum": "hata",
+      "hata": "ConnectTimeout: HTTPSConnectionPool(host='iski.istanbul', port=443): Max retries exceeded with url: /abone-hizmetleri/ariza-kesinti/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='iski.istanbul', port=443) at 0x7f7e5ca52510>, 'Connection to iski.istanbul timed out. (connect timeout=25)'))",
+      "adet": 0,
+      "cekilme_zamani": null,
+      "son_deneme_zamani": "2026-12-19T18:35:39+03:00",
+      "bayat": false
+    },
+    "izsu": {
+      "durum": "ok",
+      "adet": 8,
+      "sure_sn": 2.0,
+      "cekilme_zamani": "2026-12-19T18:35:41+03:00",
+      "bayat": false
+    },
+    "afad": {
+      "durum": "ok",
+      "adet": 88,
+      "sure_sn": 1.0,
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00",
+      "bayat": false
+    }
+  }
+}

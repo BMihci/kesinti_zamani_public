@@ -1,0 +1,32 @@
+{
+  "il": "Adana",
+  "slug": "adana",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adana",
+      "ilce": "Kozan",
+      "mahalleler": [
+        "Akçalıuşağı"
+      ],
+      "baslangic": "2026-12-18T23:18:43+03:00",
+      "bitis": null,
+      "aciklama": "Kozan (Adana) - ML 0.9",
+      "kaynak_kayit_id": "737682",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.9,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.6835,
+        "boylam": 36.078,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

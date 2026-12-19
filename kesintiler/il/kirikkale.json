@@ -1,0 +1,32 @@
+{
+  "il": "Kırıkkale",
+  "slug": "kirikkale",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kırıkkale",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Yenimahalle"
+      ],
+      "baslangic": "2026-12-19T10:45:16+03:00",
+      "bitis": null,
+      "aciklama": "Merkez (Kırıkkale) - ML 1.1",
+      "kaynak_kayit_id": "737737",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.1,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 39.8295,
+        "boylam": 33.48383,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

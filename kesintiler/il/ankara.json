@@ -1,0 +1,109 @@
+{
+  "il": "Ankara",
+  "slug": "ankara",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 5,
+  "kesintiler": [
+    {
+      "kaynak": "aski",
+      "kategori": "su",
+      "tur": "ariza",
+      "il": "Ankara",
+      "ilce": "Akyurt",
+      "mahalleler": [
+        "Akyurt Kızık Mahallesi ve Atatürk Mahallesi bir kısmı"
+      ],
+      "baslangic": "2026-12-14T10:30+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Akyurt İlçesi Kızık Mahallesi köy girişi ve içerisinde arıza nedeniyle su kesintisi yaşanmaktadır. Arızayı en kısa sürede gidermek için sahada ekiplerimiz aralıksız çalışmaktadır anlayışınız ve sabrınız için teşekkür ederiz",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.aski.gov.tr/tr/Kesinti.aspx",
+      "ek": {
+        "tur_metni": "Arıza Kaynaklı"
+      },
+      "cekilme_zamani": "2026-12-14T13:07:32+03:00"
+    },
+    {
+      "kaynak": "aski",
+      "kategori": "su",
+      "tur": "ariza",
+      "il": "Ankara",
+      "ilce": "Yenimahalle",
+      "mahalleler": [
+        "Yuvaköy Katre konutları",
+        "maviler sitesi ve civarı."
+      ],
+      "baslangic": "2026-12-14T10:45+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Yuvaköy mahallesi 3000 Bulvar içerisinde meydana gelen Ø100 lük duktil boru arızası nedeniyle su kesintisi yapılmıştır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz.",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.aski.gov.tr/tr/Kesinti.aspx",
+      "ek": {
+        "tur_metni": "Arıza Kaynaklı"
+      },
+      "cekilme_zamani": "2026-12-14T13:07:32+03:00"
+    },
+    {
+      "kaynak": "aski",
+      "kategori": "su",
+      "tur": "ariza",
+      "il": "Ankara",
+      "ilce": "Kızılcahamam",
+      "mahalleler": [
+        "Karşıyaka Mahallesi Geneli"
+      ],
+      "baslangic": "2026-12-14T11:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "Karşıyaka Mahallesi Kadirbey Caddesi Güzergahında *125 İçme suyu Şebeke Hattında Oluşan Arıza Nedeniyle Su Kesintisi Yapılacaktır.Verdiğimiz rahatsızlıktan dolayı özür dileriz.",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.aski.gov.tr/tr/Kesinti.aspx",
+      "ek": {
+        "tur_metni": "Arıza Kaynaklı"
+      },
+      "cekilme_zamani": "2026-12-14T13:07:32+03:00"
+    },
+    {
+      "kaynak": "aski",
+      "kategori": "su",
+      "tur": "ariza",
+      "il": "Ankara",
+      "ilce": "Çubuk",
+      "mahalleler": [
+        "Yavuz Selim Mahallesi Sebat Sokak ve Bağlı Sokaklar"
+      ],
+      "baslangic": "2026-12-14T12:25+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Detay: Çubuk İlçesi Yavuz Selim Mahallesi Sebat Sokakta anlık oluşan arıza nedeniyle plansız su kesintisi yapılmaktadır. Su arızasını en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz.",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.aski.gov.tr/tr/Kesinti.aspx",
+      "ek": {
+        "tur_metni": "Arıza Kaynaklı"
+      },
+      "cekilme_zamani": "2026-12-14T13:07:32+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Ankara",
+      "ilce": "Beypazarı",
+      "mahalleler": [
+        "Hırkatepe"
+      ],
+      "baslangic": "2026-12-19T00:43:29+03:00",
+      "bitis": null,
+      "aciklama": "Beypazarı (Ankara) - ML 2.0",
+      "kaynak_kayit_id": "737689",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.0,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 40.176,
+        "boylam": 31.79983,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

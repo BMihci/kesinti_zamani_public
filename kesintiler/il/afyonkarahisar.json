@@ -1,0 +1,32 @@
+{
+  "il": "Afyonkarahisar",
+  "slug": "afyonkarahisar",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Afyonkarahisar",
+      "ilce": "Sultandağı",
+      "mahalleler": [
+        "Çınarlı"
+      ],
+      "baslangic": "2026-12-18T23:34:56+03:00",
+      "bitis": null,
+      "aciklama": "Akşehir Gölü - [06.20 km] Sultandağı (Afyonkarahisar) - ML 1.1",
+      "kaynak_kayit_id": "737684",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.1,
+        "olcek": "ML",
+        "derinlik_km": 10.95,
+        "enlem": 38.58133,
+        "boylam": 31.447,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

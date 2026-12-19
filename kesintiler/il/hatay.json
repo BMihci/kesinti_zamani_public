@@ -1,0 +1,56 @@
+{
+  "il": "Hatay",
+  "slug": "hatay",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Hatay",
+      "ilce": "Kırıkhan",
+      "mahalleler": [
+        "Saylak"
+      ],
+      "baslangic": "2026-12-18T21:29:19+03:00",
+      "bitis": null,
+      "aciklama": "Kırıkhan (Hatay) - ML 1.9",
+      "kaynak_kayit_id": "737670",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.9,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 36.6015,
+        "boylam": 36.41017,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Hatay",
+      "ilce": "Kırıkhan",
+      "mahalleler": [
+        "Saylak"
+      ],
+      "baslangic": "2026-12-18T18:45:17+03:00",
+      "bitis": null,
+      "aciklama": "Kırıkhan (Hatay) - ML 1.9",
+      "kaynak_kayit_id": "737662",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.9,
+        "olcek": "ML",
+        "derinlik_km": 6.93,
+        "enlem": 36.60633,
+        "boylam": 36.407,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

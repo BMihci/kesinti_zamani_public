@@ -1,0 +1,1216 @@
+{
+  "il": "Bolu",
+  "slug": "bolu",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 34,
+  "kesintiler": [
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Aşağısoku",
+        "Sağlık",
+        "Yukarısoku"
+      ],
+      "baslangic": "2026-12-19T09:30+03:00",
+      "bitis": "2026-12-19T15:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "106705",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "4392",
+          "708",
+          "709",
+          "719 SK.",
+          "749 SK.",
+          "799",
+          "860",
+          "882. SK.",
+          "883. SK.",
+          "884",
+          "885 SK.",
+          "886. SK.",
+          "887. SK.",
+          "AHMET ALTUN SK.",
+          "BELEDİYE ÇÖP TOPLAMA SAHASI",
+          "ÇAY",
+          "ÇAY SK.",
+          "ÇÖP YOLU SK.",
+          "ÇULLUK SK.",
+          "DERVISLER",
+          "DERVİŞLER SK.",
+          "DİBEKLİ SK.",
+          "DUTLAR SK.",
+          "IGNESI",
+          "IYIGÜN SK.",
+          "İĞNESİ CD.",
+          "KARADERE",
+          "KARADERE CD.",
+          "KARLIK SK.",
+          "KILITÇI",
+          "KİLİTÇİ SK.",
+          "KÖPRÜBASI",
+          "MERT SK.",
+          "ÖKMEN SK.",
+          "TAŞ SK.",
+          "YELKI",
+          "YELKİ SK."
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Yeniköy",
+        "Yukarısoku"
+      ],
+      "baslangic": "2026-12-19T09:30+03:00",
+      "bitis": "2026-12-19T15:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "106708",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "712",
+          "712 SK.",
+          "720 SK.",
+          "722 SK.",
+          "729 SK.",
+          "745 SK.",
+          "749",
+          "749 SK.",
+          "752",
+          "752 SK.",
+          "764 SK.",
+          "768",
+          "768 SK.",
+          "785",
+          "785 SK.",
+          "794 SK.",
+          "799",
+          "799 SK.",
+          "808 SK.",
+          "814 SK.",
+          "829",
+          "829. SK.",
+          "830",
+          "838",
+          "843 SK.",
+          "844 SK.",
+          "845 SK.",
+          "848",
+          "849",
+          "849 SK.",
+          "850",
+          "850 SK.",
+          "858. SK.",
+          "861 SK.",
+          "867 SK.",
+          "876 sok",
+          "879",
+          "ANADOLU OTOYOLU",
+          "ARÇELIK",
+          "ÇELE",
+          "ÇELE CD.",
+          "ÇOCUK PARKI İÇİ YOLU",
+          "ÇUKURÖREN KÖY YOLU - HAMZABEY",
+          "HAMZABEY CD.",
+          "HASEKİ SK.",
+          "İĞNESİ CD.",
+          "KARADERE CD.",
+          "YEDIGÖLLER",
+          "YEDİGÖLLER CD.",
+          "YUKARI SOKU DİNLENME TESİSİ"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mengen",
+      "mahalleler": [
+        "Bıyıklar",
+        "Degırmencıler",
+        "Hamzalar",
+        "Karageyikler",
+        "Yukarı"
+      ],
+      "baslangic": "2026-12-19T10:00+03:00",
+      "bitis": "2026-12-19T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107093",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "BIYIKLAR",
+          "BIYIKLAR  MAHALLE YOLU",
+          "DEGIRMENCILER  MAHALLE YOLU",
+          "HAMZALAR MAHALLE YOLU",
+          "KÜÇÜKKUZ KÖY YOLU",
+          "KÜÇÜKKUZ KÖYÜ YOLU",
+          "YUKARI MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mengen",
+      "mahalleler": [
+        "Kocabeyler",
+        "Kökem",
+        "Yazıcılar"
+      ],
+      "baslangic": "2026-12-19T11:00+03:00",
+      "bitis": "2026-12-19T16:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107105",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "DEMİRCİLER YAZICILAR MAH",
+          "KAVACIK KÖY YOLU",
+          "KOCABEYLER",
+          "KOCABEYLER MAHALLE YOLU",
+          "KÖKEM MAHALLE YOLU",
+          "KÖY SOKAĞI",
+          "YAZICILAR MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Dörtdivan",
+      "mahalleler": [
+        "Aşağı"
+      ],
+      "baslangic": "2026-12-19T10:30+03:00",
+      "bitis": "2026-12-19T15:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107112",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "AYDINCIK KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mengen",
+      "mahalleler": [
+        "Banaz",
+        "Gülistan",
+        "Merkez"
+      ],
+      "baslangic": "2026-12-19T10:00+03:00",
+      "bitis": "2026-12-19T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107114",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "BANAZ KÖY YOLU",
+          "BANAZ KÖYÜ GÜLİSTAN MAH",
+          "BANAZ KÖYÜ YOLU",
+          "ESKİPAZAR MENGEN YOLU",
+          "GÜLISTAN MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mudurnu",
+      "mahalleler": [
+        "Orta",
+        "Yukarı"
+      ],
+      "baslangic": "2026-12-19T13:00+03:00",
+      "bitis": "2026-12-19T16:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107116",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "MUDURNU YOLU",
+          "YUKARI MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mudurnu",
+      "mahalleler": [
+        "Eseler",
+        "Kaneller"
+      ],
+      "baslangic": "2026-12-19T09:30+03:00",
+      "bitis": "2026-12-19T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107117",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ALPAĞUT KÖYÜ ESELER MAH"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Dağkent",
+        "Karaköy"
+      ],
+      "baslangic": "2026-12-20T10:00+03:00",
+      "bitis": "2026-12-20T15:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107129",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "32.  ADA CD.",
+          "45.  ADA CD.",
+          "50.  ADA CD.",
+          "52.  ADA CD.",
+          "53.  ADA CD.",
+          "2.ETAP TOKİ KONUTLARI",
+          "41.  ADA CD.",
+          "45. ADA",
+          "46. ADA",
+          "46. ADA CD.",
+          "50 ADA",
+          "AİBÜ İÇİ YOLU",
+          "AŞAĞI. SK.",
+          "CİVELEKLER MEVKİ TOKİ KONUTLAR",
+          "D-100 KARAYOLU",
+          "D-100 KARAYOLU CD.",
+          "DAĞKENT PARKI İÇİ YOLU",
+          "VALİ CELAL KAYA CAN CD."
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mengen",
+      "mahalleler": [
+        "Alıoglu",
+        "Doplar",
+        "Ismaıller",
+        "Kadırler",
+        "Kuşlar",
+        "Yesıller"
+      ],
+      "baslangic": "2026-12-20T10:00+03:00",
+      "bitis": "2026-12-20T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107130",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "10. SK.",
+          "ALIOGLU MAHALLE YOLU",
+          "ÇORAKMITIRLAR KÖYÜ MITIRLAR ME",
+          "ÇORAKMITIRLAR KÖYÜ YEŞİLER MAH",
+          "DOPLAR MAHALLE YOLU",
+          "ISMAILLER MAHALLE YOLU",
+          "KADIRLER MAHALLE YOLU",
+          "KUSLAR MAHALLE YOLU",
+          "YESILLER MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Yeniçağa",
+      "mahalleler": [
+        "Aşağıkuldan",
+        "Merkez",
+        "Yukarı"
+      ],
+      "baslangic": "2026-12-20T10:00+03:00",
+      "bitis": "2026-12-20T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107139",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ANADOLU OTOYOLU",
+          "ASAGIKULDAN MERKEZ MAHALLE YOLU",
+          "AŞAĞIKULDAN KÖYÜ YOLU",
+          "YENİÇAĞA GİRİŞİ-K-24",
+          "YUKARI MAHALLE YOLU",
+          "YUKARI-AŞAĞI KULDAN"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Göynük",
+      "mahalleler": [
+        "Cuma",
+        "Çeşme",
+        "Hacı Abdi",
+        "Kepkebir",
+        "N Kendısı",
+        "Sofu Ali",
+        "Tepebaşı",
+        "Yenice"
+      ],
+      "baslangic": "2026-12-20T09:30+03:00",
+      "bitis": "2026-12-20T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107157",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "AHMET ÇANKAYA",
+          "AKGÜN SK.",
+          "AKŞEMSEDDİN CD.",
+          "ANKARA",
+          "ANKARA CD.",
+          "ARKENARI SK.",
+          "BESIR BAYRAKTAR",
+          "BEYBAHÇESI",
+          "BEYBAHÇESİ CD.",
+          "BEYTEPESİ CD.",
+          "BİLECİK SAKARYA NALLIHAN YOLU",
+          "BODURLAR DERESİ SK.",
+          "BOLU BİLECİK YOLU",
+          "ÇELIKLER TEPESI",
+          "ÇELİKLER TEPESİ CD.",
+          "ÇELİKLER TEPESİ SK.",
+          "ÇIMEN",
+          "ÇOCUK PARKI İÇİ YOLU",
+          "DEGIRMEN",
+          "DEĞİRMEN SK.",
+          "DEREYOLU SK.",
+          "DEVEYOLU SK.",
+          "DIK",
+          "DİK SK.",
+          "DÜZTARLA MEVKII",
+          "ELVAN",
+          "ELVAN SK.",
+          "ERENLER SK.",
+          "ERPİLİÇ KULUÇKA TESİSİ İÇ YOL",
+          "FATIH SULTAN MEHMET",
+          "FATİH SULTAN MEHMET CD.",
+          "GAZI SÜLEYMAN PASA",
+          "GAZİ SÜLEYMAN PAŞA BLV.",
+          "GAZİ SÜLEYMAN PAŞA BULVAR",
+          "GAZİ SÜLEYMANPAŞA BULVAR",
+          "GÖKÇELER",
+          "GÖKÇELER SK.",
+          "GÖYNÜK CEZAEVİ İÇİ YOLU",
+          "GÜL",
+          "GÜRCÜLER ÇAYIRI SK.",
+          "HAFIZ İSMAİL BİÇER",
+          "İNGAZİLER SK.",
+          "KABALAR SK.",
+          "KAHYALAR SK.",
+          "KARANFIL",
+          "KARANFİL SK.",
+          "KAYHANLAR SK.",
+          "KEMER KÖPRÜ CD.",
+          "KEPÇEBAŞI SOK",
+          "KEŞİFLER SK.",
+          "KOCA KÖPRÜSÜ",
+          "KONAKYERİ SK.",
+          "KÖSE KADILAR SK.",
+          "KULEALTI SK.",
+          "MUSALAR SK.",
+          "MÜEZZINLER",
+          "MÜEZZİNLER CD.",
+          "NİSAN 17. SK.",
+          "NÖKERLER SK.",
+          "ORKIDE",
+          "ÖRÜCÜLER CD.",
+          "PAPATYA",
+          "SAFRAN",
+          "SAFRAN BELENI MEVKII",
+          "SAFRAN SK.",
+          "SARAYÖNÜ SK.",
+          "SELİM ÇAPAR CD.",
+          "SEVKETBEY",
+          "SITMA PINARI  SK.",
+          "SOFU ALİ KABRİSTANI İÇİ YOLU",
+          "SÜMBÜL",
+          "SÜMBÜL SOK",
+          "ŞEVKETBEY SK.",
+          "ŞIHHIZIR SK.",
+          "TEPEBASI KÖY YOLU",
+          "TEPEBAŞI KÖYÜ YOLU",
+          "TOKİ GÖYNÜCEK KONUTLARI İÇİ YO",
+          "TUNAHAN",
+          "TÜRBE SK.",
+          "YAZGANLAR SK.",
+          "YENI",
+          "YENİ CD.",
+          "YÜCELLER SK."
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Göynük",
+      "mahalleler": [
+        "Çeşme",
+        "Hacı Abdi",
+        "Kepkebir",
+        "N Kendısı",
+        "Tepebaşı"
+      ],
+      "baslangic": "2026-12-21T09:30+03:00",
+      "bitis": "2026-12-21T11:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107185",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "BİLECİK SAKARYA NALLIHAN YOLU",
+          "BOLU BİLECİK YOLU",
+          "DEVEYOLU SK.",
+          "DİK SK.",
+          "DÜZTARLA MEVKII",
+          "ERPİLİÇ KULUÇKA TESİSİ İÇ YOL",
+          "GAZİ SÜLEYMAN PAŞA BULVAR",
+          "KÖY SOKAĞI",
+          "MÜEZZINLER",
+          "MÜEZZİNLER CD.",
+          "SITMA PINARI  SK.",
+          "ŞIHHIZIR SK.",
+          "TEPEBASI KÖY YOLU",
+          "TEPEBAŞI KÖYÜ YOLU",
+          "YENİ CD."
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Göynük",
+      "mahalleler": [
+        "Arabacılar",
+        "Gökçesaray"
+      ],
+      "baslangic": "2026-12-22T09:30+03:00",
+      "bitis": "2026-12-22T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107192",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ARABACILAR MAHALLE YOLU",
+          "GÖKCESARAY ARABACILAR",
+          "GÖKÇESARAY KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mengen",
+      "mahalleler": [
+        "Bıyıklar",
+        "Degırmencıler",
+        "Hamzalar",
+        "Karageyikler",
+        "Yukarı"
+      ],
+      "baslangic": "2026-12-21T10:00+03:00",
+      "bitis": "2026-12-21T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107194",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "BIYIKLAR",
+          "BIYIKLAR  MAHALLE YOLU",
+          "DEGIRMENCILER  MAHALLE YOLU",
+          "HAMZALAR MAHALLE YOLU",
+          "KÜÇÜKKUZ KÖY YOLU",
+          "KÜÇÜKKUZ KÖYÜ YOLU",
+          "YUKARI MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mengen",
+      "mahalleler": [
+        "Alıoglu",
+        "Doplar",
+        "Ismaıller",
+        "Kadırler",
+        "Kuşlar",
+        "Yesıller"
+      ],
+      "baslangic": "2026-12-22T10:00+03:00",
+      "bitis": "2026-12-22T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107196",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "10. SK.",
+          "ALIOGLU MAHALLE YOLU",
+          "ÇORAKMITIRLAR KÖYÜ MITIRLAR ME",
+          "ÇORAKMITIRLAR KÖYÜ YEŞİLER MAH",
+          "DOPLAR MAHALLE YOLU",
+          "ISMAILLER MAHALLE YOLU",
+          "KADIRLER MAHALLE YOLU",
+          "KUSLAR MAHALLE YOLU",
+          "YESILLER MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Dörtdivan",
+      "mahalleler": [
+        "Konaklar",
+        "Tepecık"
+      ],
+      "baslangic": "2026-12-21T09:30+03:00",
+      "bitis": "2026-12-21T13:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107235",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ÇETİKÖREN KÖYÜ",
+          "ÇETİKÖREN KÖYÜ YOLU",
+          "KÖY SOKAĞI",
+          "TEPECIK MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Dörtdivan",
+      "mahalleler": [
+        "Göbüler",
+        "Göbüler Merkez",
+        "Softalar"
+      ],
+      "baslangic": "2026-12-22T09:30+03:00",
+      "bitis": "2026-12-22T15:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107241",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "GÖBÜLER KÖYÜ",
+          "GÖBÜLER KÖYÜ YOLU",
+          "GÖBÜLER MERKEZ KÖY YOLU",
+          "SOFTALAR MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Gerede",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-21T09:30+03:00",
+      "bitis": "2026-12-21T13:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107296",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "SALUR KÖY YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Çivril",
+        "Karaköy",
+        "Kasaplar",
+        "Paşaköy"
+      ],
+      "baslangic": "2026-12-21T10:00+03:00",
+      "bitis": "2026-12-21T16:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107307",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "1301",
+          "1301 SK.",
+          "1305",
+          "1306",
+          "1306 SK.",
+          "1314",
+          "15 TEMMUZ DEMOKRASI",
+          "5410 SK",
+          "D.100 KARAYOLU",
+          "D-100 KARAYOLU CD.",
+          "D-100 KARAYOLU_5",
+          "E.5  CD.",
+          "E-5",
+          "ESKI  ISTANBUL",
+          "GÜCÜKDERE",
+          "GÜÇÜKDERE SK.",
+          "KARAKÖY-3.",
+          "YUKARI MAH"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Taşkesti",
+      "mahalleler": [
+        "Akyokuş",
+        "Avdullar",
+        "Çamyurdu",
+        "Dokurcun Çengeller",
+        "Köseler",
+        "Merkez",
+        "Sağlık",
+        "Tavşansuyu"
+      ],
+      "baslangic": "2026-12-21T10:00+03:00",
+      "bitis": "2026-12-21T13:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107311",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ADAPAZARI MUDURNU YOLU",
+          "AKYOKUS KÖY YOLU",
+          "AKYOKUŞ KÖYÜ YOLU",
+          "AVDULLAR",
+          "AVDULLAR KÖY YOLU",
+          "AVDULLAR KÖYÜ YOLU",
+          "AVDULLAR OVA MAHALLE YOLU",
+          "BOLU CD.",
+          "ÇAMYURDU KÖY YOLU",
+          "ÇAMYURDU KÖYÜ YOLU",
+          "ÇENGEL",
+          "ÇENGEL SK.",
+          "DOKTOR İLHAMİ İKA SK.",
+          "HOCA ABDULLAH EFENDI",
+          "KÖSELER MAHALLE YOLU",
+          "KÖY SOKAĞI",
+          "MUTAFLARYENI",
+          "SÜLÜKLÜ GÖL YOLU",
+          "TAVSANSUYU KÖY YOLU",
+          "TAVSANSUYU KÖY YOLU/1",
+          "TAVŞANSUYU KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Kartallar",
+        "Meşeci"
+      ],
+      "baslangic": "2026-12-22T09:00+03:00",
+      "bitis": "2026-12-22T15:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107312",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ANKARA BOLU YOLU",
+          "ASAGIKUZÖREN KÖY YOLU",
+          "KUZÖRENEMİRLER KÖYÜ YOLU",
+          "NUHLAR KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mudurnu",
+      "mahalleler": [
+        "Akçaalan",
+        "Akyokuş",
+        "Avdullar",
+        "Bekdemirler",
+        "Çamyurdu",
+        "Dokurcun Çengeller",
+        "Ilıca",
+        "Karacasumandıra",
+        "Köseler",
+        "Merkez",
+        "Sağlık",
+        "Tavşansuyu"
+      ],
+      "baslangic": "2026-12-22T09:30+03:00",
+      "bitis": "2026-12-22T12:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107322",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ADAPAZARI MUDURNU YOLU",
+          "AKÇAALAN MAHALLE YOLU",
+          "AKÇALAN KÖY",
+          "AKYOKUS KÖY YOLU",
+          "AKYOKUŞ KÖYÜ YOLU",
+          "ATATÜRK CAD",
+          "AVDULLAR",
+          "AVDULLAR KÖY YOLU",
+          "AVDULLAR KÖYÜ YOLU",
+          "AVDULLAR OVA MAHALLE YOLU",
+          "BEKDEMIRLER KÖY YOLU",
+          "BEKDEMİRLER KÖYÜ İÇ YOLU",
+          "BEKDEMİRLER KÖYÜ YOLU",
+          "ÇAMYURDU KÖY YOLU",
+          "ÇAMYURDU KÖYÜ YOLU",
+          "ÇENGEL",
+          "ÇENGEL SK.",
+          "DOKTOR İLHAMİ İKA SK.",
+          "HOCA ABDULLAH EFENDI",
+          "ILICA KÖY YOLU",
+          "ILICA KÖYÜ",
+          "ILICA KÖYÜ YOLU",
+          "KAPAKLI YAYLASI YOLU",
+          "KARACASUMANDIRA",
+          "KARACASUMANDIRA MERKEZ",
+          "KÖSELER MAHALLE YOLU",
+          "KÖY SOKAĞI",
+          "MUTAFLARYENI",
+          "SÜLÜKLÜ GÖL YOLU",
+          "TAVSANSUYU KÖY YOLU",
+          "TAVSANSUYU KÖY YOLU/1",
+          "TAVŞANSUYU AŞAĞI ŞABANLAR MAH",
+          "TAVŞANSUYU KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mudurnu",
+      "mahalleler": [
+        "Abdullar",
+        "Aşağı",
+        "Çayköy",
+        "Hacı",
+        "Merkez",
+        "Ortaköy",
+        "Süveyköy",
+        "Yeğenderesi",
+        "Yukarı"
+      ],
+      "baslangic": "2026-12-22T13:30+03:00",
+      "bitis": "2026-12-22T15:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107325",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ABDULLAR MAHALLE YOLU",
+          "ASAGI MAHALLE YOLU",
+          "ATATÜRK",
+          "ATATÜRK CAD",
+          "ÇAYKÖY MAH",
+          "ÇAYKÖY MAHALLE YOLU",
+          "ELMACIK DERE KÖYÜ TOPYERİ",
+          "Elmacıkdere Köyü Abdullar Maha",
+          "ELMACIKDERE KÖYÜ YOLU",
+          "HACI MAH",
+          "HACI MAHALLE YOLU",
+          "HAMİTLER MAH",
+          "HAMİTLER SK.",
+          "ORTA KÖY SÜVEYLER MAH",
+          "ORTAKÖY KÖY YOLU",
+          "ORTAKÖY KÖYÜ",
+          "ORTAKÖY KÖYÜ YOLU",
+          "ORTAKÖY MERKEZ KÖY YOLU",
+          "SAFULAR",
+          "SÜVEYKÖY MAHALLE YOLU",
+          "TAŞKESTİ ELMACIK DERE AŞAĞI ME",
+          "YEĞENDERESİ",
+          "YEĞENDERESİ KÖYÜ YOLU",
+          "YEĞENDERESİ MAH",
+          "YUKARI MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mudurnu",
+      "mahalleler": [
+        "Abazalar",
+        "Hüsamettindere",
+        "Merkez",
+        "Yeni"
+      ],
+      "baslangic": "2026-12-21T10:00+03:00",
+      "bitis": "2026-12-21T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107335",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ABAZALAR MAHALLE YOLU",
+          "GÖYNÜK YOLU",
+          "HÜSAMETTINDERE KÖY YOLU",
+          "HÜSAMETTİNDERE KÖYÜ",
+          "HÜSAMETTİNDERE KÖYÜ YOLU",
+          "HÜSAMETTİNDERE YENİ YERLEŞİM",
+          "YENI YERLESIM YERI MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mudurnu",
+      "mahalleler": [
+        "Dere"
+      ],
+      "baslangic": "2026-12-22T10:00+03:00",
+      "bitis": "2026-12-22T14:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107338",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "DERE MAHALLESI YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mengen",
+      "mahalleler": [
+        "Çubuk",
+        "Karsı",
+        "Merkez"
+      ],
+      "baslangic": "2026-12-22T10:00+03:00",
+      "bitis": "2026-12-22T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107350",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ÇUBUK KÖY YOLU",
+          "ÇUBUK KÖYÜ YOLU",
+          "KARSI MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Mengen",
+      "mahalleler": [
+        "Çubuk",
+        "Karsı",
+        "Merkez"
+      ],
+      "baslangic": "2026-12-21T10:00+03:00",
+      "bitis": "2026-12-21T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107351",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ÇUBUK KÖY YOLU",
+          "ÇUBUK KÖYÜ YOLU",
+          "KARSI MAHALLE YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Göynük",
+      "mahalleler": [
+        "Çiftlik",
+        "Hacımahmut",
+        "Hacımahmut Merkez"
+      ],
+      "baslangic": "2026-12-22T10:00+03:00",
+      "bitis": "2026-12-22T15:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107354",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ÇIFTLIK MAHALLE YOLU",
+          "HACIMAHMUT KÖYÜ ÇİFTLİK MAH",
+          "HACIMAHMUT KÖYÜ YOLU",
+          "HACIMAHMUT MERKEZ KÖY YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Yeniçağa",
+      "mahalleler": [
+        "Merkez",
+        "Yukarıkuldan"
+      ],
+      "baslangic": "2026-12-22T10:00+03:00",
+      "bitis": "2026-12-22T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107356",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "YUKARIKULDAN KÖY YOLU",
+          "YUKARIKULDAN KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Yeniçağa",
+      "mahalleler": [
+        "Aşağıkuldan",
+        "Merkez",
+        "Yukarı"
+      ],
+      "baslangic": "2026-12-21T10:00+03:00",
+      "bitis": "2026-12-21T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107358",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ANADOLU OTOYOLU",
+          "ASAGIKULDAN MERKEZ MAHALLE YOLU",
+          "AŞAĞIKULDAN KÖYÜ YOLU",
+          "YENİÇAĞA GİRİŞİ-K-24",
+          "YUKARI MAHALLE YOLU",
+          "YUKARI-AŞAĞI KULDAN"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Gerede",
+      "mahalleler": [
+        "Merkez"
+      ],
+      "baslangic": "2026-12-21T14:00+03:00",
+      "bitis": "2026-12-21T15:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107362",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "SOFULAR KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Bolu",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Banaz",
+        "İmamlar",
+        "Merkez"
+      ],
+      "baslangic": "2026-12-21T10:00+03:00",
+      "bitis": "2026-12-21T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107366",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "BANAZ KÖY YOLU",
+          "BANAZ KÖYÜ",
+          "BANAZ KÖYÜ YOLU",
+          "IMAMLAR MAHALLE YOLU",
+          "İMAMLAR"
+        ],
+        "bolge_kaydi": "BOLU"
+      },
+      "cekilme_zamani": "2026-12-19T18:30:23+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Bolu",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Küplüce"
+      ],
+      "baslangic": "2026-12-19T08:25:11+03:00",
+      "bitis": null,
+      "aciklama": "Merkez (Bolu) - ML 2.0",
+      "kaynak_kayit_id": "737730",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.0,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 40.83317,
+        "boylam": 31.82867,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

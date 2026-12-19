@@ -1,0 +1,32 @@
+{
+  "il": "Sivas",
+  "slug": "sivas",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Sivas",
+      "ilce": "Gürün",
+      "mahalleler": [
+        "Yılanhüyük"
+      ],
+      "baslangic": "2026-12-18T19:18:43+03:00",
+      "bitis": null,
+      "aciklama": "Gürün (Sivas) - ML 1.3",
+      "kaynak_kayit_id": "737664",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 7.01,
+        "enlem": 38.90117,
+        "boylam": 37.19567,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

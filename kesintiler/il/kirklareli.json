@@ -1,0 +1,30 @@
+{
+  "il": "Kırklareli",
+  "slug": "kirklareli",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kırklareli",
+      "ilce": "Kofçaz",
+      "mahalleler": [],
+      "baslangic": "2026-12-19T06:13:47+03:00",
+      "bitis": null,
+      "aciklama": "Vaslui (Romanya) - ML 3.5",
+      "kaynak_kayit_id": "737723",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 3.5,
+        "olcek": "ML",
+        "derinlik_km": 6.33,
+        "enlem": 46.3015,
+        "boylam": 27.77417,
+        "ulke": "Romanya"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

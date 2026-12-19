@@ -1,0 +1,79 @@
+{
+  "il": "Antalya",
+  "slug": "antalya",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": "Manavgat",
+      "mahalleler": [
+        "Taşağıl"
+      ],
+      "baslangic": "2026-12-19T15:23+03:00",
+      "bitis": "2026-12-19T19:23+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 1 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2733083",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "5",
+        "trafo_sayisi": 5,
+        "merkez": [
+          36.89827,
+          31.20449
+        ]
+      },
+      "cekilme_zamani": "2026-12-19T18:28:49+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Antalya",
+      "ilce": "Kaş",
+      "mahalleler": [],
+      "baslangic": "2026-12-19T00:39:58+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - [191.99 km] Kaş (Antalya) - ML 1.7",
+      "kaynak_kayit_id": "737690",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 6.57,
+        "enlem": 34.75183,
+        "boylam": 28.31633,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Antalya",
+      "ilce": "Kaş",
+      "mahalleler": [
+        "Yuvacık"
+      ],
+      "baslangic": "2026-12-18T22:15:51+03:00",
+      "bitis": null,
+      "aciklama": "Kaş (Antalya) - ML 0.8",
+      "kaynak_kayit_id": "737675",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.8,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 36.40117,
+        "boylam": 29.55783,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

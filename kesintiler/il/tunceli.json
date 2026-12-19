@@ -1,0 +1,56 @@
+{
+  "il": "Tunceli",
+  "slug": "tunceli",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Tunceli",
+      "ilce": "Nazımiye",
+      "mahalleler": [
+        "Dallıbahçe"
+      ],
+      "baslangic": "2026-12-19T04:44:03+03:00",
+      "bitis": null,
+      "aciklama": "Nazımiye (Tunceli) - ML 1.4",
+      "kaynak_kayit_id": "737719",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 11.02,
+        "enlem": 39.08183,
+        "boylam": 39.88783,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Tunceli",
+      "ilce": "Ovacık",
+      "mahalleler": [
+        "Koyungölü"
+      ],
+      "baslangic": "2026-12-18T21:20:38+03:00",
+      "bitis": null,
+      "aciklama": "Ovacık (Tunceli) - ML 1.2",
+      "kaynak_kayit_id": "737671",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 39.41383,
+        "boylam": 39.11017,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

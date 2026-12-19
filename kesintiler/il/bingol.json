@@ -1,0 +1,32 @@
+{
+  "il": "Bingöl",
+  "slug": "bingol",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Bingöl",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Cami"
+      ],
+      "baslangic": "2026-12-19T06:27:53+03:00",
+      "bitis": null,
+      "aciklama": "Merkez (Bingöl) - ML 1.7",
+      "kaynak_kayit_id": "737725",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 11.71,
+        "enlem": 39.05333,
+        "boylam": 40.443,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

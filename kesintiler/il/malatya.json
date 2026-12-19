@@ -1,0 +1,272 @@
+{
+  "il": "Malatya",
+  "slug": "malatya",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 11,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Battalgazi",
+      "mahalleler": [
+        "Bahçebaşı"
+      ],
+      "baslangic": "2026-12-19T14:35:42+03:00",
+      "bitis": null,
+      "aciklama": "Battalgazi (Malatya) - ML 1.3",
+      "kaynak_kayit_id": "737747",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 9.9,
+        "enlem": 38.30117,
+        "boylam": 38.31617,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Pütürge",
+      "mahalleler": [
+        "Karşıyaka"
+      ],
+      "baslangic": "2026-12-19T06:49:38+03:00",
+      "bitis": null,
+      "aciklama": "Pütürge (Malatya) - ML 1.8",
+      "kaynak_kayit_id": "737727",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.28567,
+        "boylam": 38.81833,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Battalgazi",
+      "mahalleler": [
+        "Gülümuşağı"
+      ],
+      "baslangic": "2026-12-19T04:55:19+03:00",
+      "bitis": null,
+      "aciklama": "Battalgazi (Malatya) - ML 1.6",
+      "kaynak_kayit_id": "737718",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 7.02,
+        "enlem": 38.2085,
+        "boylam": 38.49367,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Yazıhan",
+      "mahalleler": [
+        "Buzluk"
+      ],
+      "baslangic": "2026-12-19T04:35:51+03:00",
+      "bitis": null,
+      "aciklama": "Yazıhan (Malatya) - ML 1.3",
+      "kaynak_kayit_id": "737717",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.5615,
+        "boylam": 38.0465,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Yeşilyurt",
+      "mahalleler": [
+        "Işıklı"
+      ],
+      "baslangic": "2026-12-19T04:24:46+03:00",
+      "bitis": null,
+      "aciklama": "Yeşilyurt (Malatya) - ML 1.5",
+      "kaynak_kayit_id": "737705",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.21033,
+        "boylam": 38.05633,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Yeşilyurt",
+      "mahalleler": [
+        "Görgü"
+      ],
+      "baslangic": "2026-12-19T03:07:31+03:00",
+      "bitis": null,
+      "aciklama": "Yeşilyurt (Malatya) - ML 1.3",
+      "kaynak_kayit_id": "737712",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.24683,
+        "boylam": 38.15317,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Pütürge",
+      "mahalleler": [
+        "Aktarla"
+      ],
+      "baslangic": "2026-12-19T01:56:11+03:00",
+      "bitis": null,
+      "aciklama": "Pütürge (Malatya) - ML 2.7",
+      "kaynak_kayit_id": "737696",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.7,
+        "olcek": "ML",
+        "derinlik_km": 8.2,
+        "enlem": 38.26783,
+        "boylam": 38.842,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Pütürge",
+      "mahalleler": [
+        "Karşıyaka"
+      ],
+      "baslangic": "2026-12-19T01:51:47+03:00",
+      "bitis": null,
+      "aciklama": "Pütürge (Malatya) - ML 1.3",
+      "kaynak_kayit_id": "737697",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 10.25,
+        "enlem": 38.286,
+        "boylam": 38.82183,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Yeşilyurt",
+      "mahalleler": [
+        "Bahçebaşı"
+      ],
+      "baslangic": "2026-12-19T01:50:09+03:00",
+      "bitis": null,
+      "aciklama": "Yeşilyurt (Malatya) - ML 1.3",
+      "kaynak_kayit_id": "737698",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 7.09,
+        "enlem": 38.30283,
+        "boylam": 38.29417,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Pütürge",
+      "mahalleler": [
+        "Aktarla"
+      ],
+      "baslangic": "2026-12-19T01:23:47+03:00",
+      "bitis": null,
+      "aciklama": "Pütürge (Malatya) - ML 1.8",
+      "kaynak_kayit_id": "737695",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 9.59,
+        "enlem": 38.27083,
+        "boylam": 38.8335,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Malatya",
+      "ilce": "Yazıhan",
+      "mahalleler": [
+        "İriağaç"
+      ],
+      "baslangic": "2026-12-19T00:00:22+03:00",
+      "bitis": null,
+      "aciklama": "Yazıhan (Malatya) - ML 1.6",
+      "kaynak_kayit_id": "737686",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 7.01,
+        "enlem": 38.56033,
+        "boylam": 38.0005,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

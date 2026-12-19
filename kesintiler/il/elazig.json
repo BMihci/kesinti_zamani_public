@@ -1,0 +1,56 @@
+{
+  "il": "Elazığ",
+  "slug": "elazig",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Sivrice",
+      "mahalleler": [
+        "Kekeç"
+      ],
+      "baslangic": "2026-12-19T08:53:07+03:00",
+      "bitis": null,
+      "aciklama": "Sivrice (Elazığ) - ML 2.1",
+      "kaynak_kayit_id": "737732",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.1,
+        "olcek": "ML",
+        "derinlik_km": 7.72,
+        "enlem": 38.41883,
+        "boylam": 39.0695,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Sivrice",
+      "mahalleler": [
+        "Karaçalı"
+      ],
+      "baslangic": "2026-12-19T00:54:05+03:00",
+      "bitis": null,
+      "aciklama": "Sivrice (Elazığ) - ML 0.9",
+      "kaynak_kayit_id": "737691",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.9,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.425,
+        "boylam": 39.32417,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

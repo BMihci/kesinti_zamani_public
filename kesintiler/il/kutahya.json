@@ -1,0 +1,56 @@
+{
+  "il": "Kütahya",
+  "slug": "kutahya",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kütahya",
+      "ilce": "Simav",
+      "mahalleler": [
+        "Ortacı"
+      ],
+      "baslangic": "2026-12-19T12:56:00+03:00",
+      "bitis": null,
+      "aciklama": "Simav (Kütahya) - ML 1.4",
+      "kaynak_kayit_id": "737744",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 39.29033,
+        "boylam": 28.89067,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kütahya",
+      "ilce": "Simav",
+      "mahalleler": [
+        "Yeşildere"
+      ],
+      "baslangic": "2026-12-19T12:54:46+03:00",
+      "bitis": null,
+      "aciklama": "Simav (Kütahya) - ML 2.2",
+      "kaynak_kayit_id": "737741",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.2,
+        "olcek": "ML",
+        "derinlik_km": 6.48,
+        "enlem": 39.257,
+        "boylam": 28.98,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

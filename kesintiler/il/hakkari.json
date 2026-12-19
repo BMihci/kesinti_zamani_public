@@ -1,0 +1,30 @@
+{
+  "il": "Hakkari",
+  "slug": "hakkari",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Hakkari",
+      "ilce": "Çukurca",
+      "mahalleler": [],
+      "baslangic": "2026-12-18T23:26:47+03:00",
+      "bitis": null,
+      "aciklama": "Shekhan, Ninova (Irak) - [50.85 km] Çukurca (Hakkari) - ML 2.1",
+      "kaynak_kayit_id": "737683",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.1,
+        "olcek": "ML",
+        "derinlik_km": 8.61,
+        "enlem": 36.85033,
+        "boylam": 43.25017,
+        "ulke": "Irak"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

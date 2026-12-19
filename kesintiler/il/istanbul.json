@@ -1,0 +1,78 @@
+{
+  "il": "İstanbul",
+  "slug": "istanbul",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "bedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "İstanbul",
+      "ilce": "Sarıyer",
+      "mahalleler": [
+        "Zekeriyaköy"
+      ],
+      "baslangic": "2026-12-19T11:56+03:00",
+      "bitis": "2026-12-19T17:00+03:00",
+      "aciklama": "Bildirimli Kesinti: Bakım/Yatırım Çalışması Sebebi ile İş Sağlığı ve Güvenliği’ni de gözeterek elektrik kesintisi yapılmaktadır.",
+      "kaynak_kayit_id": "5054196",
+      "kaynak_url": "https://kesinti.bedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimli",
+        "abone_cagrisi": "5",
+        "trafo_sayisi": 1,
+        "merkez": [
+          41.18873,
+          29.04411
+        ],
+        "yaka": "Avrupa"
+      },
+      "cekilme_zamani": "2026-12-19T18:28:46+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "İstanbul",
+      "ilce": "Silivri",
+      "mahalleler": [],
+      "baslangic": "2026-12-19T02:21:55+03:00",
+      "bitis": null,
+      "aciklama": "Marmara Denizi - [10.96 km] Silivri (İstanbul) - ML 1.3",
+      "kaynak_kayit_id": "737715",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 6.93,
+        "enlem": 40.96833,
+        "boylam": 28.28967,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "İstanbul",
+      "ilce": "Büyükçekmece",
+      "mahalleler": [],
+      "baslangic": "2026-12-19T02:12:13+03:00",
+      "bitis": null,
+      "aciklama": "Marmara Denizi - [17.00 km] Büyükçekmece (İstanbul) - ML 2.1",
+      "kaynak_kayit_id": "737701",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.1,
+        "olcek": "ML",
+        "derinlik_km": 7.1,
+        "enlem": 40.86067,
+        "boylam": 28.4395,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

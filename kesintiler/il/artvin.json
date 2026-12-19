@@ -1,0 +1,30 @@
+{
+  "il": "Artvin",
+  "slug": "artvin",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Artvin",
+      "ilce": "Şavşat",
+      "mahalleler": [],
+      "baslangic": "2026-12-18T23:07:26+03:00",
+      "bitis": null,
+      "aciklama": "Ozurgeti, Guria (Gürcistan) - [48.59 km] Şavşat (Artvin) - ML 1.3",
+      "kaynak_kayit_id": "737681",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 7.34,
+        "enlem": 41.88833,
+        "boylam": 42.20617,
+        "ulke": "Gürcistan"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "il": "Kahramanmaraş",
+  "slug": "kahramanmaras",
+  "cekilme_zamani": "2026-12-19T18:28:44+03:00",
+  "adet": 5,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Elbistan",
+      "mahalleler": [
+        "Söğütlü"
+      ],
+      "baslangic": "2026-12-19T03:03:00+03:00",
+      "bitis": null,
+      "aciklama": "Elbistan (Kahramanmaraş) - ML 1.5",
+      "kaynak_kayit_id": "737713",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 6.88,
+        "enlem": 38.24683,
+        "boylam": 37.27633,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Elbistan",
+      "mahalleler": [
+        "Harunuşağı"
+      ],
+      "baslangic": "2026-12-19T02:50:19+03:00",
+      "bitis": null,
+      "aciklama": "Elbistan (Kahramanmaraş) - ML 1.4",
+      "kaynak_kayit_id": "737711",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.2605,
+        "boylam": 37.65683,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Elbistan",
+      "mahalleler": [
+        "Yoğunsöğüt"
+      ],
+      "baslangic": "2026-12-19T01:46:02+03:00",
+      "bitis": null,
+      "aciklama": "Elbistan (Kahramanmaraş) - ML 1.0",
+      "kaynak_kayit_id": "737699",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.0,
+        "olcek": "ML",
+        "derinlik_km": 7.12,
+        "enlem": 38.33617,
+        "boylam": 37.47517,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Elbistan",
+      "mahalleler": [
+        "Atmalıkaşanlı"
+      ],
+      "baslangic": "2026-12-18T22:17:40+03:00",
+      "bitis": null,
+      "aciklama": "Elbistan (Kahramanmaraş) - ML 1.5",
+      "kaynak_kayit_id": "737677",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.33,
+        "enlem": 38.21217,
+        "boylam": 37.71633,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Andırın",
+      "mahalleler": [
+        "Yeşiltepe"
+      ],
+      "baslangic": "2026-12-18T19:05:13+03:00",
+      "bitis": null,
+      "aciklama": "Andırın (Kahramanmaraş) - ML 1.5",
+      "kaynak_kayit_id": "737663",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 5.78,
+        "enlem": 37.64783,
+        "boylam": 36.41333,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-19T18:35:42+03:00"
+    }
+  ]
+}
