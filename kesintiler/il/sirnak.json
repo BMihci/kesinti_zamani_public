@@ -1,0 +1,30 @@
+{
+  "il": "Şırnak",
+  "slug": "sirnak",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Şırnak",
+      "ilce": "Silopi",
+      "mahalleler": [],
+      "baslangic": "2026-12-26T03:16:46+03:00",
+      "bitis": null,
+      "aciklama": "Simele, Duhok (Irak) - [19.11 km] Silopi (Şırnak) - ML 2.0",
+      "kaynak_kayit_id": "739083",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.0,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 36.99867,
+        "boylam": 42.64217,
+        "ulke": "Irak"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

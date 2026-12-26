@@ -1,0 +1,128 @@
+{
+  "il": "Elazığ",
+  "slug": "elazig",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 5,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Sivrice",
+      "mahalleler": [
+        "Kılıçkaya"
+      ],
+      "baslangic": "2026-12-26T18:48:01+03:00",
+      "bitis": null,
+      "aciklama": "Sivrice (Elazığ) - ML 1.0",
+      "kaynak_kayit_id": "739141",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.0,
+        "olcek": "ML",
+        "derinlik_km": 10.98,
+        "enlem": 38.3755,
+        "boylam": 39.11333,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Sivrice",
+      "mahalleler": [
+        "Karaçalı"
+      ],
+      "baslangic": "2026-12-26T18:18:31+03:00",
+      "bitis": null,
+      "aciklama": "Sivrice (Elazığ) - ML 0.9",
+      "kaynak_kayit_id": "739136",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.9,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.437,
+        "boylam": 39.33333,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Sivrice",
+      "mahalleler": [
+        "Gölbaşı"
+      ],
+      "baslangic": "2026-12-26T18:18:09+03:00",
+      "bitis": null,
+      "aciklama": "Hazar Gölü - [03.36 km] Sivrice (Elazığ) - ML 0.8",
+      "kaynak_kayit_id": "739137",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.8,
+        "olcek": "ML",
+        "derinlik_km": 7.07,
+        "enlem": 38.4525,
+        "boylam": 39.34983,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Kovancılar",
+      "mahalleler": [
+        "İğdeli"
+      ],
+      "baslangic": "2026-12-26T05:50:47+03:00",
+      "bitis": null,
+      "aciklama": "Kovancılar (Elazığ) - ML 1.2",
+      "kaynak_kayit_id": "739090",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 7.45,
+        "enlem": 38.72783,
+        "boylam": 39.74933,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Akçakale"
+      ],
+      "baslangic": "2026-12-26T02:32:59+03:00",
+      "bitis": null,
+      "aciklama": "Merkez (Elazığ) - ML 1.3",
+      "kaynak_kayit_id": "739077",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 22.16,
+        "enlem": 38.515,
+        "boylam": 38.95767,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

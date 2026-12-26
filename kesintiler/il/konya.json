@@ -1,0 +1,32 @@
+{
+  "il": "Konya",
+  "slug": "konya",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Konya",
+      "ilce": "Beyşehir",
+      "mahalleler": [
+        "Yeşildağ"
+      ],
+      "baslangic": "2026-12-26T09:56:48+03:00",
+      "bitis": null,
+      "aciklama": "Beyşehir (Konya) - ML 2.0",
+      "kaynak_kayit_id": "739111",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.0,
+        "olcek": "ML",
+        "derinlik_km": 7.08,
+        "enlem": 37.54767,
+        "boylam": 31.47917,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

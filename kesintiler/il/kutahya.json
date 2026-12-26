@@ -1,0 +1,32 @@
+{
+  "il": "Kütahya",
+  "slug": "kutahya",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kütahya",
+      "ilce": "Simav",
+      "mahalleler": [
+        "Karakoca"
+      ],
+      "baslangic": "2026-12-26T01:41:30+03:00",
+      "bitis": null,
+      "aciklama": "Simav (Kütahya) - ML 1.2",
+      "kaynak_kayit_id": "739067",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 9.76,
+        "enlem": 39.27567,
+        "boylam": 28.942,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

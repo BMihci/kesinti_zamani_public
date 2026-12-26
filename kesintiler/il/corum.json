@@ -1,0 +1,80 @@
+{
+  "il": "Çorum",
+  "slug": "corum",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Çorum",
+      "ilce": "Kargı",
+      "mahalleler": [
+        "Dereköy"
+      ],
+      "baslangic": "2026-12-26T18:24:58+03:00",
+      "bitis": null,
+      "aciklama": "Kargı (Çorum) - ML 1.6",
+      "kaynak_kayit_id": "739139",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 5.68,
+        "enlem": 41.17067,
+        "boylam": 34.41083,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Çorum",
+      "ilce": "Kargı",
+      "mahalleler": [
+        "Dereköy"
+      ],
+      "baslangic": "2026-12-26T18:24:31+03:00",
+      "bitis": null,
+      "aciklama": "Kargı (Çorum) - ML 1.9",
+      "kaynak_kayit_id": "739138",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.9,
+        "olcek": "ML",
+        "derinlik_km": 10.05,
+        "enlem": 41.16983,
+        "boylam": 34.423,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Çorum",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Seyfe"
+      ],
+      "baslangic": "2026-12-25T22:22:04+03:00",
+      "bitis": null,
+      "aciklama": "Merkez (Çorum) - ML 1.1",
+      "kaynak_kayit_id": "739049",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.1,
+        "olcek": "ML",
+        "derinlik_km": 6.99,
+        "enlem": 40.40717,
+        "boylam": 34.68483,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

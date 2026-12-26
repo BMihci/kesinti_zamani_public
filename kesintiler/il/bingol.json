@@ -1,0 +1,56 @@
+{
+  "il": "Bingöl",
+  "slug": "bingol",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Bingöl",
+      "ilce": "Yedisu",
+      "mahalleler": [
+        "Dinarbey"
+      ],
+      "baslangic": "2026-12-26T09:26:34+03:00",
+      "bitis": null,
+      "aciklama": "Yedisu (Bingöl) - ML 1.9",
+      "kaynak_kayit_id": "739108",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.9,
+        "olcek": "ML",
+        "derinlik_km": 7.04,
+        "enlem": 39.37967,
+        "boylam": 40.6755,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Bingöl",
+      "ilce": "Kiğı",
+      "mahalleler": [
+        "Kuşçimeni"
+      ],
+      "baslangic": "2026-12-26T02:20:58+03:00",
+      "bitis": null,
+      "aciklama": "Kiğı (Bingöl) - ML 1.1",
+      "kaynak_kayit_id": "739074",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.1,
+        "olcek": "ML",
+        "derinlik_km": 13.05,
+        "enlem": 39.19667,
+        "boylam": 40.35067,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

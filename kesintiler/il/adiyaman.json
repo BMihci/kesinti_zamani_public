@@ -1,0 +1,56 @@
+{
+  "il": "Adıyaman",
+  "slug": "adiyaman",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adıyaman",
+      "ilce": "Sincik",
+      "mahalleler": [
+        "Karaköse"
+      ],
+      "baslangic": "2026-12-26T17:43:53+03:00",
+      "bitis": null,
+      "aciklama": "Sincik (Adıyaman) - ML 1.8",
+      "kaynak_kayit_id": "739132",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 7.2,
+        "enlem": 38.107,
+        "boylam": 38.48367,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adıyaman",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Zey"
+      ],
+      "baslangic": "2026-12-26T09:04:33+03:00",
+      "bitis": null,
+      "aciklama": "Merkez (Adıyaman) - ML 1.4",
+      "kaynak_kayit_id": "739109",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.81483,
+        "boylam": 38.261,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

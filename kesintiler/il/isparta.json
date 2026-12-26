@@ -1,0 +1,32 @@
+{
+  "il": "Isparta",
+  "slug": "isparta",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Isparta",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Sidre"
+      ],
+      "baslangic": "2026-12-26T07:30:34+03:00",
+      "bitis": null,
+      "aciklama": "Merkez (Isparta) - ML 1.7",
+      "kaynak_kayit_id": "739097",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 7.04,
+        "enlem": 37.74783,
+        "boylam": 30.56383,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

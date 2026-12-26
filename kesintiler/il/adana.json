@@ -1,0 +1,30 @@
+{
+  "il": "Adana",
+  "slug": "adana",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adana",
+      "ilce": "Karataş",
+      "mahalleler": [],
+      "baslangic": "2026-12-25T23:03:06+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - [13.84 km] Karataş (Adana) - ML 2.1",
+      "kaynak_kayit_id": "739058",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.1,
+        "olcek": "ML",
+        "derinlik_km": 7.29,
+        "enlem": 36.43717,
+        "boylam": 35.42633,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

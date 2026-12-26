@@ -1,0 +1,32 @@
+{
+  "il": "Kırşehir",
+  "slug": "kirsehir",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kırşehir",
+      "ilce": "Akpınar",
+      "mahalleler": [
+        "Hanyerisarıkaya"
+      ],
+      "baslangic": "2026-12-26T05:33:47+03:00",
+      "bitis": null,
+      "aciklama": "Akpınar (Kırşehir) - ML 1.0",
+      "kaynak_kayit_id": "739089",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.0,
+        "olcek": "ML",
+        "derinlik_km": 13.0,
+        "enlem": 39.54017,
+        "boylam": 33.83117,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

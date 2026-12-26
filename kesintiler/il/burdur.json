@@ -1,0 +1,32 @@
+{
+  "il": "Burdur",
+  "slug": "burdur",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Burdur",
+      "ilce": "Tefenni",
+      "mahalleler": [
+        "Fatih"
+      ],
+      "baslangic": "2026-12-26T04:40:02+03:00",
+      "bitis": null,
+      "aciklama": "Tefenni (Burdur) - ML 1.3",
+      "kaynak_kayit_id": "739088",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 6.98,
+        "enlem": 37.33667,
+        "boylam": 29.81333,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

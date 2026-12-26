@@ -1,0 +1,1607 @@
+{
+  "il": "Düzce",
+  "slug": "duzce",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 41,
+  "kesintiler": [
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Azmimilli",
+        "Darıcı"
+      ],
+      "baslangic": "2026-12-26T13:30+03:00",
+      "bitis": "2026-12-26T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107513",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "428. SK.",
+          "431. SK.",
+          "479.",
+          "479. SK.",
+          "481.",
+          "487. SK.",
+          "488. SK.",
+          "490.",
+          "490. SK.",
+          "499.",
+          "512.",
+          "BARIŞ SK.",
+          "CEVDET KOMİT CD.",
+          "DARICI",
+          "DARICI SK.",
+          "KARAYAKA SK.",
+          "KILIÇ SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Azmimilli"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T12:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107514",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "431. SK.",
+          "433. SK.",
+          "473. SK.",
+          "474. SK.",
+          "475. SK.",
+          "499.",
+          "AZMİMİLLİ SK.",
+          "BARIŞ SK.",
+          "BATUMLU AHMET SK.",
+          "BAYRAKTARBAŞI SK.",
+          "BOYACI SK.",
+          "CAVIT AYISIK",
+          "CAVİT AYIŞIK SK.",
+          "ÇALDIRAN SK.",
+          "FABRİKA SK.",
+          "GAZHANE CD.",
+          "KARTAL SK.",
+          "KEMAL ÇITLAK SK.",
+          "ŞEHİT YAŞAR ÖZGÜNER SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Cedidiye",
+        "Nusrettin"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107515",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "216.",
+          "219.",
+          "220.",
+          "220. SK.",
+          "223.",
+          "223. SK.",
+          "224.",
+          "224. SK.",
+          "283.",
+          "BOLU CD.",
+          "ÇIFTÇIOGLU",
+          "D 100 KARAYOLU CD.",
+          "DILBEROGLU",
+          "DİLBEROĞLU SK.",
+          "FETIBEY",
+          "FETİBEY SK.",
+          "ILIM",
+          "İLİM SK.",
+          "İNKILAP SK.",
+          "KAVLAKOGLU",
+          "OSMAN KUYUMCU SK.",
+          "SÜLEYMAN NAFIZ",
+          "SÜLEYMAN NAFİZ SK.",
+          "TAYFUN SK.",
+          "TURGUT REİS SK.",
+          "ZIYA GÖKALP"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Yığılca",
+      "mahalleler": [
+        "Çayırcık",
+        "Karakiraz",
+        "Kırık",
+        "Salavat"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107521",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ÇAYIRCIK",
+          "çayırlık",
+          "KARAKIRAZ",
+          "KIRIK KÖYÜ YOLU",
+          "KÖY SOKAĞI",
+          "SALAVAT"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Akçakoca",
+      "mahalleler": [
+        "Orhangazi",
+        "Yukarı"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107522",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "FEYZULLAH SK.",
+          "KOÇBABA SK.",
+          "RIFAT ILGAZ CD.",
+          "SARIGÜL SK.",
+          "SEMA SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Kaynaşlı",
+      "mahalleler": [
+        "Akpınar",
+        "Darıyerimengencik",
+        "Derelıtütüncü",
+        "Doğanlı",
+        "Dy.mengencik",
+        "Eski Mengencik",
+        "Fatih",
+        "Fevziçakmak",
+        "Gökçe",
+        "Gümüşpınar",
+        "Hacı Aliler",
+        "Hacımehmet",
+        "Köyün Kendisi",
+        "Merkez",
+        "Muradiye Mengencik",
+        "N Kendısı",
+        "Üçköprü",
+        "Yenı"
+      ],
+      "baslangic": "2026-12-26T02:00+03:00",
+      "bitis": "2026-12-26T04:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107523",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "KÖY SOKAĞI",
+          "107.",
+          "108 SK.",
+          "109.",
+          "112 SK.",
+          "112. SK.",
+          "113 SK.",
+          "113. SK.",
+          "142.",
+          "1900.",
+          "1900. SK.",
+          "2.",
+          "5392. SK.",
+          "5393. SK.",
+          "5394. SK.",
+          "5397.",
+          "5397. SK.",
+          "5400.",
+          "5400. SK.",
+          "5402.",
+          "5402. SK.",
+          "5403.",
+          "5600 SK.",
+          "5600.",
+          "7100.",
+          "7156. SK.",
+          "7330.",
+          "7350.",
+          "7550.",
+          "7565.",
+          "7700.",
+          "8005.",
+          "8009.",
+          "8010.",
+          "8017",
+          "8027.",
+          "8090.",
+          "9100.",
+          "9128.",
+          "9130.",
+          "9131.",
+          "9132.",
+          "9139.",
+          "9663.",
+          "9696.",
+          "ANADOLU OTOYOLU",
+          "CAMİ SK.",
+          "D 100 KARAYOLU",
+          "D 100 KARAYOLU CD.",
+          "D100 KARAYOLU",
+          "D-100 KARAYOLU",
+          "DARIYERİMENGENCİK KÖYÜ YOLU",
+          "DOGANLI",
+          "DOĞANLI KÖYÜ YOLU",
+          "ESKİMENGENCİK KÖYÜ İÇ YOLU",
+          "ESKİMENGENCİK KÖYÜ YOLU",
+          "GÖKÇE KÖYÜ YOLU",
+          "HACIALİLER KÖYÜ YOLU",
+          "HACIMEHMET",
+          "KAHVECI",
+          "KİRAZLI KÖYÜ İÇ YOLU",
+          "KİRAZLI KÖYÜ YOLU",
+          "KÖY",
+          "KÖY SK.",
+          "MERKEZ",
+          "MERKEZ GÜMÜŞPINAR KÖY SOKAĞI",
+          "MERKEZ HACIALILER",
+          "MURADİYE KÖYÜ YOLU",
+          "PAŞAORMANI KÖYÜ YOLU",
+          "TÜTÜNCÜ CD.",
+          "ÜÇKÖPRÜ KÖYÜ İÇ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Kaynaşlı",
+      "mahalleler": [
+        "28 Evler",
+        "Altınpınar",
+        "Darıyeri Yörükler",
+        "Doğanlı",
+        "Fatih",
+        "Fenerbahçe",
+        "Gökçe",
+        "Gümüşpınar",
+        "Köyün Kendisi",
+        "Merkez",
+        "N Kendısı",
+        "Şafak",
+        "Şimşir",
+        "Ufuk",
+        "Yenı",
+        "Yenidoğan"
+      ],
+      "baslangic": "2026-12-26T02:00+03:00",
+      "bitis": "2026-12-26T04:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107524",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "101 SK.",
+          "102 SK.",
+          "103 SK.",
+          "104.",
+          "105 SK.",
+          "106 SK.",
+          "107 SK.",
+          "107.",
+          "107. SK.",
+          "108 SK.",
+          "108.",
+          "109 SK.",
+          "110 SK.",
+          "110.",
+          "111 SK.",
+          "115 SK.",
+          "118.",
+          "122 SK.",
+          "124 SK.",
+          "127.",
+          "130.",
+          "132.",
+          "137. SK.",
+          "138.",
+          "139 SK.",
+          "139.",
+          "141 SK.",
+          "141.",
+          "141. SK.",
+          "148.",
+          "203.",
+          "28 EVLER",
+          "8010.",
+          "9530.",
+          "9595.",
+          "ADAPAZARI BOLU YOLU",
+          "ANADOLU OTOYOLU",
+          "ANADOLU OTOYOLU KAYNAŞLI BAĞLA",
+          "ARKA",
+          "ÇEVRE YOLU",
+          "D100 KARAYOLU",
+          "D-100 KARAYOLU",
+          "DOĞANLI KÖYÜ İÇ YOLU",
+          "DÜZCE CD.",
+          "DÜZCE ÇEVRE YOLU",
+          "FINDIKLI",
+          "GONCA SÜT VE SÜT ÜRÜNLERİ FABR",
+          "GÜMÜŞPINAR KÖYÜ YOLU",
+          "GÜRSEL",
+          "GÜRSEL SK.",
+          "KAYNAŞLI GİRİŞİ-K20",
+          "KİRAZLI KÖYÜ İÇ YOLU",
+          "MERKEZ",
+          "MERKEZ GÜMÜŞPINAR KÖY SOKAĞI",
+          "PETEKLI",
+          "ÜÇKÖPRÜ KÖYÜ İÇ YOLU",
+          "YEŞİLÇAM KÖYÜ YOLU",
+          "YÖRÜKLERKÖYÜYOLU SK.",
+          "ZİRAATCI MEHMET SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gölyaka",
+      "mahalleler": [
+        "Cumhurıyet",
+        "Fevziye",
+        "Hürriyet",
+        "İslahiye Mücavir",
+        "İstiklal",
+        "İslahiye",
+        "Köyün Kendisi",
+        "Merkez",
+        "N Kendısı",
+        "Şaziye",
+        "Üçyol"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107525",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "KÖY SOKAĞI",
+          "ADAPAZARI BOLU YOLU",
+          "AHMETÇİLER SK.",
+          "ANADOLU OTOYOLU",
+          "ANADOLU OTOYOLU DÜZCE BAĞLANTI",
+          "BOLU GÖLYAKA YOLU",
+          "BOSTANLIK",
+          "CUMHURIYET",
+          "DÜZCE ANKARA YOLU",
+          "FEVZİYE KÖYÜ YOLU",
+          "HÜRRIYET",
+          "ISLAHIYE",
+          "ISLAHIYE DORÜS",
+          "ISTIKLAL",
+          "İSLAHİYE KÖYÜ İÇ YOLU",
+          "İSLAHİYE KÖYÜ YOLU",
+          "MERKEZ",
+          "SAZIYE",
+          "SAZIYE KÜME EVLER",
+          "ŞAZİYE KÖYÜ YOLU",
+          "ÜÇYOL KÖYÜ İÇ YOLU",
+          "ÜÇYOL KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gölyaka",
+      "mahalleler": [
+        "Arabacı",
+        "Çiçek",
+        "Dikmeli Mücavir",
+        "Dikmeli",
+        "Gülebeler",
+        "İhsaniye",
+        "İstilli",
+        "Karadere Hasanağa",
+        "Köyün Kendisi",
+        "Mamure",
+        "Merkez",
+        "N Kendısı",
+        "Şaziye",
+        "Topçular",
+        "Yamalı"
+      ],
+      "baslangic": "2026-12-26T16:00+03:00",
+      "bitis": "2026-12-26T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107526",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "17055.",
+          "601.",
+          "626.",
+          "627.",
+          "903",
+          "ADAPAZARI BOLU YOLU",
+          "AHMETÇİLER",
+          "AHMETÇİLER SK.",
+          "ARABACI KÖYÜ YOLU",
+          "BOSTANLIK",
+          "ÇILIMLI KUZEY",
+          "D 100 KARAYOLU",
+          "DIKMELI MERKEZ",
+          "DİKMELİ KÖYÜ YOLU",
+          "GÜLEBELER KÖYÜ YOLU",
+          "İHSANİYE",
+          "IHSANIYE KÜME EVLER",
+          "IHSANIYEE",
+          "İHSANİYE KÖYÜ YOLU",
+          "İSTİLLİ KÖYÜ İÇ YOLU",
+          "İSTİLLİ KÖYÜ YOLU",
+          "KARADERE HASANAGA",
+          "KARADERE HASANAĞA KÖYÜ YOLU",
+          "MERKEZ",
+          "OKUL",
+          "SAZIYE",
+          "ŞAZİYE KÖYÜ YOLU",
+          "YAMALI"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Çilimli",
+      "mahalleler": [
+        "Mahirağa",
+        "Söğütlü"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107527",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "510",
+          "DERE",
+          "DÜZCE",
+          "HALIL ARSLAN",
+          "HALİL ARSLAN CD.",
+          "HASAN ÇELEBİ SK.",
+          "I. HAKKI ÇELEBI",
+          "İ. HAKKI ÇELEBİ SK.",
+          "MEHMET ACAR",
+          "MEHMET ACAR CD.",
+          "TÜRBE"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Çilimli",
+      "mahalleler": [
+        "Söğütlü"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T10:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107528",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "DERE"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Çilimli",
+      "mahalleler": [
+        "Söğütlü"
+      ],
+      "baslangic": "2026-12-26T16:00+03:00",
+      "bitis": "2026-12-26T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107530",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "DERE"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gölyaka",
+      "mahalleler": [
+        "Açma",
+        "Cumakırı",
+        "Yeşil"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T11:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107531",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "201.",
+          "203.",
+          "204.",
+          "207.",
+          "701. SK.",
+          "802. SK.",
+          "804.",
+          "814.",
+          "907.",
+          "AKINCI",
+          "AKINCI SK.",
+          "BASAK",
+          "CAMI",
+          "CAMİ SK.",
+          "GEDİK SK.",
+          "GÖK SK.",
+          "GÖL",
+          "GÜMÜSHANE",
+          "MEHMET AKİF CD.",
+          "NECIP FAZIL",
+          "NECİP FAZIL CD.",
+          "ORG RASİM BETİR CD.",
+          "ORG.RASIM BETIR",
+          "ORGENERAL RASİM BETİR CD.",
+          "TAHİR EFENDİ SK.",
+          "TUFAN SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Çilimli",
+      "mahalleler": [
+        "Ulucami",
+        "Yeşil",
+        "Yeşiltepe"
+      ],
+      "baslangic": "2026-12-26T11:30+03:00",
+      "bitis": "2026-12-26T13:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107532",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "207.",
+          "310.",
+          "AKAR",
+          "AKAR SK.",
+          "AKSOY",
+          "AKSOY SK.",
+          "BAGDAT",
+          "ESAT",
+          "ESAT SK.",
+          "HACI FAHRETTIN",
+          "HARUN SAHIN",
+          "HIZARDERE",
+          "IPSIZ",
+          "ORTA",
+          "ORTA CD.",
+          "R. ALİ EKER SK.",
+          "SU DEPOSU",
+          "SU DEPOSU SK.",
+          "ULCAY",
+          "ULCAY SK.",
+          "YEŞİLMAHALLE CD."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Köprübaşı",
+        "N Kendısı"
+      ],
+      "baslangic": "2026-12-26T14:30+03:00",
+      "bitis": "2026-12-26T16:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107533",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "BOLU GÖLYAKA YOLU",
+          "DÜZCE / GÖLYAKA YOLU",
+          "KÖPRÜBASI",
+          "KÖPRÜBAŞI ÖMEREFENDİ KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Kültür"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107534",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "LÜTFÜ AKAR STADYUM SK.",
+          "MEHMET AKIF",
+          "MEHMET AKİF ERSOY SK.",
+          "RASİM BETİR PAŞA BULVAR",
+          "YILDIRIM SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Çilimli",
+      "mahalleler": [
+        "Mahirağa"
+      ],
+      "baslangic": "2026-12-26T09:00+03:00",
+      "bitis": "2026-12-26T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107537",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "510",
+          "ACAR SK.",
+          "DÜZCE",
+          "HALIL ARSLAN",
+          "HALİL ARSLAN CD.",
+          "HASAN ÇELEBİ SK.",
+          "I. HAKKI ÇELEBI",
+          "İ. HAKKI ÇELEBİ SK.",
+          "MEHMET ACAR",
+          "MEHMET ACAR CD.",
+          "TÜRBE"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Kültür"
+      ],
+      "baslangic": "2026-12-27T09:00+03:00",
+      "bitis": "2026-12-27T13:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107609",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "BANKALAR",
+          "BANKALAR SK.",
+          "ÖMER SEYFETTİN SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Akçakoca",
+      "mahalleler": [
+        "Arabacı",
+        "N Kendısı"
+      ],
+      "baslangic": "2026-12-27T09:00+03:00",
+      "bitis": "2026-12-27T15:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107610",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ARABACI",
+          "ARABACI KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Çamköy",
+        "Tokuşlar"
+      ],
+      "baslangic": "2026-12-27T10:00+03:00",
+      "bitis": "2026-12-27T11:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107612",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "3118. SK.",
+          "3129.",
+          "3129. SK.",
+          "3145. SK.",
+          "3206. SK.",
+          "3235. SK.",
+          "3255. SK.",
+          "3473.",
+          "AKÇAKOCA KARAYOLU",
+          "AKÇAKOCA KARAYOLU CD.",
+          "ARAP ÇİFTLİĞİ YOLU",
+          "ÇAMKÖY YOLU",
+          "ÇEVRE YOLU",
+          "DÜZCE AKÇAKOCA YOLU",
+          "ESKI AKÇAKOCA",
+          "ESKİ AKÇAKOCA CD.",
+          "MELEN",
+          "MELEN CD.",
+          "YIĞILCA CD."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Akçakoca",
+      "mahalleler": [
+        "Osmaniye",
+        "Yeni"
+      ],
+      "baslangic": "2026-12-27T09:00+03:00",
+      "bitis": "2026-12-27T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107615",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "BAHADIR YALÇIN",
+          "BAHADIR YALÇIN CD.",
+          "HÜSEYİN YANMAZ CD.",
+          "KİRAZ SK.",
+          "YÜCE"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Akçakoca",
+      "mahalleler": [
+        "Orhangazi",
+        "Yeni"
+      ],
+      "baslangic": "2026-12-27T09:00+03:00",
+      "bitis": "2026-12-27T10:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107616",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "BAHADIR YALÇIN",
+          "ÇAĞLAYAN SK.",
+          "ÇIKMAZ 2",
+          "GELİNCİK SK.",
+          "KETMENLİ",
+          "KETMENLİ CD.",
+          "KIRAÇ SK.",
+          "MİRAY SK.",
+          "NEHIR",
+          "NEHİR SK.",
+          "SOĞUK PINAR CD.",
+          "YAY SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gölyaka",
+      "mahalleler": [
+        "Delı Mehmet"
+      ],
+      "baslangic": "2026-12-28T11:30+03:00",
+      "bitis": "2026-12-28T13:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107622",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "DELI MEHMET"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gölyaka",
+      "mahalleler": [
+        "Dere",
+        "Hamamüstü",
+        "Merkez"
+      ],
+      "baslangic": "2026-12-28T14:30+03:00",
+      "bitis": "2026-12-28T16:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107624",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "KÖY SOKAĞI",
+          "DERE",
+          "HAMAMÜSTÜ KÖYÜ İÇ YOLU",
+          "HAMAMÜSTÜ KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Akçakoca",
+      "mahalleler": [
+        "N Kendısı"
+      ],
+      "baslangic": "2026-12-28T09:00+03:00",
+      "bitis": "2026-12-28T14:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107626",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "DEREDIBI"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Yığılca",
+      "mahalleler": [
+        "Merkez",
+        "Orhangazi",
+        "Tıraşlar"
+      ],
+      "baslangic": "2026-12-28T09:30+03:00",
+      "bitis": "2026-12-28T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107631",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "DÜZCE CD.",
+          "ERENLER SK.",
+          "GÜNGÖREN KÜME EVLER",
+          "KEDİ PINAR SK.",
+          "LALE SK.",
+          "MERKEZ",
+          "TIRAŞLAR KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Cumayeri",
+      "mahalleler": [
+        "Çevrik",
+        "Fatıh",
+        "Orta"
+      ],
+      "baslangic": "2026-12-27T09:00+03:00",
+      "bitis": "2026-12-27T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107642",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "106",
+          "172.",
+          "İSTİKLAL",
+          "KIBAR"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Cumayeri",
+      "mahalleler": [
+        "Çevrik",
+        "Fatih",
+        "Orta"
+      ],
+      "baslangic": "2026-12-27T09:00+03:00",
+      "bitis": "2026-12-27T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107643",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "106",
+          "106. SK.",
+          "130.",
+          "130. SK.",
+          "15.",
+          "172.",
+          "62.",
+          "8.",
+          "8. SK.",
+          "9.",
+          "ATMACA",
+          "ATMACA SK.",
+          "AVLAYAN SK.",
+          "ÇOCUK PARKI İÇİ YOLU",
+          "ERBAŞ",
+          "ERBAŞ SK.",
+          "GÜMÜŞOVA CUMAYERİ DEVLET HASTA",
+          "İSTİKLAL",
+          "İSTİKLAL CD.",
+          "KIBAR",
+          "KİBAR SK.",
+          "ÖZSOY",
+          "SEÇKIN",
+          "TRAFO",
+          "YAĞMUR SK.",
+          "YAYLA",
+          "YAYLA SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Çobanoglu",
+        "Yeni"
+      ],
+      "baslangic": "2026-12-27T09:30+03:00",
+      "bitis": "2026-12-27T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107650",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ÇOBANOGLU",
+          "YENI",
+          "YENİVAKIF KÖYÜ İÇ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Fındıkçukuru",
+        "Fındıklı Aksu",
+        "Köyün Kendisi",
+        "N Kendısı"
+      ],
+      "baslangic": "2026-12-27T13:30+03:00",
+      "bitis": "2026-12-27T16:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107651",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "KÖY SOKAĞI",
+          "FINDIKÇUKURU",
+          "FINDIKLI AKSU",
+          "FINDIKLI AKSU KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Akçakoca",
+      "mahalleler": [
+        "N Kendısı"
+      ],
+      "baslangic": "2026-12-29T09:00+03:00",
+      "bitis": "2026-12-29T12:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107652",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "KOÇAR"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Yığılca",
+      "mahalleler": [
+        "Mareşal"
+      ],
+      "baslangic": "2026-12-29T09:30+03:00",
+      "bitis": "2026-12-29T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107653",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "AHMET YESEVI",
+          "ÇAM YUVA KÜME EVLER",
+          "GÖKÇE AGAÇ",
+          "GÖKÇE AĞAÇ CD.",
+          "MARESAL FEVZI ÇAKMAK 1",
+          "MAREŞAL FEVZİ ÇAKMAK SK.",
+          "ORHAN GAZİ SK.",
+          "ORHANGAZİ SK.",
+          "REDİFLER KÖYÜ İÇ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Kaynaşlı",
+      "mahalleler": [
+        "Akpınar",
+        "Çam",
+        "Darıyerimengencik",
+        "Derelıtütüncü",
+        "Doganlı Mücavır",
+        "Doğanlı",
+        "Eski Mengencik",
+        "Fatih",
+        "Gökçe",
+        "Hacı Aliler",
+        "Hacımehmet",
+        "Kirazlı",
+        "Merkez",
+        "Muradiye Mengencik",
+        "N Kendısı",
+        "Üçköprü",
+        "Yenı"
+      ],
+      "baslangic": "2026-12-29T09:00+03:00",
+      "bitis": "2026-12-29T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107654",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "108 SK.",
+          "109.",
+          "112. SK.",
+          "113 SK.",
+          "113. SK.",
+          "1900.",
+          "2.",
+          "5392. SK.",
+          "5393. SK.",
+          "5400.",
+          "5400. SK.",
+          "5402.",
+          "5402. SK.",
+          "6.",
+          "7100.",
+          "7156. SK.",
+          "7350.",
+          "7400. CD.",
+          "7550.",
+          "7700.",
+          "8005.",
+          "8010.",
+          "8027.",
+          "8034.",
+          "8092.",
+          "8095.",
+          "8099.",
+          "9124.",
+          "9125.",
+          "9132.",
+          "9133.",
+          "9204.",
+          "9696.",
+          "ADAPAZARI BOLU YOLU",
+          "ÇAM",
+          "D 100 KARAYOLU",
+          "D100 KARAYOLU",
+          "D-100 KARAYOLU",
+          "DARIYERİMENGENCİK KÖYÜ YOLU",
+          "DOGANLI",
+          "DOĞANLI KÖYÜ YOLU",
+          "ESKİMENGENCİK KÖYÜ İÇ YOLU",
+          "ESKİMENGENCİK KÖYÜ YOLU",
+          "GÖKÇE KÖYÜ YOLU",
+          "KIRAZLI KÜME",
+          "KİRAZLI KÖYÜ İÇ YOLU",
+          "KİRAZLI KÖYÜ YOLU",
+          "KÖY",
+          "KÖY SK.",
+          "MERKEZ HACIALILER",
+          "MURADİYE KÖYÜ YOLU",
+          "MURADİYE MENGENCİK KÖYÜ İÇ YOL",
+          "TÜTÜNCÜ CD."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Kaynaşlı",
+      "mahalleler": [
+        "28 Evler",
+        "Altınpınar",
+        "Darıyeri Yörükler",
+        "Fatih",
+        "Gümüşpınar",
+        "N Kendısı",
+        "Şafak",
+        "Şimşir",
+        "Ufuk",
+        "Yenidoğan"
+      ],
+      "baslangic": "2026-12-29T09:00+03:00",
+      "bitis": "2026-12-29T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107657",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "101 SK.",
+          "103 SK.",
+          "104.",
+          "105 SK.",
+          "107. SK.",
+          "109 SK.",
+          "110.",
+          "137. SK.",
+          "139 SK.",
+          "139.",
+          "141 SK.",
+          "141. SK.",
+          "28 EVLER",
+          "9530.",
+          "9595.",
+          "ANADOLU OTOYOLU",
+          "ARKA",
+          "DOĞANLI KÖYÜ İÇ YOLU",
+          "DÜZCE CD.",
+          "GÜMÜŞPINAR KÖYÜ YOLU",
+          "GÜRSEL",
+          "GÜRSEL SK.",
+          "KAYNAŞLI GİRİŞİ-K20",
+          "MERKEZ GÜMÜŞPINAR KÖY SOKAĞI",
+          "YÖRÜKLERKÖYÜYOLU SK.",
+          "ZİRAATCI MEHMET SK."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Darıcı"
+      ],
+      "baslangic": "2026-12-28T09:00+03:00",
+      "bitis": "2026-12-28T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107678",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "5504.",
+          "5651.",
+          "5691.",
+          "5692.",
+          "5705.",
+          "5844. SK.",
+          "5858.",
+          "5858. SK.",
+          "5859.",
+          "5859. SK.",
+          "5864.",
+          "5864. CD.",
+          "5871.",
+          "5916.",
+          "5950.",
+          "5982.",
+          "GAZHANE",
+          "GAZHANE CD.",
+          "MİMAR SİNAN CD."
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gölyaka",
+      "mahalleler": [
+        "Alt",
+        "Bekiroğlu",
+        "Bıçkı",
+        "Çay",
+        "Değirmentepe",
+        "Hacıoglu",
+        "Hacısüleymanbey",
+        "Kadifekale",
+        "Karadere",
+        "Kızılcık",
+        "Köyün Kendisi",
+        "Merkez",
+        "Muhapdede",
+        "N Kendısı"
+      ],
+      "baslangic": "2026-12-28T09:00+03:00",
+      "bitis": "2026-12-28T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107680",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "KÖY SOKAĞI",
+          "13203",
+          "13213",
+          "ALT",
+          "BEKİROĞLU KÖYÜ YOLU",
+          "BIÇKI",
+          "ÇAY",
+          "ÇAY KÖYÜ KÖYÜ YOLU",
+          "DEĞİRMENTEPE KÖYÜ İÇ YOLU",
+          "DEĞİRMENTEPE KÖYÜ YOLU",
+          "DERE_3",
+          "HACIOGLU",
+          "HACISÜLEYMANBEY",
+          "HACISÜLEYMANBEY KÖYÜ YOLU",
+          "İÇ YOLU",
+          "İsimsiz81",
+          "KADİFEKALE DERE",
+          "KIZILCIK",
+          "MERKEZ",
+          "MERKEZ_162",
+          "MERKEZ_232",
+          "MERKEZ_27",
+          "MERKEZ_38",
+          "MUHAPDEDE",
+          "MUHAPDEDE KÖYÜ YOLU",
+          "ÜST",
+          "ZEKERIYA"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Esentepe",
+        "N Kendısı",
+        "Nuhlar",
+        "Sarıkasım"
+      ],
+      "baslangic": "2026-12-29T09:00+03:00",
+      "bitis": "2026-12-29T17:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107681",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "DÜZCE YIĞLICA YOLU",
+          "ESENTEPE",
+          "NUHLAR",
+          "NUHLAR KÖYÜ YOLU",
+          "SARIKASIM"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gümüşova",
+      "mahalleler": [
+        "N Kendısı",
+        "Yıldıztepe"
+      ],
+      "baslangic": "2026-12-29T09:00+03:00",
+      "bitis": "2026-12-29T11:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107801",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "ÇİLİMLİ CD.",
+          "YILDIZTEPE",
+          "YILDIZTEPE KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gümüşova",
+      "mahalleler": [
+        "N Kendısı"
+      ],
+      "baslangic": "2026-12-29T11:30+03:00",
+      "bitis": "2026-12-29T13:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107802",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "HALILBEY"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gümüşova",
+      "mahalleler": [
+        "Kıyıköy"
+      ],
+      "baslangic": "2026-12-29T14:30+03:00",
+      "bitis": "2026-12-29T16:30+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107804",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "KIYIKÖY",
+          "KIYIKÖY KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    },
+    {
+      "kaynak": "sedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Düzce",
+      "ilce": "Gölyaka",
+      "mahalleler": [
+        "Açma",
+        "Cevizlik",
+        "Cino",
+        "Çamlıbel",
+        "Deli Mehmet",
+        "Depo",
+        "Dere",
+        "Fatih",
+        "Hacıyakup",
+        "Hamamüstü",
+        "Karaca",
+        "Köyün Kendisi",
+        "Merkez",
+        "N Kendısı",
+        "Orta"
+      ],
+      "baslangic": "2026-12-28T06:00+03:00",
+      "bitis": "2026-12-28T07:00+03:00",
+      "aciklama": "Planlı kesinti",
+      "kaynak_kayit_id": "107816",
+      "kaynak_url": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "ek": {
+        "sokaklar": [
+          "804.",
+          "807.",
+          "808.",
+          "AÇMA",
+          "AÇMA KÖYÜ İÇ YOLU",
+          "AÇMA KÖYÜ YOLU",
+          "AYDINPINAR KÖYÜ YOLU",
+          "CEVIZLIK",
+          "CINO",
+          "ÇAMLIBEL KÖYÜ YOLU",
+          "DEPO",
+          "DERE",
+          "GÜZELDERE",
+          "GÜZELDERE KÖYÜ YOLU",
+          "HACIYAKUP",
+          "HACIYAKUP KÖYÜ YOLU",
+          "HAMAMÜSTÜ KÖYÜ İÇ YOLU",
+          "HAMAMÜSTÜ KÖYÜ YOLU",
+          "KARACA",
+          "KÖY SOKAĞI",
+          "NAZIR SK.",
+          "ORTA",
+          "SAHIL",
+          "YESIL",
+          "YUNUS EMRE BULVAR",
+          "YUNUSEFENDİ KÖYÜ İÇ YOLU",
+          "YUNUSEFENDİ KÖYÜ YOLU"
+        ],
+        "bolge_kaydi": "DÜZCE"
+      },
+      "cekilme_zamani": "2026-12-26T22:10:51+03:00"
+    }
+  ]
+}

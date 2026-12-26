@@ -1,0 +1,34 @@
+{
+  "il": "İstanbul",
+  "slug": "istanbul",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "bedas",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "İstanbul",
+      "ilce": "Fatih",
+      "mahalleler": [
+        "Hocapaşa"
+      ],
+      "baslangic": "2026-12-26T19:57+03:00",
+      "bitis": "2026-12-26T22:57+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 1 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "5066736",
+      "kaynak_url": "https://kesinti.bedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "20",
+        "trafo_sayisi": 1,
+        "merkez": [
+          41.01547,
+          28.97713
+        ],
+        "yaka": "Avrupa"
+      },
+      "cekilme_zamani": "2026-12-26T22:07:37+03:00"
+    }
+  ]
+}

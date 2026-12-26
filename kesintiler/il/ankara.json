@@ -1,0 +1,133 @@
+{
+  "il": "Ankara",
+  "slug": "ankara",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 6,
+  "kesintiler": [
+    {
+      "kaynak": "aski",
+      "kategori": "su",
+      "tur": "ariza",
+      "il": "Ankara",
+      "ilce": "Akyurt",
+      "mahalleler": [
+        "Akyurt Kızık Mahallesi ve Atatürk Mahallesi bir kısmı"
+      ],
+      "baslangic": "2026-12-14T10:30+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Akyurt İlçesi Kızık Mahallesi köy girişi ve içerisinde arıza nedeniyle su kesintisi yaşanmaktadır. Arızayı en kısa sürede gidermek için sahada ekiplerimiz aralıksız çalışmaktadır anlayışınız ve sabrınız için teşekkür ederiz",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.aski.gov.tr/tr/Kesinti.aspx",
+      "ek": {
+        "tur_metni": "Arıza Kaynaklı"
+      },
+      "cekilme_zamani": "2026-12-14T13:07:32+03:00"
+    },
+    {
+      "kaynak": "aski",
+      "kategori": "su",
+      "tur": "ariza",
+      "il": "Ankara",
+      "ilce": "Yenimahalle",
+      "mahalleler": [
+        "Yuvaköy Katre konutları",
+        "maviler sitesi ve civarı."
+      ],
+      "baslangic": "2026-12-14T10:45+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Yuvaköy mahallesi 3000 Bulvar içerisinde meydana gelen Ø100 lük duktil boru arızası nedeniyle su kesintisi yapılmıştır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz.",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.aski.gov.tr/tr/Kesinti.aspx",
+      "ek": {
+        "tur_metni": "Arıza Kaynaklı"
+      },
+      "cekilme_zamani": "2026-12-14T13:07:32+03:00"
+    },
+    {
+      "kaynak": "aski",
+      "kategori": "su",
+      "tur": "ariza",
+      "il": "Ankara",
+      "ilce": "Kızılcahamam",
+      "mahalleler": [
+        "Karşıyaka Mahallesi Geneli"
+      ],
+      "baslangic": "2026-12-14T11:00+03:00",
+      "bitis": "2026-12-14T17:00+03:00",
+      "aciklama": "Karşıyaka Mahallesi Kadirbey Caddesi Güzergahında *125 İçme suyu Şebeke Hattında Oluşan Arıza Nedeniyle Su Kesintisi Yapılacaktır.Verdiğimiz rahatsızlıktan dolayı özür dileriz.",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.aski.gov.tr/tr/Kesinti.aspx",
+      "ek": {
+        "tur_metni": "Arıza Kaynaklı"
+      },
+      "cekilme_zamani": "2026-12-14T13:07:32+03:00"
+    },
+    {
+      "kaynak": "aski",
+      "kategori": "su",
+      "tur": "ariza",
+      "il": "Ankara",
+      "ilce": "Çubuk",
+      "mahalleler": [
+        "Yavuz Selim Mahallesi Sebat Sokak ve Bağlı Sokaklar"
+      ],
+      "baslangic": "2026-12-14T12:25+03:00",
+      "bitis": "2026-12-14T15:00+03:00",
+      "aciklama": "Detay: Çubuk İlçesi Yavuz Selim Mahallesi Sebat Sokakta anlık oluşan arıza nedeniyle plansız su kesintisi yapılmaktadır. Su arızasını en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz.",
+      "kaynak_kayit_id": null,
+      "kaynak_url": "https://www.aski.gov.tr/tr/Kesinti.aspx",
+      "ek": {
+        "tur_metni": "Arıza Kaynaklı"
+      },
+      "cekilme_zamani": "2026-12-14T13:07:32+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Ankara",
+      "ilce": "Beypazarı",
+      "mahalleler": [
+        "Başağaç"
+      ],
+      "baslangic": "2026-12-26T06:37:19+03:00",
+      "bitis": null,
+      "aciklama": "Beypazarı (Ankara) - ML 1.6",
+      "kaynak_kayit_id": "739093",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 6.07,
+        "enlem": 40.13467,
+        "boylam": 31.87983,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Ankara",
+      "ilce": "Kızılcahamam",
+      "mahalleler": [
+        "Yağcıhüseyin"
+      ],
+      "baslangic": "2026-12-26T02:18:19+03:00",
+      "bitis": null,
+      "aciklama": "Kızılcahamam (Ankara) - ML 1.5",
+      "kaynak_kayit_id": "739072",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 40.65467,
+        "boylam": 32.763,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

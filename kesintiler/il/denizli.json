@@ -1,0 +1,32 @@
+{
+  "il": "Denizli",
+  "slug": "denizli",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Denizli",
+      "ilce": "Pamukkale",
+      "mahalleler": [
+        "Haytabey"
+      ],
+      "baslangic": "2026-12-26T15:22:34+03:00",
+      "bitis": null,
+      "aciklama": "Pamukkale (Denizli) - ML 1.7",
+      "kaynak_kayit_id": "739130",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 10.56,
+        "enlem": 37.979,
+        "boylam": 29.08933,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "il": "Mersin",
+  "slug": "mersin",
+  "cekilme_zamani": "2026-12-26T22:07:35+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Mersin",
+      "ilce": "Anamur",
+      "mahalleler": [],
+      "baslangic": "2026-12-26T08:11:17+03:00",
+      "bitis": null,
+      "aciklama": "Limassol (Güney Kıbrıs Rum Yönetimi) - ML 2.5",
+      "kaynak_kayit_id": "739101",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.5,
+        "olcek": "ML",
+        "derinlik_km": 55.67,
+        "enlem": 34.8035,
+        "boylam": 33.00733,
+        "ulke": "Güney Kıbrıs Rum Yönetimi"
+      },
+      "cekilme_zamani": "2026-12-26T22:16:11+03:00"
+    }
+  ]
+}
