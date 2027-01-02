@@ -1,0 +1,52 @@
+{
+  "il": "Mersin",
+  "slug": "mersin",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Mersin",
+      "ilce": "Anamur",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T09:22:47+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - ML 2.2",
+      "kaynak_kayit_id": "739971",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.2,
+        "olcek": "ML",
+        "derinlik_km": 10.04,
+        "enlem": 34.44983,
+        "boylam": 33.04883,
+        "ulke": null
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Mersin",
+      "ilce": "Silifke",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T05:30:00+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - ML 2.0",
+      "kaynak_kayit_id": "739954",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.0,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 35.8315,
+        "boylam": 34.37417,
+        "ulke": null
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

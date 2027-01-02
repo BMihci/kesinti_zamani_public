@@ -1,0 +1,102 @@
+{
+  "il": "Antalya",
+  "slug": "antalya",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 4,
+  "kesintiler": [
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": "Finike",
+      "mahalleler": [
+        "Sahilkent"
+      ],
+      "baslangic": "2027-01-02T16:39+03:00",
+      "bitis": "2027-01-02T20:39+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 1 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2744774",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "41",
+        "trafo_sayisi": 1
+      },
+      "cekilme_zamani": "2027-01-02T20:00:04+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "Antalya",
+      "ilce": "Konyaaltı, Kepez",
+      "mahalleler": [
+        "Aşağıkaraman",
+        "Duraliler"
+      ],
+      "baslangic": "2027-01-02T09:02+03:00",
+      "bitis": "2027-01-02T16:00+03:00",
+      "aciklama": "Bildirimli Kesinti: Bakım/Yatırım Çalışması Sebebi ile İş Sağlığı ve Güvenliği’ni de gözeterek elektrik kesintisi yapılmaktadır.",
+      "kaynak_kayit_id": "2744461",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimli",
+        "abone_cagrisi": "313",
+        "trafo_sayisi": 15,
+        "merkez": [
+          36.90714,
+          30.5944
+        ]
+      },
+      "cekilme_zamani": "2027-01-02T20:00:04+03:00"
+    },
+    {
+      "kaynak": "ckakdeniz",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "Antalya",
+      "ilce": "Manavgat",
+      "mahalleler": [
+        "Sarılar"
+      ],
+      "baslangic": "2027-01-02T18:35+03:00",
+      "bitis": "2027-01-02T20:35+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 2 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "2744858",
+      "kaynak_url": "https://kesinti.akdenizedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "18",
+        "trafo_sayisi": 4,
+        "merkez": [
+          36.80309,
+          31.42608
+        ]
+      },
+      "cekilme_zamani": "2027-01-02T20:00:04+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Antalya",
+      "ilce": "Demre",
+      "mahalleler": [],
+      "baslangic": "2027-01-01T23:39:58+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - [99.07 km] Demre (Antalya) - ML 2.0",
+      "kaynak_kayit_id": "739925",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.0,
+        "olcek": "ML",
+        "derinlik_km": 4.39,
+        "enlem": 35.3065,
+        "boylam": 29.91383,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

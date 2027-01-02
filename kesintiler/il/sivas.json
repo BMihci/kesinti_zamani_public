@@ -1,0 +1,56 @@
+{
+  "il": "Sivas",
+  "slug": "sivas",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Sivas",
+      "ilce": "Merkez",
+      "mahalleler": [
+        "Akpınar"
+      ],
+      "baslangic": "2027-01-02T11:22:20+03:00",
+      "bitis": null,
+      "aciklama": "Merkez (Sivas) - ML 1.4",
+      "kaynak_kayit_id": "739977",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 17.69,
+        "enlem": 39.67767,
+        "boylam": 37.39067,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Sivas",
+      "ilce": "Zara",
+      "mahalleler": [
+        "Çatören"
+      ],
+      "baslangic": "2027-01-02T01:05:27+03:00",
+      "bitis": null,
+      "aciklama": "Zara (Sivas) - ML 2.1",
+      "kaynak_kayit_id": "739930",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.1,
+        "olcek": "ML",
+        "derinlik_km": 10.81,
+        "enlem": 40.02317,
+        "boylam": 37.68,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

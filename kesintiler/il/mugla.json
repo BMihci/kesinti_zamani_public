@@ -1,0 +1,320 @@
+{
+  "il": "Muğla",
+  "slug": "mugla",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 14,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Marmaris",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T13:06:41+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - [183.00 km] Marmaris (Muğla) - ML 2.1",
+      "kaynak_kayit_id": "739984",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.1,
+        "olcek": "ML",
+        "derinlik_km": 8.59,
+        "enlem": 35.0314,
+        "boylam": 27.62021,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Datça",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T12:23:11+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - [122.45 km] Datça (Muğla) - ML 2.3",
+      "kaynak_kayit_id": "739981",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.3,
+        "olcek": "ML",
+        "derinlik_km": 14.38,
+        "enlem": 35.62183,
+        "boylam": 27.12733,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Köyceğiz",
+      "mahalleler": [
+        "Karaçam"
+      ],
+      "baslangic": "2027-01-02T09:14:00+03:00",
+      "bitis": null,
+      "aciklama": "Köyceğiz (Muğla) - ML 1.2",
+      "kaynak_kayit_id": "739972",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 36.99783,
+        "boylam": 29.0095,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Datça",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T08:05:03+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - [128.54 km] Datça (Muğla) - ML 2.3",
+      "kaynak_kayit_id": "739967",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.3,
+        "olcek": "ML",
+        "derinlik_km": 9.32,
+        "enlem": 35.57267,
+        "boylam": 27.0905,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Köyceğiz",
+      "mahalleler": [
+        "Otmanlar"
+      ],
+      "baslangic": "2027-01-02T04:53:19+03:00",
+      "bitis": null,
+      "aciklama": "Köyceğiz (Muğla) - ML 1.1",
+      "kaynak_kayit_id": "739949",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.1,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.0885,
+        "boylam": 28.91433,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Datça",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T04:49:39+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - ML 2.4",
+      "kaynak_kayit_id": "739950",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.4,
+        "olcek": "ML",
+        "derinlik_km": 7.25,
+        "enlem": 35.50467,
+        "boylam": 26.17383,
+        "ulke": null
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Marmaris",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T04:07:08+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - [184.53 km] Marmaris (Muğla) - ML 3.1",
+      "kaynak_kayit_id": "739945",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 3.1,
+        "olcek": "ML",
+        "derinlik_km": 6.92,
+        "enlem": 34.97983,
+        "boylam": 27.87433,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Datça",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T03:26:58+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - [131.56 km] Datça (Muğla) - ML 2.3",
+      "kaynak_kayit_id": "739940",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.3,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 36.00483,
+        "boylam": 26.255,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Bodrum",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T03:06:20+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - ML 2.3",
+      "kaynak_kayit_id": "739941",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.3,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 36.679,
+        "boylam": 25.50867,
+        "ulke": null
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Datça",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T02:17:11+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - [177.75 km] Datça (Muğla) - ML 2.4",
+      "kaynak_kayit_id": "739937",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 35.22417,
+        "boylam": 26.66483,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Bodrum",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T02:02:44+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - [80.52 km] Bodrum (Muğla) - ML 2.2",
+      "kaynak_kayit_id": "739936",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.2,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.03767,
+        "boylam": 26.34633,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Datça",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T01:45:53+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - [161.91 km] Datça (Muğla) - ML 3.1",
+      "kaynak_kayit_id": "739932",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 3.1,
+        "olcek": "ML",
+        "derinlik_km": 8.24,
+        "enlem": 35.47867,
+        "boylam": 26.453,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Seydikemer",
+      "mahalleler": [],
+      "baslangic": "2027-01-01T20:36:44+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - [13.18 km] Seydikemer (Muğla) - ML 1.8",
+      "kaynak_kayit_id": "739911",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 24.58,
+        "enlem": 36.26017,
+        "boylam": 29.17333,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Muğla",
+      "ilce": "Datça",
+      "mahalleler": [],
+      "baslangic": "2027-01-01T20:31:03+03:00",
+      "bitis": null,
+      "aciklama": "Akdeniz - ML 2.4",
+      "kaynak_kayit_id": "739912",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.4,
+        "olcek": "ML",
+        "derinlik_km": 5.97,
+        "enlem": 33.6255,
+        "boylam": 27.27717,
+        "ulke": null
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

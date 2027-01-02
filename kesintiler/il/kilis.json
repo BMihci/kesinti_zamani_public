@@ -1,0 +1,30 @@
+{
+  "il": "Kilis",
+  "slug": "kilis",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kilis",
+      "ilce": "Merkez",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T09:36:09+03:00",
+      "bitis": null,
+      "aciklama": "Afrin, Halep (Suriye) - [27.87 km] Merkez (Kilis) - ML 1.5",
+      "kaynak_kayit_id": "739974",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 36.44083,
+        "boylam": 36.93083,
+        "ulke": "Suriye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

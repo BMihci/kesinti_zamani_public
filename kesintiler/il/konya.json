@@ -1,0 +1,32 @@
+{
+  "il": "Konya",
+  "slug": "konya",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Konya",
+      "ilce": "Yunak",
+      "mahalleler": [
+        "Sıram"
+      ],
+      "baslangic": "2027-01-01T22:53:18+03:00",
+      "bitis": null,
+      "aciklama": "Yunak (Konya) - ML 1.2",
+      "kaynak_kayit_id": "739920",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.68917,
+        "boylam": 31.5575,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

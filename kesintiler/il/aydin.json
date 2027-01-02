@@ -1,0 +1,76 @@
+{
+  "il": "Aydın",
+  "slug": "aydin",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Aydın",
+      "ilce": "Buharkent",
+      "mahalleler": [
+        "Kızıldere"
+      ],
+      "baslangic": "2027-01-02T06:20:14+03:00",
+      "bitis": null,
+      "aciklama": "Buharkent (Aydın) - ML 1.9",
+      "kaynak_kayit_id": "739956",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.9,
+        "olcek": "ML",
+        "derinlik_km": 7.15,
+        "enlem": 37.9545,
+        "boylam": 28.82383,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Aydın",
+      "ilce": "Didim",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T05:46:56+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - [25.98 km] Didim (Aydın) - ML 3.3",
+      "kaynak_kayit_id": "739955",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 3.3,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.33483,
+        "boylam": 26.94717,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Aydın",
+      "ilce": "Kuşadası",
+      "mahalleler": [],
+      "baslangic": "2027-01-01T20:27:00+03:00",
+      "bitis": null,
+      "aciklama": "Ege Denizi - Kuşadası Körfezi - [11.27 km] Kuşadası (Aydın) - ML 1.5",
+      "kaynak_kayit_id": "739909",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.90833,
+        "boylam": 27.139,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "il": "İstanbul",
+  "slug": "istanbul",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "bedas",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "İstanbul",
+      "ilce": "Esenyurt",
+      "mahalleler": [
+        "Güzelyurt"
+      ],
+      "baslangic": "2027-01-02T19:12+03:00",
+      "bitis": "2027-01-02T21:12+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 2 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "5076845",
+      "kaynak_url": "https://kesinti.bedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "2",
+        "trafo_sayisi": 2,
+        "merkez": [
+          41.00659,
+          28.67402
+        ],
+        "yaka": "Avrupa"
+      },
+      "cekilme_zamani": "2027-01-02T20:00:00+03:00"
+    },
+    {
+      "kaynak": "bedas",
+      "kategori": "elektrik",
+      "tur": "ariza",
+      "il": "İstanbul",
+      "ilce": "Esenyurt",
+      "mahalleler": [
+        "Akçaburgaz"
+      ],
+      "baslangic": "2027-01-02T19:12+03:00",
+      "bitis": "2027-01-02T21:12+03:00",
+      "aciklama": "Şebeke arızası, ekip çalışıyor. Yaklaşık 2 saat içerisinde enerji verilmesi öngörülmektedir.",
+      "kaynak_kayit_id": "5076846",
+      "kaynak_url": "https://kesinti.bedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimsiz",
+        "abone_cagrisi": "0",
+        "trafo_sayisi": 32,
+        "merkez": [
+          41.06501,
+          28.63367
+        ],
+        "yaka": "Avrupa"
+      },
+      "cekilme_zamani": "2027-01-02T20:00:00+03:00"
+    },
+    {
+      "kaynak": "bedas",
+      "kategori": "elektrik",
+      "tur": "planli",
+      "il": "İstanbul",
+      "ilce": "Silivri",
+      "mahalleler": [
+        "Fevzipaşa"
+      ],
+      "baslangic": "2027-01-02T10:27+03:00",
+      "bitis": "2027-01-02T12:33+03:00",
+      "aciklama": "Bildirimli Kesinti: Bakım/Yatırım Çalışması Sebebi ile İş Sağlığı ve Güvenliği’ni de gözeterek elektrik kesintisi yapılmaktadır.",
+      "kaynak_kayit_id": "5076246",
+      "kaynak_url": "https://kesinti.bedas.com.tr/",
+      "ek": {
+        "bildirim_turu": "Bildirimli",
+        "abone_cagrisi": "4",
+        "trafo_sayisi": 15,
+        "merkez": [
+          41.08493,
+          28.01728
+        ],
+        "yaka": "Avrupa"
+      },
+      "cekilme_zamani": "2027-01-02T20:00:00+03:00"
+    }
+  ]
+}

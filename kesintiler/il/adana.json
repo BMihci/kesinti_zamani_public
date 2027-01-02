@@ -1,0 +1,56 @@
+{
+  "il": "Adana",
+  "slug": "adana",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adana",
+      "ilce": "Saimbeyli",
+      "mahalleler": [
+        "Yardibi"
+      ],
+      "baslangic": "2027-01-02T13:58:02+03:00",
+      "bitis": null,
+      "aciklama": "Saimbeyli (Adana) - ML 1.5",
+      "kaynak_kayit_id": "739986",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 13.48,
+        "enlem": 37.85633,
+        "boylam": 36.121,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Adana",
+      "ilce": "Aladağ",
+      "mahalleler": [
+        "Posyağbasan"
+      ],
+      "baslangic": "2027-01-01T20:22:18+03:00",
+      "bitis": null,
+      "aciklama": "Aladağ (Adana) - ML 1.6",
+      "kaynak_kayit_id": "739907",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 37.4925,
+        "boylam": 35.27867,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

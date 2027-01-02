@@ -1,0 +1,80 @@
+{
+  "il": "Kahramanmaraş",
+  "slug": "kahramanmaras",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Elbistan",
+      "mahalleler": [
+        "Toprakhisar"
+      ],
+      "baslangic": "2027-01-02T09:42:36+03:00",
+      "bitis": null,
+      "aciklama": "Elbistan (Kahramanmaraş) - ML 1.4",
+      "kaynak_kayit_id": "739973",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.32433,
+        "boylam": 37.58317,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Onikişubat",
+      "mahalleler": [
+        "Kurucaova"
+      ],
+      "baslangic": "2027-01-02T06:30:55+03:00",
+      "bitis": null,
+      "aciklama": "Onikişubat (Kahramanmaraş) - ML 1.8",
+      "kaynak_kayit_id": "739960",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 6.97,
+        "enlem": 37.974,
+        "boylam": 36.57033,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kahramanmaraş",
+      "ilce": "Elbistan",
+      "mahalleler": [
+        "Sevdilli"
+      ],
+      "baslangic": "2027-01-02T04:37:40+03:00",
+      "bitis": null,
+      "aciklama": "Elbistan (Kahramanmaraş) - ML 1.5",
+      "kaynak_kayit_id": "739951",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.28817,
+        "boylam": 37.56683,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

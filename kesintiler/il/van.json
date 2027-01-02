@@ -1,0 +1,416 @@
+{
+  "il": "Van",
+  "slug": "van",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 17,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Balaklı"
+      ],
+      "baslangic": "2027-01-02T15:55:23+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.8",
+      "kaynak_kayit_id": "739996",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 14.46,
+        "enlem": 38.95367,
+        "boylam": 43.70317,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Yumaklı"
+      ],
+      "baslangic": "2027-01-02T14:48:33+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.7",
+      "kaynak_kayit_id": "739992",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 7.36,
+        "enlem": 38.93833,
+        "boylam": 43.73667,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Beydağı"
+      ],
+      "baslangic": "2027-01-02T14:35:35+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.6",
+      "kaynak_kayit_id": "739990",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 11.06,
+        "enlem": 38.9175,
+        "boylam": 43.7565,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Yavuzselim"
+      ],
+      "baslangic": "2027-01-02T14:11:46+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.2",
+      "kaynak_kayit_id": "739988",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.95533,
+        "boylam": 43.74433,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Keçikıran"
+      ],
+      "baslangic": "2027-01-02T13:21:42+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.7",
+      "kaynak_kayit_id": "739983",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 10.89,
+        "enlem": 38.98783,
+        "boylam": 43.64217,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Balaklı"
+      ],
+      "baslangic": "2027-01-02T08:14:44+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.4",
+      "kaynak_kayit_id": "739966",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.96433,
+        "boylam": 43.729,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Görecek"
+      ],
+      "baslangic": "2027-01-02T07:30:24+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.4",
+      "kaynak_kayit_id": "739965",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 39.06483,
+        "boylam": 43.68,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Balaklı"
+      ],
+      "baslangic": "2027-01-02T06:20:06+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.7",
+      "kaynak_kayit_id": "739959",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 7.5,
+        "enlem": 38.97633,
+        "boylam": 43.745,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Açıkyol"
+      ],
+      "baslangic": "2027-01-02T06:11:09+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.8",
+      "kaynak_kayit_id": "739958",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.8,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.96433,
+        "boylam": 43.70783,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Ovapınar"
+      ],
+      "baslangic": "2027-01-02T04:20:42+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.6",
+      "kaynak_kayit_id": "739947",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.91,
+        "boylam": 43.6665,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Kemerköprü"
+      ],
+      "baslangic": "2027-01-02T04:12:59+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 2.4",
+      "kaynak_kayit_id": "739943",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.4,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 39.00367,
+        "boylam": 43.707,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Alkasnak"
+      ],
+      "baslangic": "2027-01-02T04:01:47+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.9",
+      "kaynak_kayit_id": "739944",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.9,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.98167,
+        "boylam": 43.65483,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Karahan"
+      ],
+      "baslangic": "2027-01-01T23:36:31+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.2",
+      "kaynak_kayit_id": "739924",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.2,
+        "olcek": "ML",
+        "derinlik_km": 11.39,
+        "enlem": 38.94417,
+        "boylam": 43.66683,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Açıkyol"
+      ],
+      "baslangic": "2027-01-01T23:04:30+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.7",
+      "kaynak_kayit_id": "739921",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.7,
+        "olcek": "ML",
+        "derinlik_km": 7.07,
+        "enlem": 38.97233,
+        "boylam": 43.7225,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Topuzarpa"
+      ],
+      "baslangic": "2027-01-01T21:20:54+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.0",
+      "kaynak_kayit_id": "739915",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.0,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.89783,
+        "boylam": 43.72067,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Yavuzselim"
+      ],
+      "baslangic": "2027-01-01T20:21:06+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.5",
+      "kaynak_kayit_id": "739906",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.9555,
+        "boylam": 43.74267,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Van",
+      "ilce": "Muradiye",
+      "mahalleler": [
+        "Uluşar"
+      ],
+      "baslangic": "2027-01-01T20:09:37+03:00",
+      "bitis": null,
+      "aciklama": "Muradiye (Van) - ML 1.6",
+      "kaynak_kayit_id": "739905",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.6,
+        "olcek": "ML",
+        "derinlik_km": 11.16,
+        "enlem": 38.86117,
+        "boylam": 43.73233,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

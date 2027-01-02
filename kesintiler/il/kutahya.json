@@ -1,0 +1,56 @@
+{
+  "il": "Kütahya",
+  "slug": "kutahya",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kütahya",
+      "ilce": "Gediz",
+      "mahalleler": [
+        "Çukurören"
+      ],
+      "baslangic": "2027-01-02T06:06:10+03:00",
+      "bitis": null,
+      "aciklama": "Gediz (Kütahya) - ML 1.3",
+      "kaynak_kayit_id": "739957",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.3,
+        "olcek": "ML",
+        "derinlik_km": 6.98,
+        "enlem": 38.98,
+        "boylam": 29.66033,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Kütahya",
+      "ilce": "Çavdarhisar",
+      "mahalleler": [
+        "Doğancılar"
+      ],
+      "baslangic": "2027-01-02T04:37:00+03:00",
+      "bitis": null,
+      "aciklama": "Çavdarhisar (Kütahya) - ML 1.0",
+      "kaynak_kayit_id": "739948",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.0,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 39.15917,
+        "boylam": 29.49083,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

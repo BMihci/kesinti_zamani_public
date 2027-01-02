@@ -1,0 +1,56 @@
+{
+  "il": "Denizli",
+  "slug": "denizli",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 2,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Denizli",
+      "ilce": "Kale",
+      "mahalleler": [
+        "Karayayla"
+      ],
+      "baslangic": "2027-01-02T14:45:47+03:00",
+      "bitis": null,
+      "aciklama": "Kale (Denizli) - ML 1.0",
+      "kaynak_kayit_id": "739993",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.0,
+        "olcek": "ML",
+        "derinlik_km": 5.62,
+        "enlem": 37.321,
+        "boylam": 28.929,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Denizli",
+      "ilce": "Güney",
+      "mahalleler": [
+        "Cindere"
+      ],
+      "baslangic": "2027-01-01T22:29:26+03:00",
+      "bitis": null,
+      "aciklama": "Güney (Denizli) - ML 0.9",
+      "kaynak_kayit_id": "739918",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.9,
+        "olcek": "ML",
+        "derinlik_km": 5.38,
+        "enlem": 38.08817,
+        "boylam": 29.0945,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

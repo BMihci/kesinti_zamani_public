@@ -1,0 +1,80 @@
+{
+  "il": "Elazığ",
+  "slug": "elazig",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 3,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Sivrice",
+      "mahalleler": [
+        "Göl Önü"
+      ],
+      "baslangic": "2027-01-02T14:45:03+03:00",
+      "bitis": null,
+      "aciklama": "Sivrice (Elazığ) - ML 1.0",
+      "kaynak_kayit_id": "739991",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.0,
+        "olcek": "ML",
+        "derinlik_km": 7.27,
+        "enlem": 38.42533,
+        "boylam": 39.2265,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Sivrice",
+      "mahalleler": [
+        "Boğaz"
+      ],
+      "baslangic": "2027-01-02T08:32:47+03:00",
+      "bitis": null,
+      "aciklama": "Sivrice (Elazığ) - ML 0.9",
+      "kaynak_kayit_id": "739968",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 0.9,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.44333,
+        "boylam": 39.16,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    },
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Elazığ",
+      "ilce": "Kovancılar",
+      "mahalleler": [
+        "Ekinbağı"
+      ],
+      "baslangic": "2027-01-02T05:08:57+03:00",
+      "bitis": null,
+      "aciklama": "Kovancılar (Elazığ) - ML 1.5",
+      "kaynak_kayit_id": "739953",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 1.5,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 38.7215,
+        "boylam": 39.63767,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

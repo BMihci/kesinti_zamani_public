@@ -1,0 +1,32 @@
+{
+  "il": "Erzurum",
+  "slug": "erzurum",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Erzurum",
+      "ilce": "Çat",
+      "mahalleler": [
+        "Bardakçı"
+      ],
+      "baslangic": "2027-01-02T15:53:09+03:00",
+      "bitis": null,
+      "aciklama": "Çat (Erzurum) - ML 2.5",
+      "kaynak_kayit_id": "739995",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.5,
+        "olcek": "ML",
+        "derinlik_km": 13.95,
+        "enlem": 39.55983,
+        "boylam": 40.81367,
+        "ulke": "Türkiye"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}

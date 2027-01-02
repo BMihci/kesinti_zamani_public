@@ -1,0 +1,2939 @@
+{
+  "surum": "2026-12-09",
+  "aciklama": "Türkiye 81 il altyapı hizmet sağlayıcıları (elektrik, doğalgaz, su, internet, mobil)",
+  "kaynaklar": {
+    "elektrik": "EPDK 21 elektrik dağıtım bölgesi",
+    "dogalgaz": "GAZBİR ilçe bazlı arz haritası (gazbir.org.tr/dagitim-sirketleri-ilce)",
+    "dogalgaz_ilce": "Şirket yatırım bölgeleri (resmi) + ilçe çıkarımları (data/raw/dogalgaz_ilce.json)",
+    "su": "Büyükşehir su idareleri / il belediyeleri"
+  },
+  "ulke_geneli": {
+    "internet": [
+      {
+        "ad": "Türk Telekom",
+        "web": "https://www.turktelekom.com.tr",
+        "not": "Sabit altyapının büyük kısmının sahibi"
+      },
+      {
+        "ad": "Turkcell Superonline",
+        "web": "https://www.superonline.net",
+        "not": "Kendi fiber altyapısı (büyük şehirler)"
+      },
+      {
+        "ad": "Vodafone Net",
+        "web": "https://www.vodafone.com.tr",
+        "not": ""
+      },
+      {
+        "ad": "TurkNet",
+        "web": "https://turk.net",
+        "not": ""
+      },
+      {
+        "ad": "Millenicom",
+        "web": "https://www.millenicom.com.tr",
+        "not": ""
+      },
+      {
+        "ad": "D-Smart Net",
+        "web": "https://www.dsmart.com.tr",
+        "not": ""
+      },
+      {
+        "ad": "Türksat Kablo",
+        "web": "https://www.turksatkablo.com.tr",
+        "not": "Kablo internet (belirli iller)"
+      }
+    ],
+    "mobil": [
+      {
+        "ad": "Turkcell",
+        "web": "https://www.turkcell.com.tr",
+        "not": ""
+      },
+      {
+        "ad": "Vodafone Türkiye",
+        "web": "https://www.vodafone.com.tr",
+        "not": ""
+      },
+      {
+        "ad": "Türk Telekom Mobil",
+        "web": "https://www.turktelekom.com.tr",
+        "not": ""
+      }
+    ]
+  },
+  "elektrik_dagitim_sirketleri": {
+    "dicle": {
+      "ad": "Dicle Elektrik Dağıtım A.Ş. (DEDAŞ)",
+      "web": "https://dedas.com.tr",
+      "iller": [
+        "Diyarbakır",
+        "Şanlıurfa",
+        "Mardin",
+        "Batman",
+        "Siirt",
+        "Şırnak"
+      ]
+    },
+    "vangolu": {
+      "ad": "Vangölü Elektrik Dağıtım A.Ş. (VEDAŞ)",
+      "web": "https://www.vedas.com.tr",
+      "iller": [
+        "Van",
+        "Bitlis",
+        "Muş",
+        "Hakkari"
+      ]
+    },
+    "aras": {
+      "ad": "Aras Elektrik Dağıtım A.Ş. (ARAS EDAŞ)",
+      "web": "https://arasedas.com",
+      "iller": [
+        "Erzurum",
+        "Ağrı",
+        "Ardahan",
+        "Bayburt",
+        "Erzincan",
+        "Iğdır",
+        "Kars"
+      ]
+    },
+    "coruh": {
+      "ad": "Çoruh Elektrik Dağıtım A.Ş. (ÇEDAŞ)",
+      "web": "https://www.coruhedas.com.tr",
+      "iller": [
+        "Trabzon",
+        "Artvin",
+        "Giresun",
+        "Gümüşhane",
+        "Rize"
+      ]
+    },
+    "firat": {
+      "ad": "Fırat Elektrik Dağıtım A.Ş. (FEDAŞ)",
+      "web": "https://www.firatedas.com.tr",
+      "iller": [
+        "Elazığ",
+        "Bingöl",
+        "Malatya",
+        "Tunceli"
+      ]
+    },
+    "yesilirmak": {
+      "ad": "Yeşilırmak Elektrik Dağıtım A.Ş. (YEDAŞ)",
+      "web": "https://yedas.com",
+      "iller": [
+        "Samsun",
+        "Amasya",
+        "Çorum",
+        "Ordu",
+        "Sinop"
+      ]
+    },
+    "camlibel": {
+      "ad": "CK Çamlıbel Elektrik Dağıtım A.Ş.",
+      "web": "https://www.ckcamlibel.com.tr",
+      "iller": [
+        "Sivas",
+        "Tokat",
+        "Yozgat"
+      ]
+    },
+    "toroslar": {
+      "ad": "Toroslar Elektrik Dağıtım A.Ş. (Enerjisa)",
+      "web": "https://www.toroslaredas.com.tr",
+      "iller": [
+        "Adana",
+        "Gaziantep",
+        "Hatay",
+        "Kilis",
+        "Mersin",
+        "Osmaniye"
+      ]
+    },
+    "meram": {
+      "ad": "Meram Elektrik Dağıtım A.Ş. (MEDAŞ)",
+      "web": "https://www.meramedas.com.tr",
+      "iller": [
+        "Konya",
+        "Aksaray",
+        "Karaman",
+        "Kırşehir",
+        "Nevşehir",
+        "Niğde"
+      ]
+    },
+    "baskent": {
+      "ad": "Başkent Elektrik Dağıtım A.Ş. (Enerjisa)",
+      "web": "https://www.baskentedas.com.tr",
+      "iller": [
+        "Ankara",
+        "Bartın",
+        "Çankırı",
+        "Karabük",
+        "Kastamonu",
+        "Kırıkkale",
+        "Zonguldak"
+      ]
+    },
+    "akdeniz": {
+      "ad": "CK Akdeniz Elektrik Dağıtım A.Ş.",
+      "web": "https://www.akdenizedas.com.tr",
+      "iller": [
+        "Antalya",
+        "Burdur",
+        "Isparta"
+      ]
+    },
+    "gediz": {
+      "ad": "Gediz Elektrik Dağıtım A.Ş. (GDZ)",
+      "web": "https://www.gdzelektrik.com.tr",
+      "iller": [
+        "İzmir",
+        "Manisa"
+      ]
+    },
+    "uludag": {
+      "ad": "Uludağ Elektrik Dağıtım A.Ş. (UEDAŞ)",
+      "web": "https://www.uedas.com.tr",
+      "iller": [
+        "Bursa",
+        "Balıkesir",
+        "Çanakkale",
+        "Yalova"
+      ]
+    },
+    "trakya": {
+      "ad": "Trakya Elektrik Dağıtım A.Ş. (TREDAŞ)",
+      "web": "https://www.tredas.com.tr",
+      "iller": [
+        "Edirne",
+        "Kırklareli",
+        "Tekirdağ"
+      ]
+    },
+    "ayedas": {
+      "ad": "İstanbul Anadolu Yakası Elektrik Dağıtım A.Ş. (AYEDAŞ, Enerjisa)",
+      "web": "https://www.ayedas.com.tr",
+      "iller": [
+        "İstanbul"
+      ]
+    },
+    "bedas": {
+      "ad": "CK Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ)",
+      "web": "https://www.bedas.com.tr",
+      "iller": [
+        "İstanbul"
+      ]
+    },
+    "sakarya": {
+      "ad": "Sakarya Elektrik Dağıtım A.Ş. (SEDAŞ)",
+      "web": "https://www.sedas.com",
+      "iller": [
+        "Sakarya",
+        "Bolu",
+        "Düzce",
+        "Kocaeli"
+      ]
+    },
+    "osmangazi": {
+      "ad": "Osmangazi Elektrik Dağıtım A.Ş. (OEDAŞ)",
+      "web": "https://www.oedas.com.tr",
+      "iller": [
+        "Eskişehir",
+        "Afyonkarahisar",
+        "Bilecik",
+        "Kütahya",
+        "Uşak"
+      ]
+    },
+    "kayseri": {
+      "ad": "Kayseri ve Civarı Elektrik T.A.Ş. (KCETAŞ)",
+      "web": "https://www.kcetas.com.tr",
+      "iller": [
+        "Kayseri"
+      ]
+    },
+    "akedas": {
+      "ad": "Akedaş Elektrik Dağıtım A.Ş.",
+      "web": "https://www.akedas.com.tr",
+      "iller": [
+        "Kahramanmaraş",
+        "Adıyaman"
+      ]
+    },
+    "menderes": {
+      "ad": "ADM Elektrik Dağıtım A.Ş. (Menderes)",
+      "web": "https://www.admelektrik.com.tr",
+      "iller": [
+        "Aydın",
+        "Denizli",
+        "Muğla"
+      ]
+    }
+  },
+  "iller": [
+    {
+      "plaka": 1,
+      "il": "Adana",
+      "slug": "adana",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "toroslar",
+          "ad": "Toroslar Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.toroslaredas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Çukurova Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa/85"
+        }
+      ],
+      "su": [
+        {
+          "ad": "ASKİ - Adana Su ve Kanalizasyon İdaresi",
+          "web": "https://www.adana-aski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 2,
+      "il": "Adıyaman",
+      "slug": "adiyaman",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "akedas",
+          "ad": "Akedaş Elektrik Dağıtım A.Ş.",
+          "web": "https://www.akedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercangaz Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-adiyaman/25"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Adıyaman Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.adiyaman.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 3,
+      "il": "Afyonkarahisar",
+      "slug": "afyonkarahisar",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "osmangazi",
+          "ad": "Osmangazi Elektrik Dağıtım A.Ş. (OEDAŞ)",
+          "web": "https://www.oedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Afyon Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-afyon/14"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Afyonkarahisar Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.afyon.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 4,
+      "il": "Ağrı",
+      "slug": "agri",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "aras",
+          "ad": "Aras Elektrik Dağıtım A.Ş. (ARAS EDAŞ)",
+          "web": "https://arasedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Ağrı Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-agri/17"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Ağrı Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.agri.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 5,
+      "il": "Amasya",
+      "slug": "amasya",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "yesilirmak",
+          "ad": "Yeşilırmak Elektrik Dağıtım A.Ş. (YEDAŞ)",
+          "web": "https://yedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Tokat Amasya Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-tokat-amasra/45"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Amasya Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.amasya.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 6,
+      "il": "Ankara",
+      "slug": "ankara",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "baskent",
+          "ad": "Başkent Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.baskentedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Başkent Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/baskentgaz/9",
+          "kapsam": "varsayilan",
+          "dogrulama": "cikarim",
+          "kaynak": "Polgaz ve Kgaz lisans sahaları dışındaki ilçeler (GAZBİR il listesi + Polgaz/Kgaz kapsamı)"
+        },
+        {
+          "ad": "Polatlı Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/polgaz/47",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Polatlı"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.polgaz.com.tr"
+        },
+        {
+          "ad": "Kızılcahamam Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kgaz/83",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Kızılcahamam"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Şirket adı ve GAZBİR kaydı (kgaz/83)"
+        }
+      ],
+      "su": [
+        {
+          "ad": "ASKİ - Ankara Su ve Kanalizasyon İdaresi",
+          "web": "https://www.aski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 7,
+      "il": "Antalya",
+      "slug": "antalya",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "akdeniz",
+          "ad": "CK Akdeniz Elektrik Dağıtım A.Ş.",
+          "web": "https://www.akdenizedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Enerya Antalya Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-antalya/4"
+        }
+      ],
+      "su": [
+        {
+          "ad": "ASAT - Antalya Su ve Atıksu İdaresi",
+          "web": "https://www.asat.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 8,
+      "il": "Artvin",
+      "slug": "artvin",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "coruh",
+          "ad": "Çoruh Elektrik Dağıtım A.Ş. (ÇEDAŞ)",
+          "web": "https://www.coruhedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercan Artvin Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-artvin/84"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Artvin Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.artvin.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 9,
+      "il": "Aydın",
+      "slug": "aydin",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "menderes",
+          "ad": "ADM Elektrik Dağıtım A.Ş. (Menderes)",
+          "web": "https://www.admelektrik.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Enerya Aydın Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-aydin/59"
+        }
+      ],
+      "su": [
+        {
+          "ad": "ASKİ - Aydın Su ve Kanalizasyon İdaresi",
+          "web": "https://www.aydinaski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 10,
+      "il": "Balıkesir",
+      "slug": "balikesir",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "uludag",
+          "ad": "Uludağ Elektrik Dağıtım A.Ş. (UEDAŞ)",
+          "web": "https://www.uedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Bandırma Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-bandirma/90",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Bandırma",
+            "Erdek"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        },
+        {
+          "ad": "Aksa Balıkesir Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-balikesir/10",
+          "kapsam": "varsayilan",
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        },
+        {
+          "ad": "Aksa MKP Susurluk Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-mkp/101",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Susurluk",
+            "Manyas"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        },
+        {
+          "ad": "Aksa Çanakkale Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-canakkale/112",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Gönen"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        }
+      ],
+      "su": [
+        {
+          "ad": "BASKİ - Balıkesir Su ve Kanalizasyon İdaresi",
+          "web": null,
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 11,
+      "il": "Bilecik",
+      "slug": "bilecik",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "osmangazi",
+          "ad": "Osmangazi Elektrik Dağıtım A.Ş. (OEDAŞ)",
+          "web": "https://www.oedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Bilecik Bolu Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-bilecik-bolu/56"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Bilecik Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.bilecik.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 12,
+      "il": "Bingöl",
+      "slug": "bingol",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "firat",
+          "ad": "Fırat Elektrik Dağıtım A.Ş. (FEDAŞ)",
+          "web": "https://www.firatedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "ARH Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/dogugaz/53"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Bingöl Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.bingol.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 13,
+      "il": "Bitlis",
+      "slug": "bitlis",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "vangolu",
+          "ad": "Vangölü Elektrik Dağıtım A.Ş. (VEDAŞ)",
+          "web": "https://www.vedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Doğugaz Bitlis Muş Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/dogugaz/54"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Bitlis Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.bitlis.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 14,
+      "il": "Bolu",
+      "slug": "bolu",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "sakarya",
+          "ad": "Sakarya Elektrik Dağıtım A.Ş. (SEDAŞ)",
+          "web": "https://www.sedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Bilecik Bolu Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-bilecik-bolu/57",
+          "kapsam": "varsayilan",
+          "ilceler": [
+            "Merkez",
+            "Dörtdivan",
+            "Yeniçağa",
+            "Mengen",
+            "Mudurnu",
+            "Göynük",
+            "Seben"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        },
+        {
+          "ad": "Kargaz Doğal Gaz Dağıtım San.Tic. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kargaz/108",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Gerede"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.kargaz.com.tr"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Bolu Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.bolu.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 15,
+      "il": "Burdur",
+      "slug": "burdur",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "akdeniz",
+          "ad": "CK Akdeniz Elektrik Dağıtım A.Ş.",
+          "web": "https://www.akdenizedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Torosgaz Isparta Burdur Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/torosgaz/40"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Burdur Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.burdur.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 16,
+      "il": "Bursa",
+      "slug": "bursa",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "uludag",
+          "ad": "Uludağ Elektrik Dağıtım A.Ş. (UEDAŞ)",
+          "web": "https://www.uedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Bursa Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/bursagaz/48",
+          "kapsam": "varsayilan",
+          "ilceler": [
+            "Osmangazi",
+            "Yıldırım",
+            "Nilüfer",
+            "Mudanya",
+            "Kestel",
+            "Gürsu",
+            "İznik",
+            "Keles",
+            "Orhaneli",
+            "Büyükorhan",
+            "Harmancık"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        },
+        {
+          "ad": "T Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/ingaz/69",
+          "kapsam": "istisna",
+          "ilceler": [
+            "İnegöl",
+            "Yenişehir"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Eski İngaz bölgesi; EPDK 2023 kayyum ataması ve yeniden ihale"
+        },
+        {
+          "ad": "Marmara Yalova Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/armagaz/105",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Orhangazi"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Bölgesel sınır yakınlığı (zayıf çıkarım)"
+        },
+        {
+          "ad": "Aksa MKP Susurluk Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-mkp/103",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Mustafakemalpaşa",
+            "Karacabey"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        },
+        {
+          "ad": "Aksa Gemlik Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-gemlik/61",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Gemlik"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        }
+      ],
+      "su": [
+        {
+          "ad": "BUSKİ - Bursa Su ve Kanalizasyon İdaresi",
+          "web": "https://buski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 17,
+      "il": "Çanakkale",
+      "slug": "canakkale",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "uludag",
+          "ad": "Uludağ Elektrik Dağıtım A.Ş. (UEDAŞ)",
+          "web": "https://www.uedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Çanakkale Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-canakkale/92"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Çanakkale Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.canakkale.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 18,
+      "il": "Çankırı",
+      "slug": "cankiri",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "baskent",
+          "ad": "Başkent Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.baskentedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Kargaz Doğal Gaz Dağıtım San.Tic. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kargaz/76"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Çankırı Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.cankiri.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 19,
+      "il": "Çorum",
+      "slug": "corum",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "yesilirmak",
+          "ad": "Yeşilırmak Elektrik Dağıtım A.Ş. (YEDAŞ)",
+          "web": "https://yedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Çorum Doğal Gaz Dağıtım San.Tic. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/corumgaz/51"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Çorum Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://corum.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 20,
+      "il": "Denizli",
+      "slug": "denizli",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "menderes",
+          "ad": "ADM Elektrik Dağıtım A.Ş. (Menderes)",
+          "web": "https://www.admelektrik.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Enerya Denizli Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-denizli/60"
+        }
+      ],
+      "su": [
+        {
+          "ad": "DESKİ - Denizli Su ve Kanalizasyon İdaresi",
+          "web": "https://deski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 21,
+      "il": "Diyarbakır",
+      "slug": "diyarbakir",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "dicle",
+          "ad": "Dicle Elektrik Dağıtım A.Ş. (DEDAŞ)",
+          "web": "https://dedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Diyarbakır Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/diyargaz/52"
+        }
+      ],
+      "su": [
+        {
+          "ad": "DİSKİ - Diyarbakır Su ve Kanalizasyon İdaresi",
+          "web": "https://diski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 22,
+      "il": "Edirne",
+      "slug": "edirne",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "trakya",
+          "ad": "Trakya Elektrik Dağıtım A.Ş. (TREDAŞ)",
+          "web": "https://www.tredas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Trakya Bölgesi Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/gazdas/34"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Edirne Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.edirne.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 23,
+      "il": "Elazığ",
+      "slug": "elazig",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "firat",
+          "ad": "Fırat Elektrik Dağıtım A.Ş. (FEDAŞ)",
+          "web": "https://www.firatedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Elazığ Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-elaz%C4%B1g/23"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Elazığ Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.elazig.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 24,
+      "il": "Erzincan",
+      "slug": "erzincan",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "aras",
+          "ad": "Aras Elektrik Dağıtım A.Ş. (ARAS EDAŞ)",
+          "web": "https://arasedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Enerya Erzincan Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-erzincan/88"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Erzincan Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.erzincan.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 25,
+      "il": "Erzurum",
+      "slug": "erzurum",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "aras",
+          "ad": "Aras Elektrik Dağıtım A.Ş. (ARAS EDAŞ)",
+          "web": "https://arasedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Palen Enerji Doğal Gaz Dağıtım End. ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/palen/79"
+        }
+      ],
+      "su": [
+        {
+          "ad": "ESKİ - Erzurum Su ve Kanalizasyon İdaresi",
+          "web": "https://eski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 26,
+      "il": "Eskişehir",
+      "slug": "eskisehir",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "osmangazi",
+          "ad": "Osmangazi Elektrik Dağıtım A.Ş. (OEDAŞ)",
+          "web": "https://www.oedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Esgaz Eskişehir Şehiriçi Doğal Gaz Dağıtım Ticaret ve Taah. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/esgaz/68",
+          "kapsam": "varsayilan",
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Aksa yalnızca İnönü)"
+        },
+        {
+          "ad": "Aksa Bilecik Bolu Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-bilecik-bolu/111",
+          "kapsam": "istisna",
+          "ilceler": [
+            "İnönü"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        }
+      ],
+      "su": [
+        {
+          "ad": "ESKİ - Eskişehir Su ve Kanalizasyon İdaresi",
+          "web": "https://www.eskisehir-eski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 27,
+      "il": "Gaziantep",
+      "slug": "gaziantep",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "toroslar",
+          "ad": "Toroslar Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.toroslaredas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Gazdaş Gaziantep Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/gazdas2/70"
+        }
+      ],
+      "su": [
+        {
+          "ad": "GASKİ - Gaziantep Su ve Kanalizasyon İdaresi",
+          "web": "https://gaski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 28,
+      "il": "Giresun",
+      "slug": "giresun",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "coruh",
+          "ad": "Çoruh Elektrik Dağıtım A.Ş. (ÇEDAŞ)",
+          "web": "https://www.coruhedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Ordu Giresun Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-ordu-giresun/31"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Giresun Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.giresun.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 29,
+      "il": "Gümüşhane",
+      "slug": "gumushane",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "coruh",
+          "ad": "Çoruh Elektrik Dağıtım A.Ş. (ÇEDAŞ)",
+          "web": "https://www.coruhedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Gümüşhane Bayburt Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-gumushane-bayburt/20"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Gümüşhane Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.gumushane.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 30,
+      "il": "Hakkari",
+      "slug": "hakkari",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "vangolu",
+          "ad": "Vangölü Elektrik Dağıtım A.Ş. (VEDAŞ)",
+          "web": "https://www.vedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercan Hakkari-Şırnak Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-hakkari-sirnak/7"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Hakkari Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.hakkari.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 31,
+      "il": "Hatay",
+      "slug": "hatay",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "toroslar",
+          "ad": "Toroslar Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.toroslaredas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Çukurova Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa/86"
+        }
+      ],
+      "su": [
+        {
+          "ad": "HATSU - Hatay Su ve Kanalizasyon İdaresi",
+          "web": "https://hatsu.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 32,
+      "il": "Isparta",
+      "slug": "isparta",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "akdeniz",
+          "ad": "CK Akdeniz Elektrik Dağıtım A.Ş.",
+          "web": "https://www.akdenizedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Torosgaz Isparta Burdur Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/torosgaz/39"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Isparta Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.isparta.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 33,
+      "il": "Mersin",
+      "slug": "mersin",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "toroslar",
+          "ad": "Toroslar Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.toroslaredas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Çukurova Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa/94"
+        }
+      ],
+      "su": [
+        {
+          "ad": "MESKİ - Mersin Su ve Kanalizasyon İdaresi",
+          "web": "https://meski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 34,
+      "il": "İstanbul",
+      "slug": "istanbul",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "ayedas",
+          "ad": "İstanbul Anadolu Yakası Elektrik Dağıtım A.Ş. (AYEDAŞ, Enerjisa)",
+          "web": "https://www.ayedas.com.tr",
+          "not": "Anadolu Yakası"
+        },
+        {
+          "id": "bedas",
+          "ad": "CK Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ)",
+          "web": "https://www.bedas.com.tr",
+          "not": "Avrupa Yakası"
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Bahçeşehir Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/bagdas/46",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Başakşehir"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Şirket kapsamı Başakşehir/Bahçeşehir mahalle düzeyi",
+          "not": "Hizmet alanı ilçe değil mahalle düzeyindedir (Başakşehir/Bahçeşehir); Başakşehir'in geri kalanı İGDAŞ kapsamındadır."
+        },
+        {
+          "ad": "İgdaş İstanbul Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/igdas/72",
+          "kapsam": "varsayilan",
+          "dogrulama": "cikarim",
+          "kaynak": "İstanbul geneli yetkili dağıtım şirketi (Bahçeşehir hariç)"
+        }
+      ],
+      "su": [
+        {
+          "ad": "İSKİ - İstanbul Su ve Kanalizasyon İdaresi",
+          "web": "https://iski.istanbul",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 35,
+      "il": "İzmir",
+      "slug": "izmir",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "gediz",
+          "ad": "Gediz Elektrik Dağıtım A.Ş. (GDZ)",
+          "web": "https://www.gdzelektrik.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "İzmir Doğal Gaz Dağıtım Ticaret ve Taahhüt A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/izmirgaz/77"
+        }
+      ],
+      "su": [
+        {
+          "ad": "İZSU - İzmir Su ve Kanalizasyon İdaresi",
+          "web": "https://izsu.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 36,
+      "il": "Kars",
+      "slug": "kars",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "aras",
+          "ad": "Aras Elektrik Dağıtım A.Ş. (ARAS EDAŞ)",
+          "web": "https://arasedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Doğugaz Kars Ardahan Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kargaz-kars-ardahan/15"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Kars Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.kars.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 37,
+      "il": "Kastamonu",
+      "slug": "kastamonu",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "baskent",
+          "ad": "Başkent Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.baskentedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Kargaz Doğal Gaz Dağıtım San.Tic. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kargaz/93"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Kastamonu Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.kastamonu.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 38,
+      "il": "Kayseri",
+      "slug": "kayseri",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "kayseri",
+          "ad": "Kayseri ve Civarı Elektrik T.A.Ş. (KCETAŞ)",
+          "web": "https://www.kcetas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Kayseri Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kayserigaz/71"
+        }
+      ],
+      "su": [
+        {
+          "ad": "KASKİ - Kayseri Su ve Kanalizasyon İdaresi",
+          "web": "https://kaski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 39,
+      "il": "Kırklareli",
+      "slug": "kirklareli",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "trakya",
+          "ad": "Trakya Elektrik Dağıtım A.Ş. (TREDAŞ)",
+          "web": "https://www.tredas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Trakya Bölgesi Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/gazdas/35"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Kırklareli Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.kirklareli.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 40,
+      "il": "Kırşehir",
+      "slug": "kirsehir",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "meram",
+          "ad": "Meram Elektrik Dağıtım A.Ş. (MEDAŞ)",
+          "web": "https://www.meramedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Kırgaz Kırıkkale-Kırşehir Doğal Gaz Dağıtım Pazarlama ve Tic. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kirgaz/80",
+          "kapsam": "varsayilan",
+          "ilceler": [
+            "Merkez",
+            "Kaman",
+            "Mucur",
+            "Boztepe",
+            "Akpınar"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.kirgaz.com.tr (lisans sahası)"
+        },
+        {
+          "ad": "Sürmeli Doğal Gaz Dağıtım San.Tic. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/surmeligaz/110",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Çiçekdağı",
+            "Akçakent"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Kırgaz lisans sahası dışındaki komşu ilçeler (Yozgat sınırı)"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Kırşehir Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.kirsehir.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 41,
+      "il": "Kocaeli",
+      "slug": "kocaeli",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "sakarya",
+          "ad": "Sakarya Elektrik Dağıtım A.Ş. (SEDAŞ)",
+          "web": "https://www.sedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "İzmit Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/izgaz/73",
+          "kapsam": "varsayilan",
+          "dogrulama": "cikarim",
+          "kaynak": "Palgaz ve Marmara Yalova dışındaki Kocaeli ilçeleri"
+        },
+        {
+          "ad": "Palgaz Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/palgaz/82",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Gebze",
+            "Darıca",
+            "Dilovası",
+            "Çayırova"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Birden çok kamuya açık kaynakta Gebze bölgesi dağıtıcısı"
+        },
+        {
+          "ad": "Marmara Yalova Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/armagaz/109",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Karamürsel"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Yalova sınır komşuluğu (zayıf çıkarım)"
+        }
+      ],
+      "su": [
+        {
+          "ad": "İSU - Kocaeli Su ve Kanalizasyon İdaresi",
+          "web": "https://isu.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 42,
+      "il": "Konya",
+      "slug": "konya",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "meram",
+          "ad": "Meram Elektrik Dağıtım A.Ş. (MEDAŞ)",
+          "web": "https://www.meramedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Enerya Konya Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-konya/67",
+          "kapsam": "varsayilan",
+          "dogrulama": "cikarim",
+          "kaynak": "Konya genel dağıtım şirketi"
+        },
+        {
+          "ad": "Enerya Ereğli Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-eregli/63",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Ereğli",
+            "Halkapınar"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Enerya Ereğli lisans bölgesi"
+        },
+        {
+          "ad": "Selçuk Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/selcukgaz/91",
+          "kapsam": "dogrulanamadi",
+          "ilceler": [],
+          "dogrulama": "dogrulanamadi",
+          "kaynak": "Doğrulanamadı; Konya'da Selçuk Gaz'ın hizmet bölgesi açık bırakıldı",
+          "not": "Hizmet verilen ilçe(ler) kamuya açık kaynaklardan doğrulanamadı."
+        }
+      ],
+      "su": [
+        {
+          "ad": "KOSKİ - Konya Su ve Kanalizasyon İdaresi",
+          "web": "https://www.koski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 43,
+      "il": "Kütahya",
+      "slug": "kutahya",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "osmangazi",
+          "ad": "Osmangazi Elektrik Dağıtım A.Ş. (OEDAŞ)",
+          "web": "https://www.oedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Torosgaz Kütahya Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/cinigaz/30"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Kütahya Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://kutahya.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 44,
+      "il": "Malatya",
+      "slug": "malatya",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "firat",
+          "ad": "Fırat Elektrik Dağıtım A.Ş. (FEDAŞ)",
+          "web": "https://www.firatedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Malatya Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-malatya/29"
+        }
+      ],
+      "su": [
+        {
+          "ad": "MASKİ - Malatya Su ve Kanalizasyon İdaresi",
+          "web": "https://maski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 45,
+      "il": "Manisa",
+      "slug": "manisa",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "gediz",
+          "ad": "Gediz Elektrik Dağıtım A.Ş. (GDZ)",
+          "web": "https://www.gdzelektrik.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Manisa Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-manisa/6"
+        }
+      ],
+      "su": [
+        {
+          "ad": "MASKİ - Manisa Su ve Kanalizasyon İdaresi",
+          "web": null,
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 46,
+      "il": "Kahramanmaraş",
+      "slug": "kahramanmaras",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "akedas",
+          "ad": "Akedaş Elektrik Dağıtım A.Ş.",
+          "web": "https://www.akedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Arsan Maraş Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/armadas/38"
+        }
+      ],
+      "su": [
+        {
+          "ad": "KASKİ - Kahramanmaraş Su ve Kanalizasyon İdaresi",
+          "web": null,
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 47,
+      "il": "Mardin",
+      "slug": "mardin",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "dicle",
+          "ad": "Dicle Elektrik Dağıtım A.Ş. (DEDAŞ)",
+          "web": "https://dedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercan Mardin Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-mardin/11"
+        }
+      ],
+      "su": [
+        {
+          "ad": "MARSU - Mardin Su ve Kanalizasyon İdaresi",
+          "web": "https://marsu.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 48,
+      "il": "Muğla",
+      "slug": "mugla",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "menderes",
+          "ad": "ADM Elektrik Dağıtım A.Ş. (Menderes)",
+          "web": "https://www.admelektrik.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercan Muğla Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-mugla/64"
+        }
+      ],
+      "su": [
+        {
+          "ad": "MUSKİ - Muğla Su ve Kanalizasyon İdaresi",
+          "web": "https://muski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 49,
+      "il": "Muş",
+      "slug": "mus",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "vangolu",
+          "ad": "Vangölü Elektrik Dağıtım A.Ş. (VEDAŞ)",
+          "web": "https://www.vedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Doğugaz Bitlis Muş Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/dogugaz/55"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Muş Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": null,
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 50,
+      "il": "Nevşehir",
+      "slug": "nevsehir",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "meram",
+          "ad": "Meram Elektrik Dağıtım A.Ş. (MEDAŞ)",
+          "web": "https://www.meramedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Enerya Kapadokya Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-kapadokya/65"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Nevşehir Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.nevsehir.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 51,
+      "il": "Niğde",
+      "slug": "nigde",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "meram",
+          "ad": "Meram Elektrik Dağıtım A.Ş. (MEDAŞ)",
+          "web": "https://www.meramedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Enerya Kapadokya Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-kapadokya/95"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Niğde Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.nigde.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 52,
+      "il": "Ordu",
+      "slug": "ordu",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "yesilirmak",
+          "ad": "Yeşilırmak Elektrik Dağıtım A.Ş. (YEDAŞ)",
+          "web": "https://yedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Ordu Giresun Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-ordu-giresun/32"
+        }
+      ],
+      "su": [
+        {
+          "ad": "OSKİ - Ordu Su ve Kanalizasyon İdaresi",
+          "web": "https://oski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 53,
+      "il": "Rize",
+      "slug": "rize",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "coruh",
+          "ad": "Çoruh Elektrik Dağıtım A.Ş. (ÇEDAŞ)",
+          "web": "https://www.coruhedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Karadeniz Doğalgaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-trabzon-rize/28"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Rize Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.rize.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 54,
+      "il": "Sakarya",
+      "slug": "sakarya",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "sakarya",
+          "ad": "Sakarya Elektrik Dağıtım A.Ş. (SEDAŞ)",
+          "web": "https://www.sedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Sakarya Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/agdas-adapazari/12",
+          "kapsam": "varsayilan",
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (13 ilçe Yatırım Bölgeleri)"
+        },
+        {
+          "ad": "Akmercan Gepa Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-gepa/5",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Geyve",
+            "Pamukova",
+            "Taraklı"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Aksa Sakarya dışındaki güney ilçeleri"
+        }
+      ],
+      "su": [
+        {
+          "ad": "SASKİ - Sakarya Su ve Kanalizasyon İdaresi",
+          "web": null,
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 55,
+      "il": "Samsun",
+      "slug": "samsun",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "yesilirmak",
+          "ad": "Yeşilırmak Elektrik Dağıtım A.Ş. (YEDAŞ)",
+          "web": "https://yedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Samgaz Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/samgaz/24",
+          "kapsam": "varsayilan",
+          "dogrulama": "cikarim",
+          "kaynak": "Aksa Ordu Giresun ve Akmercan Delta dışındaki Samsun ilçeleri"
+        },
+        {
+          "ad": "Akmercan Delta Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-delta/19",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Bafra",
+            "Havza",
+            "Ladik",
+            "Vezirköprü"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "2011 tarihli MMO haberi"
+        },
+        {
+          "ad": "Aksa Ordu Giresun Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-ordu-samsun/106",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Terme",
+            "Çarşamba",
+            "Salıpazarı"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        }
+      ],
+      "su": [
+        {
+          "ad": "SASKİ - Samsun Su ve Kanalizasyon İdaresi",
+          "web": "https://www.saski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 56,
+      "il": "Siirt",
+      "slug": "siirt",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "dicle",
+          "ad": "Dicle Elektrik Dağıtım A.Ş. (DEDAŞ)",
+          "web": "https://dedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Siirt Batman Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-siirt-batman/49"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Siirt Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.siirt.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 57,
+      "il": "Sinop",
+      "slug": "sinop",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "yesilirmak",
+          "ad": "Yeşilırmak Elektrik Dağıtım A.Ş. (YEDAŞ)",
+          "web": "https://yedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercan Sinop Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-sinop/13"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Sinop Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.sinop.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 58,
+      "il": "Sivas",
+      "slug": "sivas",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "camlibel",
+          "ad": "CK Çamlıbel Elektrik Dağıtım A.Ş.",
+          "web": "https://www.ckcamlibel.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Sivas Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-sivas/74"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Sivas Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.sivas.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 59,
+      "il": "Tekirdağ",
+      "slug": "tekirdag",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "trakya",
+          "ad": "Trakya Elektrik Dağıtım A.Ş. (TREDAŞ)",
+          "web": "https://www.tredas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Marmara Çorlu Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/cordas/3",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Çorlu",
+            "Ergene"
+          ],
+          "dogrulama": "cikarim",
+          "kaynak": "Çorlu ve Ergene sanayi bölgesi dağıtıcısı"
+        },
+        {
+          "ad": "Trakya Bölgesi Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/gazdas/107",
+          "kapsam": "varsayilan",
+          "dogrulama": "cikarim",
+          "kaynak": "Marmara Çorlu dışındaki Tekirdağ ilçeleri"
+        }
+      ],
+      "su": [
+        {
+          "ad": "TESKİ - Tekirdağ Su ve Kanalizasyon İdaresi",
+          "web": "https://teski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 60,
+      "il": "Tokat",
+      "slug": "tokat",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "camlibel",
+          "ad": "CK Çamlıbel Elektrik Dağıtım A.Ş.",
+          "web": "https://www.ckcamlibel.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Tokat Amasya Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-tokat-amasra/44"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Tokat Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.tokat.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 61,
+      "il": "Trabzon",
+      "slug": "trabzon",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "coruh",
+          "ad": "Çoruh Elektrik Dağıtım A.Ş. (ÇEDAŞ)",
+          "web": "https://www.coruhedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Karadeniz Doğalgaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-trabzon-rize/27"
+        }
+      ],
+      "su": [
+        {
+          "ad": "TİSKİ - Trabzon İçme Suyu ve Kanalizasyon İdaresi",
+          "web": "https://tiski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 62,
+      "il": "Tunceli",
+      "slug": "tunceli",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "firat",
+          "ad": "Fırat Elektrik Dağıtım A.Ş. (FEDAŞ)",
+          "web": "https://www.firatedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercan Tunceli Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-tunceli/58"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Tunceli Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://tunceli.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 63,
+      "il": "Şanlıurfa",
+      "slug": "sanliurfa",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "dicle",
+          "ad": "Dicle Elektrik Dağıtım A.Ş. (DEDAŞ)",
+          "web": "https://dedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Şanlıurfa Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-sanliurfa/66"
+        }
+      ],
+      "su": [
+        {
+          "ad": "ŞUSKİ - Şanlıurfa Su ve Kanalizasyon İdaresi",
+          "web": "https://www.suski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 64,
+      "il": "Uşak",
+      "slug": "usak",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "osmangazi",
+          "ad": "Osmangazi Elektrik Dağıtım A.Ş. (OEDAŞ)",
+          "web": "https://www.oedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Udaş Uşak Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/udas/18"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Uşak Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.usak.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 65,
+      "il": "Van",
+      "slug": "van",
+      "buyuksehir": true,
+      "elektrik": [
+        {
+          "id": "vangolu",
+          "ad": "Vangölü Elektrik Dağıtım A.Ş. (VEDAŞ)",
+          "web": "https://www.vedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Van Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-van/37"
+        }
+      ],
+      "su": [
+        {
+          "ad": "VASKİ - Van Su ve Kanalizasyon İdaresi",
+          "web": "https://vaski.gov.tr",
+          "tur": "buyuksehir_su_idaresi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 66,
+      "il": "Yozgat",
+      "slug": "yozgat",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "camlibel",
+          "ad": "CK Çamlıbel Elektrik Dağıtım A.Ş.",
+          "web": "https://www.ckcamlibel.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Sürmeli Doğal Gaz Dağıtım San.Tic. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/surmeligaz/89"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Yozgat Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.yozgat.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 67,
+      "il": "Zonguldak",
+      "slug": "zonguldak",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "baskent",
+          "ad": "Başkent Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.baskentedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercan Batıkar Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-batikar/1",
+          "kapsam": "varsayilan",
+          "dogrulama": "cikarim",
+          "kaynak": "Aksa Düzce Ereğli dışındaki Zonguldak ilçeleri"
+        },
+        {
+          "ad": "Aksa Düzce Ereğli Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-duzce/104",
+          "kapsam": "istisna",
+          "ilceler": [
+            "Ereğli",
+            "Alaplı"
+          ],
+          "dogrulama": "resmi",
+          "kaynak": "https://www.aksadogalgaz.com.tr/tr/dagitim-bolgelerimiz (Yatırım Bölgeleri)"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Zonguldak Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.zonguldak.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 68,
+      "il": "Aksaray",
+      "slug": "aksaray",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "meram",
+          "ad": "Meram Elektrik Dağıtım A.Ş. (MEDAŞ)",
+          "web": "https://www.meramedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Enerya Aksaray Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-aksaray/62"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Aksaray Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.aksaray.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 69,
+      "il": "Bayburt",
+      "slug": "bayburt",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "aras",
+          "ad": "Aras Elektrik Dağıtım A.Ş. (ARAS EDAŞ)",
+          "web": "https://arasedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Gümüşhane Bayburt Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-gumushane-bayburt/21"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Bayburt Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.bayburt.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 70,
+      "il": "Karaman",
+      "slug": "karaman",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "meram",
+          "ad": "Meram Elektrik Dağıtım A.Ş. (MEDAŞ)",
+          "web": "https://www.meramedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Enerya Karaman Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/enerya-karaman/26"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Karaman Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.karaman.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 71,
+      "il": "Kırıkkale",
+      "slug": "kirikkale",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "baskent",
+          "ad": "Başkent Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.baskentedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Kırgaz Kırıkkale-Kırşehir Doğal Gaz Dağıtım Pazarlama ve Tic. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kirgaz/81"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Kırıkkale Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.kirikkale.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 72,
+      "il": "Batman",
+      "slug": "batman",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "dicle",
+          "ad": "Dicle Elektrik Dağıtım A.Ş. (DEDAŞ)",
+          "web": "https://dedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Siirt Batman Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-siirt-batman/50"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Batman Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.batman.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 73,
+      "il": "Şırnak",
+      "slug": "sirnak",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "dicle",
+          "ad": "Dicle Elektrik Dağıtım A.Ş. (DEDAŞ)",
+          "web": "https://dedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercan Hakkari-Şırnak Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-hakkari-sirnak/98"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Şırnak Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.sirnak.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 74,
+      "il": "Bartın",
+      "slug": "bartin",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "baskent",
+          "ad": "Başkent Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.baskentedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Akmercan Batıkar Doğal Gaz Dağıtım Sanayi ve Ticaret A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/akmercan-batikar/2"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Bartın Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.bartin.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 75,
+      "il": "Ardahan",
+      "slug": "ardahan",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "aras",
+          "ad": "Aras Elektrik Dağıtım A.Ş. (ARAS EDAŞ)",
+          "web": "https://arasedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Doğugaz Kars Ardahan Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kargaz-kars-ardahan/16"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Ardahan Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.ardahan.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 76,
+      "il": "Iğdır",
+      "slug": "igdir",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "aras",
+          "ad": "Aras Elektrik Dağıtım A.Ş. (ARAS EDAŞ)",
+          "web": "https://arasedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Doğugaz Iğdır Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/serhat/33"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Iğdır Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.igdir.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 77,
+      "il": "Yalova",
+      "slug": "yalova",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "uludag",
+          "ad": "Uludağ Elektrik Dağıtım A.Ş. (UEDAŞ)",
+          "web": "https://www.uedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Marmara Yalova Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/armagaz/41"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Yalova Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.yalova.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 78,
+      "il": "Karabük",
+      "slug": "karabuk",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "baskent",
+          "ad": "Başkent Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.baskentedas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Kargaz Doğal Gaz Dağıtım San.Tic. A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/kargaz/75"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Karabük Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.karabuk.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 79,
+      "il": "Kilis",
+      "slug": "kilis",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "toroslar",
+          "ad": "Toroslar Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.toroslaredas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Gazdaş Gaziantep Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/gazdas2/99"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Kilis Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.kilis.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 80,
+      "il": "Osmaniye",
+      "slug": "osmaniye",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "toroslar",
+          "ad": "Toroslar Elektrik Dağıtım A.Ş. (Enerjisa)",
+          "web": "https://www.toroslaredas.com.tr",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Çukurova Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa/87"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Osmaniye Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.osmaniye.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    },
+    {
+      "plaka": 81,
+      "il": "Düzce",
+      "slug": "duzce",
+      "buyuksehir": false,
+      "elektrik": [
+        {
+          "id": "sakarya",
+          "ad": "Sakarya Elektrik Dağıtım A.Ş. (SEDAŞ)",
+          "web": "https://www.sedas.com",
+          "not": ""
+        }
+      ],
+      "dogalgaz": [
+        {
+          "ad": "Aksa Düzce Ereğli Doğal Gaz Dağıtım A.Ş.",
+          "gazbir_url": "https://gazbir.org.tr/dagitim-sirketleri/aksa-duzce/97"
+        }
+      ],
+      "su": [
+        {
+          "ad": "Düzce Belediyesi Su ve Kanalizasyon İşleri Müdürlüğü",
+          "web": "https://www.duzce.bel.tr",
+          "tur": "il_belediyesi"
+        }
+      ],
+      "internet": "ulke_geneli",
+      "mobil": "ulke_geneli"
+    }
+  ]
+}

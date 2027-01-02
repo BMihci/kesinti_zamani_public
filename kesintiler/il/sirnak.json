@@ -1,0 +1,30 @@
+{
+  "il": "Şırnak",
+  "slug": "sirnak",
+  "cekilme_zamani": "2027-01-02T19:59:52+03:00",
+  "adet": 1,
+  "kesintiler": [
+    {
+      "kaynak": "afad",
+      "kategori": "deprem",
+      "tur": "bilinmiyor",
+      "il": "Şırnak",
+      "ilce": "İdil",
+      "mahalleler": [],
+      "baslangic": "2027-01-02T09:03:37+03:00",
+      "bitis": null,
+      "aciklama": "Sinjar, Ninova (Irak) - [77.11 km] İdil (Şırnak) - ML 2.8",
+      "kaynak_kayit_id": "739969",
+      "kaynak_url": "https://deprem.afad.gov.tr/last-earthquakes",
+      "ek": {
+        "buyukluk": 2.8,
+        "olcek": "ML",
+        "derinlik_km": 7.0,
+        "enlem": 36.4665,
+        "boylam": 42.01467,
+        "ulke": "Irak"
+      },
+      "cekilme_zamani": "2027-01-02T20:06:59+03:00"
+    }
+  ]
+}
